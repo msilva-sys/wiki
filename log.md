@@ -8123,3 +8123,7 @@ PR review, só aparece quando a página for lida.
 - Lido: design doc do painel do proxy (Linear, revisado 27/11) e `systems/Opta API.md` (chaves em `ALLOWED_API_KEYS`, lidas uma vez por instância).
 - Escolha de msilva: painel próprio da Opta reaproveitando a base do painel do proxy, com banco e conta de serviço próprios, em vez de uma seção no painel do proxy.
 - Updated: meetings/2026-11-30 Combinados de dezembro (prep).md, index.md (e os arquivos de entrega em `Documents`).
+
+## [2026-11-30] update | Combinados de dezembro: Opta na primeira semana
+- msilva: "painel do proxy vai ceder. vamos focar na opta essa semana". As três entregas do Nível 1 da Opta passam a fechar até 04/12; o painel do proxy vai de 10/12 para 11/12.
+- Updated: meetings/2026-11-30 Combinados de dezembro (prep).md, index.md (e os arquivos de entrega em `Documents`).
