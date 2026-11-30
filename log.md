@@ -8127,3 +8127,10 @@ PR review, só aparece quando a página for lida.
 ## [2026-11-30] update | Combinados de dezembro: Opta na primeira semana
 - msilva: "painel do proxy vai ceder. vamos focar na opta essa semana". As três entregas do Nível 1 da Opta passam a fechar até 04/12; o painel do proxy vai de 10/12 para 11/12.
 - Updated: meetings/2026-11-30 Combinados de dezembro (prep).md, index.md (e os arquivos de entrega em `Documents`).
+
+## [2026-11-30] synthesis | Fechamento de combinados de novembro
+- Skill `combinados-do-mes`, modo `preparar`, a pedido da Gabi (DM, 30/11). Fontes: prévia enviada na DM em 27/10 (6 combinados, validada segundo msilva), Linear (207 issues concluídas desde 27/10), GitHub (291 PRs mergeados em `livemode-fluxo-agentico`, 72 sem issue), Slack (DMs e #projetos), Granola (reunião "Agente de Skills", 19/11), PDI.
+- Resultado: 2 entregues, 2 com atraso (v1 em duas metades), 2 parciais (decisão da POC do LiveAuth, degrau sem prova). Causas e padrões validados por msilva; emissão de chave da Opta tratada como rotina, fora do degrau.
+- Degrau de dezembro reescrito: inclui trabalho que msilva mesmo puxa e aviso de risco antes do prazo.
+- Entregue em `Documents\Fechamento de combinados de novembro - Matheus.md`; enviado por msilva na DM.
+- New: meetings/2026-11-30 Fechamento de combinados - novembro (prep).md. Updated: meetings/2026-11-30 Combinados de dezembro (prep).md (resposta da Gabi de 11:08–11:09, divisão do Nível 1 indefinida, combinado do degrau), index.md.

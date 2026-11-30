@@ -12,7 +12,9 @@ tags: [combinados, opta, airtable-proxy, liveauth, liveagents]
 
 Prévia montada com a skill `combinados-do-mes` (direto na parada 5, sem fechamento de novembro: msilva considerou novembro encerrado). Pedido de [[Gabrielle Ferreira]] na DM em 2026-11-30, 08:34: "fechamento dos seus combinados + combinados de dezembro até o fim do dia". Mesma mensagem: prioridade da semana é o que está aberto no Nível 1 da [[Opta]], combinado com [[Yasmin Macedo]], [[Thiago Saldanha]] e [[Carolina Bezerra]].
 
-Entregue a msilva em `C:\Users\msilva\Documents\Combinados de dezembro - Matheus.md` e `.html`. Envio é dele. Ainda não validada com a Gabi.
+Entregue a msilva em `C:\Users\msilva\Documents\Combinados de dezembro - Matheus.md` e `.html`. Enviada por msilva na DM em 30/11, 11:02 (editada às 11:47 para pôr o Nível 1 da Opta como prioridade do mês e o resto depois). Fechamento de novembro: [[2026-11-30 Fechamento de combinados - novembro (prep)]].
+
+**Resposta da Gabi (DM, 30/11, 11:08–11:09):** as issues do Nível 1 "estao sem responsavel pois ainda estava a definir quem tocaria entre vc e yasmin, a prioridade é fechar esse primeiro milestone ou reajustar ele para o que cabe dentro do mês"; "todas as entregas desse primeiro nivel deveriam ter prioridade antes de outras iniciativas". msilva respondeu que fecha o Nível 1 até 04/12. Os demais combinados ainda sem validação dela.
 
 ## Combinados
 
@@ -23,7 +25,7 @@ Entregue a msilva em `C:\Users\msilva\Documents\Combinados de dezembro - Matheus
 | 3 | Opta Nível 1 · uso e custo: registrar todas as chamadas (inclusive WebSocket), BigQuery, consumo por origem, custo real do contrato | 04/12 | Painel de uso por consumidor; custo real documentado | Pedido da Gabi (30/11) | PRO-1220, 699, 1114, 1216, 698, 1222 |
 | 4 | Opta Nível 1 · para quem usa: respostas do MCP cabem no Claude + guia para não técnicos | 04/12 | Consultas grandes não estouram o limite; guia publicado | Pedido da Gabi (30/11) | PRO-685, 1231 |
 | 5 | [[LiveAuth]]: duas brechas restantes | 18/12 | 2 issues concluídas | Pendente de novembro | PRO-1632, 1634 |
-| 6 | Degrau: renegociar no dia toda demanda fora dos combinados | 18/12 | Nenhum atraso aparece pela primeira vez no fechamento | Degrau (de [[2026-10-27 Fechamento de combinados - outubro (prep)]]) | criar depois da 1:1 |
+| 6 | Degrau: renegociar no dia toda demanda fora dos combinados, inclusive trabalho que msilva mesmo puxa; risco percebido vira mensagem antes do prazo | 18/12 | Nenhum atraso aparece pela primeira vez no fechamento; cada atraso tem mensagem datada antes do prazo | Degrau (de [[2026-10-27 Fechamento de combinados - outubro (prep)]], reescrito em [[2026-11-30 Fechamento de combinados - novembro (prep)]]) | criar depois da 1:1 |
 | 7 | Painel da [[Opta API]]: chaves de cliente num banco, com tela própria (base do painel do [[Airtable Proxy]]) para ver dono, emitir e revogar | 18/12 | Emitir/revogar sem publicar versão nova da API; chaves atuais migradas sem derrubar consumidor | Novo (msilva, 30/11) | criar depois da 1:1 |
 
 Semana do Natal sem prazo.
@@ -36,7 +38,7 @@ Semana do Natal sem prazo.
 
 ## Observações
 
-- **Nível 1 da Opta é todo de msilva**: "todas as issues do milestone 1 são minhas, aparentemente" (msilva, 30/11). No Linear, a maioria segue sem responsável e a PRO-685 está com o Luís (unverified: divisão formal com Yasmin, Saldanha e Carol não vista).
+- **Nível 1 da Opta é todo de msilva**: "todas as issues do milestone 1 são minhas, aparentemente" (msilva, 30/11). No Linear, a maioria segue sem responsável e a PRO-685 está com o Luís. Correção (Gabi, 30/11): a divisão entre msilva e [[Yasmin Macedo]] ainda não foi definida.
 - **Ritmo**: 12 issues, pedido para "essa próxima semana". msilva decidiu (30/11) fechar o Nível 1 inteiro até 04/12; o painel do proxy cede e passa para 11/12.
 - **Painel da Opta (combinado 7)**: pedido de msilva em 30/11 ("a opta precisaria de um painel similar ao do proxy"). Motivo: a [[Opta API]] lê as chaves de cliente da variável `ALLOWED_API_KEYS` uma vez por instância, então cada chave emitida ou revogada exige revisão nova do Cloud Run — pelo menos 4 chaves emitidas à mão em novembro. msilva escolheu **painel próprio da Opta copiando a base do painel do proxy** (Worker, login LiveAuth, gravação no Firestore), com banco e conta de serviço próprios, em vez de uma seção no painel do proxy: mesmo critério do design doc do proxy (27/11) de separar cadastros e manter a conta do painel restrita a um produto. O grosso do trabalho é a API ler as chaves do banco e migrar as atuais. Primeiro a ir para janeiro se o Nível 1 atrasar.
 - **Recesso**: não definido em 30/11. Se cair antes de 18/12, movem os combinados de 18/12 (5, 6 e 7).
