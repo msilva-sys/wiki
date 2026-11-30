@@ -8113,3 +8113,7 @@ PR review, só aparece quando a página for lida.
 - Decisões de msilva: LiveAgents sai até o plano do CTO; o degrau quase saiu e voltou; todas as issues do Nível 1 da Opta são dele ("aparentemente"); recesso ainda indefinido.
 - Entregue em `Documents\Combinados de dezembro - Matheus.md` e `.html`. Envio à Gabi fica com msilva.
 - New: meetings/2026-11-30 Combinados de dezembro (prep).md. Updated: projects/Opta.md, projects/Agent Flow.md, index.md.
+
+## [2026-11-30] update | Combinados de dezembro: decisão da POC do LiveAuth sai
+- msilva: a decisão sobre ampliar a POC do LiveAuth não está na pauta com a Gabi; deve conversar com o CTO. Combinado 5 fica só com as duas brechas (PRO-1632, PRO-1634).
+- Updated: meetings/2026-11-30 Combinados de dezembro (prep).md, index.md (e os arquivos de entrega em `Documents`).

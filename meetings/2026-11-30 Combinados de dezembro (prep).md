@@ -22,7 +22,7 @@ Entregue a msilva em `C:\Users\msilva\Documents\Combinados de dezembro - Matheus
 | 2 | [[Airtable Proxy]]: cadastro de apps e chaves no banco, sem interromper apps | 10/12 | Apps seguem funcionando, cadastro antigo removido, painel edita | Pendente desde 17/09 (pedido da Gabi) | PRO-671, 1750–1752 |
 | 3 | Opta Nível 1 · uso e custo: registrar todas as chamadas (inclusive WebSocket), BigQuery, consumo por origem, custo real do contrato | 11/12 | Painel de uso por consumidor; custo real documentado | Pedido da Gabi (30/11) | PRO-1220, 699, 1114, 1216, 698, 1222 |
 | 4 | Opta Nível 1 · para quem usa: respostas do MCP cabem no Claude + guia para não técnicos | 16/12 | Consultas grandes não estouram o limite; guia publicado | Pedido da Gabi (30/11) | PRO-685, 1231 |
-| 5 | [[LiveAuth]]: duas brechas restantes + decisão da Gabi sobre ampliar a POC | 18/12 | 2 issues concluídas; decisão registrada | Pendente de novembro | PRO-1632, 1634 |
+| 5 | [[LiveAuth]]: duas brechas restantes | 18/12 | 2 issues concluídas | Pendente de novembro | PRO-1632, 1634 |
 | 6 | Degrau: renegociar no dia toda demanda fora dos combinados | 18/12 | Nenhum atraso aparece pela primeira vez no fechamento | Degrau (de [[2026-10-27 Fechamento de combinados - outubro (prep)]]) | criar depois da 1:1 |
 
 Semana do Natal sem prazo.
@@ -30,6 +30,7 @@ Semana do Natal sem prazo.
 ## Fora da prévia
 
 - **[[Agent Flow]] (LiveAgents)**: parado até o CTO ([[Thiago Saldanha]]) definir o plano do projeto (msilva, 2026-11-30). PRO-1384 (prazo 05/12 no Linear) e PRO-1500 a 1506 saem.
+- **Decisão sobre ampliar a POC do [[LiveAuth]]**: fora da pauta com a Gabi; msilva deve levar ao CTO (msilva, 2026-11-30). Estava na prévia de novembro e no rascunho de dezembro.
 - [[Onboarding]] (PRO-880), PoCs de A1/A2, anti-padrões do [[LiveScript]] (PRO-66 a 73).
 
 ## Observações
