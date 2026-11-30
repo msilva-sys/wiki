@@ -10,7 +10,7 @@ tags: [combinados, fechamento, pdi, agent-flow, liveauth, opta]
 
 # Fechamento de combinados — Matheus · 28/10 a 30/11/2026
 
-Preparado com a skill `combinados-do-mes`, modo `preparar`, a pedido de [[Gabrielle Ferreira]] (DM, 2026-11-30, 08:34). Combinados de origem: a prévia de [[2026-10-27 Fechamento de combinados - outubro (prep)]] na versão enviada na DM em 27/10, com 6 itens (inclui "v2 do MCP de skill", ausente daquela página). Validada pela Gabi segundo msilva (30/11), sem registro escrito. Entregue em `C:\Users\msilva\Documents\Fechamento de combinados de novembro - Matheus.md`; enviado por msilva no corpo da DM. Prévia de dezembro: [[2026-11-30 Combinados de dezembro (prep)]].
+Preparado com a skill `combinados-do-mes`, modo `preparar`, a pedido de [[Gabrielle Ferreira]] (DM, 2026-11-30, 08:34). Combinados de origem: a prévia de [[2026-10-27 Fechamento de combinados - outubro (prep)]] na versão enviada na DM em 27/10, com 6 itens (inclui "v2 do MCP de skill", ausente daquela página). Validada pela Gabi segundo msilva (30/11), sem registro escrito. Entregue em `C:\Users\msilva\Documents\Fechamento de combinados de novembro - Matheus.md`; enviado por msilva no corpo da DM em 30/11, 14:54. Sem resposta da Gabi até 16:26. Prévia de dezembro: [[2026-11-30 Combinados de dezembro (prep)]].
 
 ## Resumo
 
@@ -46,7 +46,7 @@ Preparado com a skill `combinados-do-mes`, modo `preparar`, a pedido de [[Gabrie
 - **Ajuda:** escopo escrito, entrega no prazo ou antes.
 - **Atrapalha:** (1) trabalho próprio entra na frente sem renegociar (repete outubro); (2) risco percebido sem aviso ou com aviso tardio; (3) conversa e decisão escorregam, código sai.
 - **[[PDI Matheus 2026]]:** F1.2 igual a outubro; F1.1: "comuniquei depois de fazer a comparação"; F2.3 no LiveAuth. Fora do PDI: dimensionar combinados e data de recuo.
-- **Degrau de dezembro:** renegociar no dia, incluindo o trabalho próprio; risco vira mensagem antes do prazo. O combinado 7 foi reescrito no fechamento; a mensagem de dezembro no Slack mantém o texto antigo.
+- **Degrau de dezembro:** renegociar no dia, incluindo o trabalho próprio; risco vira mensagem antes do prazo. O combinado 7 foi reescrito no fechamento. A mensagem da prévia (11:02) mantém o texto antigo; a do fechamento (14:54) avisa que "o combinado 7 da prévia passa a valer assim".
 
 ## Fora do Linear
 

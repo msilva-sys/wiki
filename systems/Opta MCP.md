@@ -1,7 +1,7 @@
 ---
 type: system
 status: active
-updated: 2026-10-26
+updated: 2026-11-30
 aliases: [opta-mcp, mcp da opta, conector da opta]
 tags: [opta, mcp, cloud-run, typescript]
 ---
@@ -69,6 +69,17 @@ Três limitações estruturais disso:
 Sugestão registrada na doc, não implementada: lista de chaves rotuladas nos moldes
 do proxy, com o rótulo indo pro campo `apiKey` do log.
 
+**Proposta de msilva (DM à [[Gabrielle Ferreira]], 2026-11-30, 16:25):** depois
+do Nível 1, trocar a chave única pelo login com a conta @livemode via
+[[LiveAuth]], o mesmo que o Livestry já usa no Claude. Cada consulta passa a ter
+o nome de quem fez, e tirar uma pessoa não afeta as outras. Custo: cada pessoa
+reconecta o Claude uma vez. Resolve as limitações 1 e 2. A limitação 3 fica no
+Nível 1, com correção mínima, na issue "Dados de futebol ficam abertos a
+qualquer pessoa se uma configuração sumir", que msilva estava fazendo quando
+achou o problema. Resposta da Gabi (16:26): "não consigo opinar agora, mas se
+nao for algo pra implementar agr essa revalidação a gente fala com calma dps".
+Sem decisão.
+
 ## Limites de propósito
 
 - Só a **edição corrente** de cada competição — um `tmcl` fixo por entrada do
@@ -98,3 +109,4 @@ do proxy, com o rótulo indo pro campo `apiKey` do log.
 | 2026-09-21 | Competições atualizadas pra 2026/27 e correção do filtro de datas, por [[Luís Fernandez]] |
 | 2026-10-19 | Revisão `opta-mcp-00013-blc` (Cloud Run, `n8n-automation-hub-448718`, `southamerica-east1`) — a que estava no ar em 2026-10-26 |
 | 2026-10-23 | 9 respostas `HTTP_401` da Opta (11:36 e 18:45–20:45 UTC) por token vencido, enquanto o [[Atualizador do Token Opta]] estava parado. Fim de semana sem impacto. Ver [[Por que as automações da Opta pararam em 2026-10-22]] |
+| 2026-11-30 | msilva propõe login nominal via [[LiveAuth]] para depois do Nível 1; Gabi deixa a conversa para depois (ver § Autenticação) |

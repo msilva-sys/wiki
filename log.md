@@ -8134,3 +8134,7 @@ PR review, só aparece quando a página for lida.
 - Degrau de dezembro reescrito: inclui trabalho que msilva mesmo puxa e aviso de risco antes do prazo.
 - Entregue em `Documents\Fechamento de combinados de novembro - Matheus.md`; enviado por msilva na DM.
 - New: meetings/2026-11-30 Fechamento de combinados - novembro (prep).md. Updated: meetings/2026-11-30 Combinados de dezembro (prep).md (resposta da Gabi de 11:08–11:09, divisão do Nível 1 indefinida, combinado do degrau), index.md.
+
+## [2026-11-30] update | Opta MCP: proposta de login nominal; fechamento enviado
+- Lida a DM com a Gabi: fechamento enviado às 14:54 (sem resposta até 16:26); proposta de msilva às 16:25 de trocar a chave única do conector pelo login @livemode via LiveAuth, depois do Nível 1; Gabi (16:26) deixa para conversar com calma depois.
+- Updated: systems/Opta MCP.md (§ Autenticação e Histórico), meetings/2026-11-30 Fechamento de combinados - novembro (prep).md (horário do envio; combinado 7 atualizado na mensagem do fechamento), meetings/2026-11-30 Combinados de dezembro (prep).md (primeira evidência do degrau), index.md.
