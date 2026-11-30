@@ -8117,3 +8117,9 @@ PR review, só aparece quando a página for lida.
 ## [2026-11-30] update | Combinados de dezembro: decisão da POC do LiveAuth sai
 - msilva: a decisão sobre ampliar a POC do LiveAuth não está na pauta com a Gabi; deve conversar com o CTO. Combinado 5 fica só com as duas brechas (PRO-1632, PRO-1634).
 - Updated: meetings/2026-11-30 Combinados de dezembro (prep).md, index.md (e os arquivos de entrega em `Documents`).
+
+## [2026-11-30] update | Combinados de dezembro: painel de chaves da Opta
+- msilva pediu um painel para a Opta parecido com o do proxy; entrou como combinado 7, até 18/12, primeiro a ir para janeiro se o Nível 1 atrasar.
+- Lido: design doc do painel do proxy (Linear, revisado 27/11) e `systems/Opta API.md` (chaves em `ALLOWED_API_KEYS`, lidas uma vez por instância).
+- Escolha de msilva: painel próprio da Opta reaproveitando a base do painel do proxy, com banco e conta de serviço próprios, em vez de uma seção no painel do proxy.
+- Updated: meetings/2026-11-30 Combinados de dezembro (prep).md, index.md (e os arquivos de entrega em `Documents`).

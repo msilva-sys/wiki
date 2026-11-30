@@ -24,6 +24,7 @@ Entregue a msilva em `C:\Users\msilva\Documents\Combinados de dezembro - Matheus
 | 4 | Opta Nível 1 · para quem usa: respostas do MCP cabem no Claude + guia para não técnicos | 16/12 | Consultas grandes não estouram o limite; guia publicado | Pedido da Gabi (30/11) | PRO-685, 1231 |
 | 5 | [[LiveAuth]]: duas brechas restantes | 18/12 | 2 issues concluídas | Pendente de novembro | PRO-1632, 1634 |
 | 6 | Degrau: renegociar no dia toda demanda fora dos combinados | 18/12 | Nenhum atraso aparece pela primeira vez no fechamento | Degrau (de [[2026-10-27 Fechamento de combinados - outubro (prep)]]) | criar depois da 1:1 |
+| 7 | Painel da [[Opta API]]: chaves de cliente num banco, com tela própria (base do painel do [[Airtable Proxy]]) para ver dono, emitir e revogar | 18/12 | Emitir/revogar sem publicar versão nova da API; chaves atuais migradas sem derrubar consumidor | Novo (msilva, 30/11) | criar depois da 1:1 |
 
 Semana do Natal sem prazo.
 
@@ -37,6 +38,7 @@ Semana do Natal sem prazo.
 
 - **Nível 1 da Opta é todo de msilva**: "todas as issues do milestone 1 são minhas, aparentemente" (msilva, 30/11). No Linear, a maioria segue sem responsável e a PRO-685 está com o Luís (unverified: divisão formal com Yasmin, Saldanha e Carol não vista).
 - **Ritmo**: 12 issues, pedido para "essa próxima semana". Se tudo tiver que fechar na primeira semana, o combinado 2 cede.
+- **Painel da Opta (combinado 7)**: pedido de msilva em 30/11 ("a opta precisaria de um painel similar ao do proxy"). Motivo: a [[Opta API]] lê as chaves de cliente da variável `ALLOWED_API_KEYS` uma vez por instância, então cada chave emitida ou revogada exige revisão nova do Cloud Run — pelo menos 4 chaves emitidas à mão em novembro. msilva escolheu **painel próprio da Opta copiando a base do painel do proxy** (Worker, login LiveAuth, gravação no Firestore), com banco e conta de serviço próprios, em vez de uma seção no painel do proxy: mesmo critério do design doc do proxy (27/11) de separar cadastros e manter a conta do painel restrita a um produto. O grosso do trabalho é a API ler as chaves do banco e migrar as atuais. Primeiro a ir para janeiro se o Nível 1 atrasar.
 - **Recesso**: não definido em 30/11. Se cair antes de 18/12, movem os combinados 5 e 6.
 - **Degrau quase saiu**: msilva questionou por que todo mês entra um degrau; é regra da skill (pelo menos um combinado vem do degrau). Ficou.
 - **Novembro sem fechamento formal registrado**: a prévia de 27/10 não tem validação registrada; em 2026-11-10 a Gabi propôs remarcar o horário da 1:1. Pelo Linear, a v1 do A10/A14 fechou entre 11/11 e 26/11 e as PRO-1205 a 1208 em 23/11.
