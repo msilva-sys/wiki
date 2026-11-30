@@ -8107,3 +8107,9 @@ PR review, só aparece quando a página for lida.
 - Achado no repo: o CI só roda no PR de release (`develop` para `main`); os testes do agente gerado rodam na máquina do construtor, que repete o job de backend do `ci.yml` com Postgres local.
 - Desenho: o job só lê e devolve o diff; PR, Langfuse e Slack ficam com a rodada na API. Custo estimado por pedido: ~US$ 0,06 de máquina, US$ 2 a 10 de modelo.
 - Updated: `syntheses/Construtor de agentes pelo MCP.md` (e o Document no Linear).
+
+## [2026-11-30] synthesis | Combinados de dezembro (prévia)
+- Skill `combinados-do-mes` direto na parada 5, a pedido de msilva (novembro dado como encerrado). Fontes: DM com a Gabi (30/11, pedido e prioridade do Nível 1 da Opta), prévia de novembro enviada em 27/10, Linear (205 issues concluídas desde 27/10, abertas de msilva, projeto P-PRO-31).
+- Decisões de msilva: LiveAgents sai até o plano do CTO; o degrau quase saiu e voltou; todas as issues do Nível 1 da Opta são dele ("aparentemente"); recesso ainda indefinido.
+- Entregue em `Documents\Combinados de dezembro - Matheus.md` e `.html`. Envio à Gabi fica com msilva.
+- New: meetings/2026-11-30 Combinados de dezembro (prep).md. Updated: projects/Opta.md, projects/Agent Flow.md, index.md.

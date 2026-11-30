@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-10-26
+updated: 2026-11-30
 aliases: [opta]
 tags: [opta, transição, n8n]
 ---
@@ -39,6 +39,14 @@ dúvida.
 responsável interno pelo **contrato comercial** com a Opta não é conhecido —
 pergunta em aberto, Luís ia levar a [[Carolina Bezerra]] e possivelmente
 [[Gabrielle Ferreira]].
+
+**2026-11-30**: o Nível 1 do projeto de manutenção no Linear (P-PRO-31, 12
+issues: acesso, medição de uso e senhas expostas a gente de fora) vira
+prioridade de msilva para a primeira semana de dezembro, pedido da Gabi e
+combinado com Yasmin, [[Thiago Saldanha]] e Carol (DM, 30/11). msilva:
+"todas as issues do milestone 1 são minhas, aparentemente" — no Linear a
+maioria segue sem responsável e a PRO-685 está com o Luís. Ver
+[[2026-11-30 Combinados de dezembro (prep)]].
 
 ## Arquitetura — três repos, quatro peças
 

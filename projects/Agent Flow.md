@@ -2,7 +2,7 @@
 type: project
 status: active
 phase: build
-updated: 2026-11-23
+updated: 2026-11-30
 aliases: [LiveAgents, fluxo, fluxo de agentes, agent architecture, the agent project, A10 & A14]
 tags: [agents, llm, automation, onboarding, research]
 ---
@@ -16,6 +16,12 @@ tags: [agents, llm, automation, onboarding, research]
 > A10 Portfolio + A14 PM Agent moved into a live PoC (three parallel fronts),
 > already with real GitHub/Linear access and a proactive digest running on a
 > Vercel Cron in pairing — see the chronological callouts below.
+
+> [!warning] LiveAgents parado à espera do plano do CTO — msilva, 2026-11-30
+> Fora dos combinados de dezembro até [[Thiago Saldanha]] definir o que
+> planeja para o projeto. Saem do mês a PRO-1384 (retrato diário na memória
+> permanente, prazo 05/12 no Linear) e as limpezas PRO-1500 a 1506. Ver
+> [[2026-11-30 Combinados de dezembro (prep)]].
 
 > [!danger] A5 Watcher deprioritized — msilva, 2026-08-24
 > [[2026-08-24 Deprioritize A5 Watcher as first-agent candidate]]: it's one
