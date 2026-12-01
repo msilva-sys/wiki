@@ -8138,3 +8138,8 @@ PR review, só aparece quando a página for lida.
 ## [2026-11-30] update | Opta MCP: proposta de login nominal; fechamento enviado
 - Lida a DM com a Gabi: fechamento enviado às 14:54 (sem resposta até 16:26); proposta de msilva às 16:25 de trocar a chave única do conector pelo login @livemode via LiveAuth, depois do Nível 1; Gabi (16:26) deixa para conversar com calma depois.
 - Updated: systems/Opta MCP.md (§ Autenticação e Histórico), meetings/2026-11-30 Fechamento de combinados - novembro (prep).md (horário do envio; combinado 7 atualizado na mensagem do fechamento), meetings/2026-11-30 Combinados de dezembro (prep).md (primeira evidência do degrau), index.md.
+
+## [2026-12-01] update | Combinados de dezembro: segunda evidência do degrau
+- Lida a DM com a Gabi de 30/11 a 01/12. msilva confirmou as duas evidências do combinado 6: login nominal na Opta MCP (30/11, já registrada) e identidade visual no site de docs da Opta (01/12, 15:48), ajuste pequeno e rápido avisado no mesmo dia, sem resposta dela.
+- Não entrou como evidência: a pergunta sobre desativar o Golzinho (01/12, 11:00) é esclarecimento de escopo do Nível 1. Gabi: só o envio das mensagens no canal do Slack sai; o fluxo segue alimentando os placares. Ela pediu (13:07) aviso no canal do Golzinho dizendo que foi alinhado com os antigos usuários.
+- Updated: meetings/2026-11-30 Combinados de dezembro (prep).md. index.md sem mudança (linha de catálogo segue correta).
