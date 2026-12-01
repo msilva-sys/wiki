@@ -8143,3 +8143,7 @@ PR review, só aparece quando a página for lida.
 - Lida a DM com a Gabi de 30/11 a 01/12. msilva confirmou as duas evidências do combinado 6: login nominal na Opta MCP (30/11, já registrada) e identidade visual no site de docs da Opta (01/12, 15:48), ajuste pequeno e rápido avisado no mesmo dia, sem resposta dela.
 - Não entrou como evidência: a pergunta sobre desativar o Golzinho (01/12, 11:00) é esclarecimento de escopo do Nível 1. Gabi: só o envio das mensagens no canal do Slack sai; o fluxo segue alimentando os placares. Ela pediu (13:07) aviso no canal do Golzinho dizendo que foi alinhado com os antigos usuários.
 - Updated: meetings/2026-11-30 Combinados de dezembro (prep).md. index.md sem mudança (linha de catálogo segue correta).
+
+## [2026-12-01] update | Combinados de dezembro: Gabi reagiu ao aviso da identidade visual
+- Conferido na DM: a mensagem de 01/12, 15:48, recebeu um joinha da Gabi. msilva considera isso a resposta dela.
+- Updated: meetings/2026-11-30 Combinados de dezembro (prep).md (segunda evidência do degrau deixa de constar sem resposta).
