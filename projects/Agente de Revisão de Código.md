@@ -1,0 +1,51 @@
+---
+type: project
+status: draft
+updated: 2026-12-03
+aliases: [agente de segurança, agente de vulnerabilidades, code review agent, revisor de código]
+tags: [agents, seguranca, github, code-review]
+---
+
+# Agente de Revisão de Código
+
+MVP de um agente que **revisa código e encontra vulnerabilidades** nos
+repositórios da organização `livemode-org` no GitHub. Pedido de
+[[Thiago Saldanha]] a msilva na 1:1 de 2026-12-02
+([[2026-12-02 1-1 Matheus - Thiago]]), relatado por msilva em 2026-12-03.
+
+**Não faz parte do [[Agent Flow]].** Não é um dos 14 agentes do catálogo nem
+um dos 4 a que msilva reduziu a visão em 2026-10-01; msilva confirma
+(2026-12-03) que é agente novo e separado. O Agent Flow segue parado à espera
+do plano do CTO.
+
+## Estado
+
+Só o pedido existe. Sem prazo, sem issue no Linear, sem desenho, sem código.
+Entra **por cima** dos combinados de dezembro, sem substituir nenhum
+(msilva, 2026-12-03); o conflito de capacidade vai ao Papo de Projetos de
+2026-12-03.
+
+## Perguntas em aberto
+
+- **Prazo e o que conta como MVP** — nada foi relatado.
+- **Escopo**: todos os repos da `livemode-org` ou um recorte; quais
+  linguagens.
+- **Modo de execução**: revisão de PR em CI, varredura periódica do repo
+  inteiro, ou sob demanda.
+- **O que conta como vulnerabilidade**: segredo no código, dependência com
+  CVE, padrão inseguro (injeção, auth), configuração exposta. Cada um pede
+  ferramenta diferente.
+- **Construir ou montar**: GitHub já oferece varredura de segredos,
+  Dependabot e CodeQL; Claude Code tem revisão de segurança nativa. Se o
+  MVP for orquestrar o que já existe, é outro tamanho de trabalho (unverified:
+  não conferido quais desses recursos estão ativos na `livemode-org`).
+- **Para onde vão os achados**: issue no Linear, comentário no PR, relatório.
+
+## Contexto
+
+O Nível 1 da [[Opta]] (P-PRO-31), combinado com o próprio Thiago em
+2026-11-30, já tinha "senhas expostas a gente de fora" entre os eixos — e a
+wiki registra credenciais em texto claro na Opta (chave `service_role`,
+segredo do contrato no n8n). Leitura não confirmada: o pedido amplia essa
+preocupação para a org inteira. Ver [[2026-12-02 1-1 Matheus - Thiago]]
+§ Leitura.

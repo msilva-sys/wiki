@@ -8147,3 +8147,11 @@ PR review, só aparece quando a página for lida.
 ## [2026-12-01] update | Combinados de dezembro: Gabi reagiu ao aviso da identidade visual
 - Conferido na DM: a mensagem de 01/12, 15:48, recebeu um joinha da Gabi. msilva considera isso a resposta dela.
 - Updated: meetings/2026-11-30 Combinados de dezembro (prep).md (segunda evidência do degrau deixa de constar sem resposta).
+
+## [2026-12-03] ingest | 1:1 com o CTO: relatório de adoção e agente de vulnerabilidades
+- Fonte: relato de msilva em chat (2026-12-03) sobre a 1:1 de 2026-12-02 com Thiago Saldanha, achada no Google Calendar ("Matheus / Thiago - Fluxo Agentico", criada por ele em 26/11). Sem gravação: nada no Granola nem anotação do Gemini.
+- Dois pedidos, sem prazo relatado: relatório de uso no sentido de adoção/telemetria (não status), e MVP de agente que revisa código e acha vulnerabilidades na `livemode-org`. msilva confirmou: o agente é novo e separado do Agent Flow, e os pedidos somam aos combinados de dezembro sem substituir; conflito vai ao Papo de Projetos de hoje.
+- O Agent Flow continua parado à espera do plano do CTO. Leitura não confirmada: segurança como fio condutor desde o Nível 1 da Opta (senhas expostas).
+- Sem issue no Linear: sem prazo, não há o que abrir.
+- New: meetings/2026-12-02 1-1 Matheus - Thiago.md, projects/Agente de Revisão de Código.md
+- Updated: people/Thiago Saldanha.md, projects/Agent Flow.md, projects/Opta.md, index.md

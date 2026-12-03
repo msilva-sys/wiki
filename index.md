@@ -1,6 +1,6 @@
 ---
 type: index
-updated: 2026-11-23
+updated: 2026-12-03
 ---
 
 # Index
@@ -120,6 +120,7 @@ Firestore + cache TTL enviada a ele, resposta pendente. Ver
 - [[Bossabox Engagement]] — **encerrado, `status: stable` 2026-10-22**: a conversa morreu depois de 2026-08-26 (msilva). Carolina's discovery track with an external AI-transformation vendor, not previously in this wiki. msilva and Luís were both on the 2026-08-25 call, mic-conflated with Carolina in the transcript (corrected 2026-08-25); tracked because it names close to the same pains [[Agent Flow]] exists to address — see [[2026-08-25 Bossabox AI transformation discovery]]. **2026-08-26**: follow-up email thread + assessment deck confirm the Método (12-stage pipeline, +40 agents, 8 gates) and that the Assessment reads from Jira/GitHub/Linear/Confluence — near-exact match to Livemode's own toolset.
 - [[Onboarding]] — repo `livemode-onboarding-devs`. Repassado a msilva por Luís na transição de 2026-10-07 ([[2026-10-07 Matheus - Luis (Transição)]]); conteúdo bom mas travado em confirmações demais — próximo passo é destravar e pilotar pra Carol e Gabi.
 - [[Opta]] — integração com fornecedor externo de dados estatísticos de futebol. Compartilhado por msilva e Luís enquanto ele estiver presente. **2026-10-09**: Luís passa histórico ([[Pessanha]] → [[Pedro Alves]] → [[Vini]]) e funcionamento — três repos separados (Opta API/MCP/Docs), chave de API única compartilhada pela empresa (rotação planejada, não feita), credencial fora do Secret Manager, relatório de uso com bug real no `get_schedule` (51% de sucesso de 246 chamadas). Backlog de melhorias listado, nada aprovado por Gabi/Carol ainda. Ver [[2026-10-09 Opta - O que é isso]]. **2026-10-16, verificado nos repos**: não são três projetos e sim quatro peças — a API expõe também o banco do [[Golzinho]], produto anterior a ela, cujo produtor ninguém mapeou. 15 riscos consolidados em [[Opta]] § Riscos; 1, 2, 7, 8 e 9 não têm issue. Correção de autoria: quem construiu API, MCP e Golzinho foi [[Pessanha]], não [[Pedro Alves]] — e ele saiu sem repassar. Páginas novas: [[Opta API]], [[Opta MCP]], [[Golzinho]]. **2026-10-19**: produtor achado no n8n — a tabela de riscos vira 18 itens e muda de topo, com a chave `service_role` exposta em #1 e o consumo invisível do contrato em #3; a correção na seção de uso registra que o relatório de 2026-08-25 subestima o volume por uma ordem de grandeza. **2026-10-26**: risco 1b novo — fluxo n8n aberto na internet que envia a credencial do contrato para qualquer endereço. **2026-10-26, investigação da quebra das automações**: a "chave" no BigQuery é um token de 4h produzido por um quinto componente, o [[Atualizador do Token Opta]] (fluxo n8n com o segredo do contrato em texto claro). É ponto único de falha para API, MCP e Golzinho. Seção nova com o fluxo da credencial e onde cada peça roda; riscos 19–22 adicionados, 7, 8 e 10 corrigidos.
+- [[Agente de Revisão de Código]] — MVP pedido pelo CTO em 2026-12-02: agente que revisa código e acha vulnerabilidades nos repos da `livemode-org`. Separado do [[Agent Flow]]. Só o pedido existe — sem prazo, issue ou desenho.
 - [[Live Hub]] — tirar do Airtable dados que não precisam ficar lá; projeto do time, sem dono único. Levantado em [[2026-10-07 Matheus - Luis (Transição)]]; **confirmado 2026-10-08** como o mesmo projeto já citado em [[Airtable Proxy]] como "Livemode data hub" (terceiro projeto da iniciativa de governança/confiabilidade do Airtable, a Phase 2 de migração pra fora dele).
 - [[Guia de um Builder]] — projeto Linear P-PRO-16 de [[Carolina Bezerra]], o Programa de Governança e Segurança em IA: página de onboarding ao padrão corporativo, [[Sentinela]] e [[Vitrine de IA]]. Criada no lint de 2026-10-21 (era link quebrado em [[Sentinela]]); escopo completo do projeto ainda não conferido no Linear.
 
@@ -277,8 +278,10 @@ transcript content; see each meeting page for that.
   pela Gabrielle; PDI de 2026-10-15: levantar uso e backlog dos LiveScripts.
   Até 2026-10-22 era confundida com [[Camila Sande]], da Bossabox.
 - [[Talisa]] — nova na área, onboarding a partir de 2026-08-27.
-- [[Thiago Saldanha]] — CTO, entrou em 2026-11-23; convidado da Weekly desde
-  o primeiro dia. Escopo ainda não registrado.
+- [[Thiago Saldanha]] — CTO, entrou em 2026-11-23. Dirige trabalho de msilva
+  diretamente: na 1:1 de 2026-12-02 pediu relatório de adoção dos projetos e
+  MVP de agente de vulnerabilidades. Decide o futuro do [[Agent Flow]]
+  (ainda não decidiu). Linha de reporte não registrada.
 - [[Gabriel Novais]] — dono do [[Maluquinho]] (sem página ainda); convidado
   da Weekly. Conferido em 2026-11-23: não é [[Gabriel (CazéTV automation)]].
 - [[Marina]] — financeiro, consumer of [[Farol]]'s output; slated to get a
@@ -436,6 +439,7 @@ _(transcripts are filed under Meetings instead — see `CLAUDE.md`)_
 - [[2026-10-27 Fechamento de combinados - outubro (prep)]] — preparação da 1:1 de fechamento com a Gabi (skill `combinados-do-mes`). Outubro: 0 de 4 combinados entregues por inteiro (proxy não entregue; v1 dos agentes 1 de 9; LiveAuth e multiplayer parciais). Padrão: demanda paralela entra sem renegociar; degrau: renegociar no dia (F1.2). Prévia de novembro: v1 inteira até 13/11, LiveAuth na segunda quinzena.
 - [[2026-11-30 Fechamento de combinados - novembro (prep)]] — fechamento de novembro pedido pela Gabi em 30/11 (skill `combinados-do-mes`). 6 combinados: 2 entregues, 2 com atraso (as duas metades da v1 dos agentes, 5 a 6 dias), 2 parciais (decisão da POC do LiveAuth, degrau). Padrões: trabalho próprio entra sem renegociar, risco sem aviso, conversa e decisão escorregam. Degrau de dezembro reescrito.
 - [[2026-11-30 Combinados de dezembro (prep)]] — prévia dos combinados de dezembro pedida pela Gabi em 30/11 (skill `combinados-do-mes`, sem fechamento de novembro). 7 combinados até 18/12: Nível 1 da [[Opta]] inteiro até 04/12 (segurança, uso e custo, para quem usa), cadastro do [[Airtable Proxy]] no banco (11/12), duas brechas do [[LiveAuth]], degrau renegociar no dia e painel próprio de chaves da [[Opta API]] (base do painel do proxy). LiveAgents fora até o plano do CTO.
+- [[2026-12-02 1-1 Matheus - Thiago]] — primeira 1:1 com o CTO, convocada por ele, sem gravação (relato de msilva em 2026-12-03). Dois pedidos sem prazo: relatório de adoção/telemetria dos projetos de msilva e MVP do [[Agente de Revisão de Código]]. Somam aos combinados de dezembro; não desbloqueia o [[Agent Flow]].
 
 ## Syntheses
 - [[Construtor de agentes pelo MCP]] — design doc em rascunho (2026-11-27): pessoa pede agente novo ou mudança pelo MCP, um construtor no LiveAgents (Claude Agent SDK, hipótese) gera o código e abre PR; PR é o único portão humano, mudança só de prompt confirmada por admin no Slack, avisos numa conversa em grupo dos admins. Cópia no Linear para sign-off.

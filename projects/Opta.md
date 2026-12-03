@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-11-30
+updated: 2026-12-03
 aliases: [opta]
 tags: [opta, transição, n8n]
 ---
@@ -47,6 +47,11 @@ combinado com Yasmin, [[Thiago Saldanha]] e Carol (DM, 30/11). msilva:
 "todas as issues do milestone 1 são minhas, aparentemente" — no Linear a
 maioria segue sem responsável e a PRO-685 está com o Luís. Ver
 [[2026-11-30 Combinados de dezembro (prep)]].
+
+**2026-12-02**: [[Thiago Saldanha]] pede a msilva um relatório de adoção e
+telemetria de **todos** os projetos dele, não só da Opta — amplia o eixo de
+medição de uso do Nível 1. Se é a mesma entrega ampliada ou duas que se
+sobrepõem, está em aberto. Ver [[2026-12-02 1-1 Matheus - Thiago]].
 
 ## Arquitetura — três repos, quatro peças
 

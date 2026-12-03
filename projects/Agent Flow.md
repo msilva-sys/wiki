@@ -2,7 +2,7 @@
 type: project
 status: active
 phase: build
-updated: 2026-11-30
+updated: 2026-12-03
 aliases: [LiveAgents, fluxo, fluxo de agentes, agent architecture, the agent project, A10 & A14]
 tags: [agents, llm, automation, onboarding, research]
 ---
@@ -22,6 +22,12 @@ tags: [agents, llm, automation, onboarding, research]
 > planeja para o projeto. Saem do mês a PRO-1384 (retrato diário na memória
 > permanente, prazo 05/12 no Linear) e as limpezas PRO-1500 a 1506. Ver
 > [[2026-11-30 Combinados de dezembro (prep)]].
+>
+> **2026-12-02 — a 1:1 com o CTO não desbloqueou.** Apesar do título
+> "Fluxo Agentico", o que ele pediu foi um agente novo e separado
+> ([[Agente de Revisão de Código]]), não um plano para este projeto
+> (msilva, 2026-12-03). Ver [[2026-12-02 1-1 Matheus - Thiago]].
+
 
 > [!danger] A5 Watcher deprioritized — msilva, 2026-08-24
 > [[2026-08-24 Deprioritize A5 Watcher as first-agent candidate]]: it's one
