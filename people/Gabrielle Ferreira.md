@@ -1,7 +1,7 @@
 ---
 type: person
 status: active
-updated: 2026-10-13
+updated: 2026-12-03
 aliases: [Gabrielle, Gabi]
 tags: [people, management]
 ---
@@ -68,6 +68,11 @@ primary technical contact ([[2026-08-24 Agent Flow discovery with Carol]]).
   de Matheus. Descreve o perfil buscado pra vaga que substitui o Luís:
   arquitetura + visão de produto + uso estratégico de IA, fit cultural
   avaliado por Carolina — mesma conversa.
+
+- **2026-12-03**: levantou os termos do contrato da [[Opta]] (MLA da Stats
+  Perform) a pedido de msilva — limite, excedente e armazenamento. Disse que o
+  time não mexe no contrato (negociado direto, por competição) e que a Carol
+  está alinhada com ele. Ver [[Opta]] § Termos do contrato.
 
 ## Aliases
 

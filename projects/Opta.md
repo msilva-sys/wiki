@@ -38,7 +38,10 @@ dúvida.
 [[Vini]] aprendeu bastante durante a Copa, perto do Pedro. Quem hoje é o
 responsável interno pelo **contrato comercial** com a Opta não é conhecido —
 pergunta em aberto, Luís ia levar a [[Carolina Bezerra]] e possivelmente
-[[Gabrielle Ferreira]].
+[[Gabrielle Ferreira]]. **Respondido em 2026-12-03**: quem fechou o contrato
+foi o Biar (fora até 2026-12-23), e a Carol está alinhada com ele
+([[Gabrielle Ferreira]], DM de Slack). A Gabi conseguiu os termos — ver
+§ Termos do contrato.
 
 **2026-11-30**: o Nível 1 do projeto de manutenção no Linear (P-PRO-31, 12
 issues: acesso, medição de uso e senhas expostas a gente de fora) vira
@@ -145,6 +148,43 @@ Luís como "um problema" real.
 > [[Opta API]] (o plano verbal acima) ou o segredo do contrato com a Opta (que
 > exige a Opta).
 
+### Termos do contrato (2026-12-03)
+
+Fonte: [[Gabrielle Ferreira]], DM de Slack com msilva em 2026-12-03, lendo os
+documentos do contrato. msilva não leu o contrato. A pasta de contratos tem os
+work orders da CazéTV com a Perform Content Brasil e o aditivo de
+setembro/2026; nenhum fixa limite, excedente ou armazenamento, todos remetem ao
+**MLA online da Stats Perform**, que não está na pasta. Vale o MLA de
+dezembro/2025, aplicável ao work order vigente (desde 2026-01-01, 36 meses).
+Pelo preâmbulo, o work order prevalece em conflito, mas não tem regra própria
+sobre esses temas.
+
+- **Limite (MLA 3(e))**: até 2.000.000 de chamadas por mês, teto de 20 por
+  segundo. Acima da base, a Stats Perform pode limitar.
+- **Excedente (MLA 3(e))**: US$ 1.500 por milhão adicional no mês, pagos em 30
+  dias da fatura. Em dólar; work order e aditivo são em BRL.
+- **Guardar dados**: não, ao menos não como base ou arquivo próprio.
+  - MLA 4(c): veda baixar em massa ou formar arquivos com os Licensed Materials.
+  - MLA 4(d): restringe publicar várias categorias ou temporadas em tabela ou
+    base pesquisável sem autorização escrita.
+  - MLA 10(b)(iii): no fim do contrato, devolver ou destruir os dados; a Stats
+    Perform pode pedir declaração de um officer.
+- **Uso permitido (work order, seção 4)**: só para exibir nos Permitted
+  Services (YouTube, Instagram, TikTok e X da CazéTV e app próprio), no Brasil
+  e em português, e administração interna estritamente necessária a isso.
+- **IA (work order e MLA 4(c))**: proíbe usar os dados para treinar, testar ou
+  apoiar modelos.
+- **Dados pessoais (MLA 19(c)(iii))**: não manter mais que o necessário.
+
+Contra o consumo medido (~160 mil chamadas/mês, parcial da `PRO-1222` de
+2026-12-02), estamos em ~8% do limite. O número não inclui quem chama a Opta
+direto (risco 23). O pico por segundo não foi conferido contra o teto de 20.
+Registrado na `PRO-1222` em 2026-12-03; a Gabi disse que o contrato não será
+mexido pelo time: é negociado direto com a Opta, por competição contratada.
+
+Leitura de msilva, não jurídica: duas peças esbarram nos termos — ver riscos 24
+e 25.
+
 ## Uso em produção
 
 No ar desde **30/03/2026**. Relatório de uso feito por Luís a pedido de
@@ -175,7 +215,8 @@ Cobrança da Opta: fixa até um limite de chamadas, por faixa adicional acima
 disso. Pedro Alves teria feito algum cache seletivo de dado pra reduzir
 custo (nível de detalhe não levantado). **Cuidado**: cachear resposta pode
 esbarrar em cláusula contratual que proíbe — não ficou claro qual, ver
-[[2026-10-09 Opta - O que é isso]].
+[[2026-10-09 Opta - O que é isso]]. **Respondido em 2026-12-03**: são as
+cláusulas 4(c) e 4(d) do MLA — ver § Termos do contrato.
 
 ## Visão de produto
 
@@ -218,6 +259,9 @@ n8n exportado em 19/10 e dos logs de API do Supabase do mesmo dia. Ordenado por 
 | 20 | **Ponto único de falha sem alerta**: se o Atualizador para, API, MCP e Golzinho caem juntos; em 23/10 ficou ~23h sem renovar e ninguém viu | incidente 22–26/10 | não |
 | 21 | Fluxos `[OPTA]` dependiam da conta `tech@livemode.com`; migrados para a SA `n8n-bigquery` em 23–26/10, credencial antiga não aposentada | incidente 22–26/10 | não |
 | 22 | Histórico de execução do n8n não passa de ~1 dia, apesar de `saveDataSuccessExecution: "all"` — impossível auditar falhas passadas | incidente 22–26/10 | não |
+| 23 | **Credencial do contrato fora do n8n**: Arthur Augusto usa outlet + segredo da conta no app da Central de Produção (repo `cazetv-central-de-producaoVF`) e num projeto pessoal no Claude; recebeu de [[Pessanha]]. Dois dos três finais que ele mandou batem com o [[Atualizador do Token Opta]]; o terceiro segredo não foi achado. O app chama a Opta direto, fora da [[Opta API]] — consumo não medido | Slack + fluxo n8n (03/12) | não |
+| 24 | Tabelas de gols e jogos no Supabase, gravadas pelo [[Golzinho]] e servidas pela [[Opta API]], podem contar como arquivo ou base própria (MLA 4(c) e 4(d)) | contrato (03/12) | não |
+| 25 | [[Opta MCP]] entrega os dados ao Claude; pode conflitar com a proibição de "apoiar modelos", conforme a leitura do texto original | contrato (03/12) | não |
 
 Só 5, 14, 15, 16 e 18 têm issue. O item 1 é o único com cara de incidente, não de
 dívida: a rotação derruba o fluxo e a [[Opta API]] juntos, então precisa de janela
@@ -226,7 +270,8 @@ anterior.
 
 ## Backlog de melhorias (não aprovado/priorizado ainda)
 
-- Achar quem é o responsável interno pelo contrato comercial.
+- ~~Achar quem é o responsável interno pelo contrato comercial.~~ Feito em
+  2026-12-03: Biar fechou, Carol está alinhada.
 - Implementar a rotação de chave planejada acima.
 - Investigar e corrigir de vez os 401s e o bug do `get_schedule`.
 - Migrar a credencial pra GCP Secret Manager.

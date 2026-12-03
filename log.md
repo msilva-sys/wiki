@@ -8155,3 +8155,11 @@ PR review, só aparece quando a página for lida.
 - Sem issue no Linear: sem prazo, não há o que abrir.
 - New: meetings/2026-12-02 1-1 Matheus - Thiago.md, projects/Agente de Revisão de Código.md
 - Updated: people/Thiago Saldanha.md, projects/Agent Flow.md, projects/Opta.md, index.md
+
+## [2026-12-03] ingest | Termos do contrato da Opta
+- Fonte: DM de Slack com Gabrielle Ferreira (2026-12-03), que leu os work orders da CazéTV e o MLA da Stats Perform de dez/2025. msilva não leu o contrato.
+- Limite de 2M chamadas/mês e 20/s, excedente de US$ 1.500 por milhão, sem base ou arquivo próprio, uso só nos canais da CazéTV, proibido apoiar modelos. Consumo ~160 mil/mês, ~8% do limite.
+- Respondidas: quem é o responsável pelo contrato (Biar fechou, Carol alinhada) e qual cláusula restringe cache (MLA 4(c)/4(d)).
+- Riscos novos: 23 (credencial do contrato com Arthur Augusto, verificado por final contra o n8n), 24 (tabelas do Golzinho), 25 (MCP e a cláusula de IA). 24 e 25 são leitura de msilva, não jurídica.
+- Registrado também na PRO-1222.
+- Updated: projects/Opta.md, people/Gabrielle Ferreira.md, index.md
