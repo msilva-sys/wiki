@@ -8225,3 +8225,7 @@ PR review, só aparece quando a página for lida.
 - Segunda rodada, com instruções próprias, só a fala da pessoa e busca no agente inteiro: histórico e "User" saíram, sem repetição; mas "Dados despriorizada até março" também saiu (passou do ponto); a correção segue com segunda antes de terça; custo igual. Acerto em primeiro 3 de 6.
 - Prova encerrada com o aceite de msilva; contêiner e volume do Postgres da prova apagados.
 - msilva decidiu: uma tabela do Mem0 por agente. Lembranças no Cloud SQL de produção; histórico interno do Mem0 só na memória do processo.
+
+## [2026-12-04] update | Memória dos agentes: o manifesto no desenho novo
+- A pedido de msilva, esbocei o manifesto do PM Agent no desenho novo: a declaração de memória vira lista de tipos do ledger (sem unidade, sem texto de busca, sem `fact`), a leitura de outro agente passa a ser declarada (o estágio do Portfólio) e o Mem0 fica fora do manifesto, no código do agente.
+- Updated: `syntheses/Memória dos agentes é conhecimento, não histórico.md`.

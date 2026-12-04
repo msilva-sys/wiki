@@ -324,6 +324,68 @@ Leitura minha, não discutida: como o custo é fixo por gravação, gravar a cad
 turno do chat soma uma chamada de ~7.800 tokens a cada mensagem. Gravar uma vez,
 no fim da conversa, divide esse custo pelo número de turnos.
 
+## O manifesto no desenho novo (2026-12-04, esboço)
+
+Pedido por msilva ("me mostre como ficaria o manifesto do pm agent"). Esboço meu,
+nada no código. Três mudanças, o resto igual:
+
+- **A declaração de memória vira declaração do ledger.** Fica só a lista de tipos
+  (gravar um tipo fora dela falha, como hoje). Saem a unidade de cada tipo (vira
+  chave opcional no metadata), a função do texto da busca por significado (o
+  ledger não tem busca) e o tipo `fact` (vai para o Mem0, dentro do agente).
+- **Leitura de outro agente declarada.** O PM Agent declara que lê o estágio
+  gravado pelo Portfólio; o Portfólio declararia o julgamento dos milestones
+  entregues gravado pelo PM Agent.
+- **A conferência da porta de mensagens** (os tipos de unidade que ela aceita
+  eram conferidos contra os da memória) sai ou passa a outra lista.
+
+Ficam iguais: quem responde pela unidade (a confirmação de ação continua; deixa
+de decidir fatos), as escritas externas com confirmação e todo o resto. O Mem0
+não entra no manifesto: cada agente o cria no próprio código, com a própria
+tabela. Em aberto: se o isolamento da memória por caso da avaliação o traz para o
+manifesto; esperar a implementação.
+
+O manifesto do PM Agent (`project_reporter`) ficaria assim:
+
+```python
+MANIFEST = Manifest(
+    key=KEY,
+    description='Dá o status de um projeto específico.',
+    prompts=(f"{KEY}/system-prompt",),
+    routers=(router,),
+    routines={
+        KEY: Routine(run=cron.run_round, alert=cron.alert),
+        cron.SNAPSHOT_ROUND: Routine(run=cron.run_snapshot_round, alert=cron.snapshot_alert),
+        cron.REPORT_ROUND: Routine(run=cron.run_report_round, alert=cron.report_alert),
+    },
+    writes=WRITES,
+    entrypoints={"run": run_entry, "chat": chat_entry},
+    messages=Messages(receive=converse_entry, units=(UNIT_PROJECT,), profile=Profile(
+        name="PM Agent",
+        covers="O andamento de um projeto: status, prazos, marcos, riscos, pendências e o report.",
+        examples=("como está o projeto Portal?", "o Portal vai atrasar?", "o que falta pra fechar o marco do Lançamento?"),
+    )),
+    evals={"report": report_suite},
+    # O que o agente grava no ledger. Só o tipo: a unidade vai no metadata, o conteúdo
+    # é do agente. Tipo fora da lista falha na gravação e na leitura.
+    ledger=Ledger(
+        types=(
+            "charge", "status_update", "reservation_outcome",  # reserva e desfecho
+            "snapshot",                                         # retrato diário
+            "report", "publication",                            # relatório e publicação
+            "delivery_outcome",                                 # julgamento do milestone entregue
+            "suggestion",                                       # feedback das sugestões
+            "action", "review",                                 # ação proposta e a decisão
+            "slack_message",                                    # mensagem publicada no Slack
+        ),
+        # Leitura de outro agente, por exceção declarada.
+        reads={"portfolio_analyst": ("stage",)},
+    ),
+    # Quem lidera o projeto no Linear confirma as ações sobre ele, além do admin.
+    unit_owner=lambda project_id: linear.get_project(project_id).lead_email,
+)
+```
+
 ## Tabelas
 
 Nenhuma tabela nova nossa.
