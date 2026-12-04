@@ -8163,3 +8163,65 @@ PR review, só aparece quando a página for lida.
 - Riscos novos: 23 (credencial do contrato com Arthur Augusto, verificado por final contra o n8n), 24 (tabelas do Golzinho), 25 (MCP e a cláusula de IA). 24 e 25 são leitura de msilva, não jurídica.
 - Registrado também na PRO-1222.
 - Updated: projects/Opta.md, people/Gabrielle Ferreira.md, index.md
+
+## [2026-12-04] synthesis | Agente revisor de código
+- Origem: sessão de `/design-doc` com msilva, seção por seção, sobre o MVP pedido por Thiago Saldanha em 02/12 (agente que revisa o código dos repos da livemode-org). Pedido confirmado na DM de msilva com a Gabi (03/12); não há gravação da conversa com o CTO.
+- Decisões de msilva: começa pelos 122 repositórios, sem piloto; reage a cada publicação, não por rotina diária; o agente abre PR com a correção e avisa o dono; fallback do aviso no #projetos, só depois de esgotar a procura do dono.
+- Medição de 04/12: 5.009 commits em 118 repositórios, 72% com e-mail da LiveMode; em 91 o autor mais frequente usa e-mail da LiveMode.
+- Em aberto: código saindo para o provedor do modelo e o Langfuse, prévia publicada a cada branch, configuração do aplicativo do Claude na organização, ligação com o Sentinela, n8n, custo, quem cria o aplicativo no GitHub.
+- New: `syntheses/Agente revisor de código.md`. Cópia no Linear (projeto Infra do Fluxo Agêntico), sem nomes.
+- Updated: `index.md`.
+
+## [2026-12-04] update | Agente revisor de código: cobrança em degraus
+- msilva pediu que o agente veja PR não mergeado depois de um intervalo e avise o dono de novo, como escalada de cobrança.
+- Desenho aprovado: rotina diária só para medir PR aberto; primeira cobrança ao dono em 3 dias, segunda ao dono e à próxima pessoa da procura em 7, terceira no #projetos em 14, contados da abertura; depois silêncio. Intervalos em configuração.
+- Em aberto (novo): PR ignorado trava a revisão do repositório, porque só há um PR do agente por repositório.
+- Updated: `syntheses/Agente revisor de código.md` (e o Document no Linear).
+
+## [2026-12-04] update | Agente revisor de código: agente cria e roda testes
+- Releitura do doc apontou três lacunas: correção aceita sem teste, falta de critério para ligar, item de segurança que prometia demais.
+- msilva decidiu: o agente cria e roda testes (sai o non-goal "não rodar o código"); recusou a etapa silenciosa antes de ligar ("o agente tem que ser proativo mesmo").
+- Desenho: máquina isolada por revisão (job no Cloud Run, molde do construtor de agentes), sem credencial de escrita; a rodada abre o PR. Item 4 de Security reescrito; item 8 novo (execução isolada); alternativa 6 invertida; Open Issue 10 nova (qual agente de código, mesma prova do construtor).
+- Conferido: nenhum repositório revisa PR de forma automática com o Claude; três o usam sob pedido.
+- Updated: `syntheses/Agente revisor de código.md`, o Document no Linear e a PRO-1800 (escopo).
+
+## [2026-12-04] synthesis | Memória dos agentes é conhecimento, não histórico
+- Conversa com msilva sobre rever a memória dos agentes: ele quer cada agente com memória própria e um framework de memória no lugar de código nosso. Estudo de ferramentas com 7 agentes (Mem0, Zep/Graphiti, Cognee, LangGraph Store/LangMem/Letta, Memory Bank e novatos, mais um estudo do Hindsight e uma verificação lendo código-fonte): nenhuma substitui a camada atual enquanto as regras leem dela.
+- A saída veio dele: separar histórico de conhecimento. O que aconteceu vai para um ledger (tabela operacional de logs, as duas tabelas de hoje com outro nome); memória é só conhecimento. Heurística de três perguntas aceita. Cada agente implementa a própria memória, Mem0 por padrão, incluindo a conversa em andamento; sem aprovação para lembrar; memória institucional gravada e lida por todos, por duas tools em comum; regra em código decide só pelo ledger; retratos diários no ledger.
+- Só conversa: sem ADR, issue ou código. Substituiria itens das ADRs 0021, 0053 e 0055. Sondagem local do Hindsight interrompida por ele antes de medir acertos (carga em 40 s; reordenação de ~45 s por pergunta em CPU).
+- Registrado o desfecho do Cognee, que faltava na wiki: não adotado em 2026-11-24 (Postgres 52 de 82, Cognee 42).
+- New: `syntheses/Memória dos agentes é conhecimento, não histórico.md`
+- Updated: `syntheses/Cognee como memória dos agentes e do time.md` (`superseded`, callout de desfecho), `projects/Agent Flow.md` (callout), `index.md`.
+
+## [2026-12-04] update | Memória dos agentes: o ledger, revisto
+- Segunda conversa do dia com msilva, só sobre o ledger. Li inteiros o ledger atual e quem o chama, a reserva das cobranças, a trava de rodada e a tabela de resultado de entregas: `agent_effects` guarda só ações confirmadas por pessoa; a trava de rodada não cobre envio em dobro; `delivery_outcomes` não é mecanismo de envio; absorver `agent_effects` pede transação comum com a escrita local do agente.
+- Decisões dele: formato de identificador montado por nós (que também é a trava), data e metadata; registro que nunca muda, com o desfecho como registro novo ("gosto do caminho A"); metadata em três níveis; com a memória no Mem0 o ledger fica só com a trava e o histórico que as regras leem, sem busca semântica, sem tool de consulta e sem registrar todo efeito por princípio; ledger geral, cada agente vê só o seu; uma tabela só. Não é para construir agora.
+- Isso revê três pontos da primeira conversa, marcados na página. Em aberto (novo): como o agente responde a pergunta sobre o histórico numa conversa; quais registros são conhecimento; o destino da régua de 82 perguntas; o nome.
+- Updated: `syntheses/Memória dos agentes é conhecimento, não histórico.md`, `index.md`.
+
+## [2026-12-04] update | Memória dos agentes: inventário das tabelas
+- msilva perguntou quais outras tabelas existem e quais sairiam no cenário novo. Conferido no código: 19 tabelas nossas mais 4 do LangGraph; 9 já estão sem leitor nem escritor (saem na PRO-1676 de qualquer jeito, incluindo `agent_facts` e `agent_actions`).
+- Pelo desenho saem `memory_links` e `agent_effects`; por proposta dele, também `intake_threads` (nenhuma decisão lê a situação da conversa) e `delivery_outcomes` (vai para o ledger). Ficam 6: o ledger e cinco de controle interno (trava de rodada, fila, trava de eventos do Slack, dois caches de análise).
+- Fechado o item em aberto das tabelas antigas.
+- Updated: `syntheses/Memória dos agentes é conhecimento, não histórico.md`.
+
+## [2026-12-04] update | Memória dos agentes: memória institucional adiada
+- msilva perguntou como o agente interage com a memória institucional, se ela é injetada e se confundiria com a memória própria. O risco de confusão é real (onde guardar, onde consultar, discordância entre as duas).
+- Decisão dele: "por enquanto não vamos ter memória institucional. complica muito por enquanto". Fica para o primeiro caso real de conhecimento que dois agentes precisem.
+- Sugestões para os pontos em aberto, aceitas por ele ("gosto das suas sugestões"): consulta exata ao ledger para perguntas sobre o histórico; levantar os tipos de registro e classificar; prova pequena do Mem0 antes de qualquer ADR; manter o nome "ledger". Nenhuma executada.
+- Updated: `syntheses/Memória dos agentes é conhecimento, não histórico.md`.
+
+## [2026-12-04] update | Memória dos agentes: levantamento dos registros pelo código
+- Terceira conversa do dia. Com o aval de msilva, classifiquei pelas três perguntas as etiquetas que os manifestos declaram (só código, sem contagem em produção).
+- Das dezesseis etiquetas reais, catorze são histórico (ledger), uma é mista (feedback) e uma é conhecimento (fatos). Candidatos a conhecimento: os fatos ensinados e o motivo escrito na resposta ao feedback. Caso que não cabe limpo: a dispensa de cobertura, um fato que a regra do relatório do A14 lê de forma exata.
+- Updated: `syntheses/Memória dos agentes é conhecimento, não histórico.md`.
+- Contagem em produção (Cloud SQL, só leitura, com aval): 1.995 registros; 3 fatos (1 rejeitado, 2 pendentes), nenhum motivo escrito no feedback (os 90 registros são reserva e publicação, sem resposta de pessoa). O Mem0 começa vazio, sem migração.
+
+## [2026-12-04] update | Memória dos agentes: prova do Mem0
+- Com o aval de msilva, prova em pasta de experimento e Postgres descartável. `mem0ai` 2.2.1 instala em Python 3.14 com as nossas versões. Histórico interno sempre em SQLite local (trocar por Postgres só por gambiarra); extração só acrescenta, nunca altera.
+- msilva decidiu seguir o encaixe do guia de integração (buscar antes, gravar a troca depois), com a versão aberta, e usar a chave do produto.
+- Rodada: ~7.800 tokens de entrada por gravação, mesmo para "ok"; guardou em português; histórico (cobrança, status) e a resposta do agente viraram lembrança; a correção para terça foi guardada mas a busca põe segunda antes; o recorte por pessoa do guia acertou 1 de 6 perguntas, a memória do agente inteira 5 de 6.
+- Updated: `syntheses/Memória dos agentes é conhecimento, não histórico.md`.
+- Segunda rodada, com instruções próprias, só a fala da pessoa e busca no agente inteiro: histórico e "User" saíram, sem repetição; mas "Dados despriorizada até março" também saiu (passou do ponto); a correção segue com segunda antes de terça; custo igual. Acerto em primeiro 3 de 6.
+- Prova encerrada com o aceite de msilva; contêiner e volume do Postgres da prova apagados.
+- msilva decidiu: uma tabela do Mem0 por agente. Lembranças no Cloud SQL de produção; histórico interno do Mem0 só na memória do processo.

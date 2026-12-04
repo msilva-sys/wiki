@@ -1,7 +1,7 @@
 ---
 type: synthesis
-status: active
-updated: 2026-10-09
+status: superseded
+updated: 2026-12-04
 aliases: [cognee, estudo cognee, memória do time, memória organizacional]
 tags: [agents, memory, knowledge-graph, agent-flow, harness, human-in-the-loop]
 ---
@@ -13,6 +13,18 @@ Aberta em 2026-10-05, a partir de [[Cognee - Introduction]]
 **candidato para resolver memória dos agentes e contexto do time /
 organização** — e quer estudá-lo antes de concluir qualquer coisa. Esta
 página é o caderno desse estudo.
+
+> [!warning] Desfecho — Cognee não adotado (2026-11-24); assunto continua em outra página
+> Registrado aqui em 2026-12-04; o caderno abaixo parou em 2026-10-09 e não
+> tinha o resultado. Em 2026-11-24 a prova da PRO-983 rodou com dados reais
+> (930 registros, 82 perguntas): o Postgres com tabela de ligações e vetores
+> acertou 52, o Cognee com Neo4j acertou 42, com leitura mais lenta e um
+> serviço a mais. msilva decidiu não usar o Cognee nem banco de grafo; a decisão
+> está na ADR 0053 do repositório (`docs/decisions/0053-...`) e os números no
+> `experiments/cognee/README.md` do worktree `pro-983`. PRO-870 e PRO-983 estão
+> Done. Uma reconferência em 2026-12-04 (versão 1.6.11) não achou nenhum motivo
+> da recusa que tenha deixado de valer. O assunto segue em
+> [[Memória dos agentes é conhecimento, não histórico]].
 
 Rastreado no Linear como [PRO-870](https://linear.app/projetos-livemode/issue/PRO-870/avaliar-uma-ferramenta-pronta-de-memoria-compartilhada-para-os-agentes)
 (Spike, Infra do Fluxo Agêntico, prazo 2026-10-09, relacionada à PRO-517) —

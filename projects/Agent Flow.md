@@ -2,7 +2,7 @@
 type: project
 status: active
 phase: build
-updated: 2026-12-03
+updated: 2026-12-04
 aliases: [LiveAgents, fluxo, fluxo de agentes, agent architecture, the agent project, A10 & A14]
 tags: [agents, llm, automation, onboarding, research]
 ---
@@ -28,6 +28,12 @@ tags: [agents, llm, automation, onboarding, research]
 > ([[Agente de Revisão de Código]]), não um plano para este projeto
 > (msilva, 2026-12-03). Ver [[2026-12-02 1-1 Matheus - Thiago]].
 
+
+> [!note] Memória dos agentes repensada, em conversa — msilva, 2026-12-04
+> Direção em teste, sem ADR nem código: memória é conhecimento, não histórico;
+> o que aconteceu vai para um ledger (tabela operacional de logs), cada agente
+> tem memória própria (Mem0 por padrão) e há uma memória institucional por
+> tools em comum. Ver [[Memória dos agentes é conhecimento, não histórico]].
 
 > [!danger] A5 Watcher deprioritized — msilva, 2026-08-24
 > [[2026-08-24 Deprioritize A5 Watcher as first-agent candidate]]: it's one
