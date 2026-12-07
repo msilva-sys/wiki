@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-03
+updated: 2026-12-07
 aliases: [opta]
 tags: [opta, transição, n8n]
 ---
@@ -217,6 +217,71 @@ custo (nível de detalhe não levantado). **Cuidado**: cachear resposta pode
 esbarrar em cláusula contratual que proíbe — não ficou claro qual, ver
 [[2026-10-09 Opta - O que é isso]]. **Respondido em 2026-12-03**: são as
 cláusulas 4(c) e 4(d) do MLA — ver § Termos do contrato.
+
+## Resultados entregues por msilva (medido em 2026-12-07)
+
+Registro para apontar depois (fechamento de combinados, conversa de
+desempenho). Separa o que já foi entregue do que está só previsto.
+
+### Tempo de resposta da [[Opta API]] — medido antes e depois
+
+Mesma fonte e mesmo método nas duas janelas: registros de requisição do Cloud
+Run do serviço `opta-api` (projeto `n8n-automation-hub-448718`), só respostas
+`200`, as 4.000 requisições mais recentes de cada janela.
+
+| Tipo de chamada | Antes (2026-11-24 a 26) | Depois (2026-12-02 a 04) | Variação |
+| --- | --- | --- | --- |
+| Repasse da Opta (`/v1/soccerdata`), metade das chamadas | 3,01 s | 1,35 s | −55% |
+| Repasse da Opta, 95% das chamadas | 8,02 s | 2,00 s | −75% |
+| Gols (`/v1/ourGoals`), metade das chamadas | 405 ms | 40 ms | −90% |
+| Gols, 95% das chamadas | 1,45 s | 0,11 s | −92% |
+
+- **O que mudou entre as janelas**: só os PRs de msilva. O repo `opta-api` não
+  tinha commit desde 2026-06-08; entre 30/11 e 01/12 entraram os PRs #2 a #9,
+  todos dele. Os que mexem em tempo de resposta: `#5` (a busca do token no
+  BigQuery deixa de travar o servidor enquanto espera — `PRO-1114`), `#6`
+  (resposta compactada — `PRO-1114`) e `#3` (conta do próprio serviço no lugar
+  do arquivo de chave — `PRO-1535`).
+- **A mistura de clientes não explica a queda**: desde 01/12 o [[Golzinho]]
+  passou a usar a API, mas os demais clientes, medidos à parte no log
+  `opta_proxy` (02 a 04/12), ficam em 1,23 s (metade) e 2,00 s (95%).
+- O "antes" bate com o que a `PRO-693` registrava em 2026-09-22 (~3,1 s nos
+  feeds), escrito pelo [[Luís Fernandez]].
+- (unverified: qual PR causou quanto. A leitura provável é o `#5`, porque
+  antes dele cada busca de token segurava todas as outras requisições, o que
+  explica a queda também nos gols, que nem usam o token. Confirmaria publicar
+  uma revisão sem o `#5` e medir; não vale o risco.)
+- Os registros de requisição do Cloud Run duram 30 dias: a janela "antes"
+  some por volta de 2026-12-24. Os números acima são o registro que fica.
+
+### Corte de gasto — feito
+
+- **Robô dos gols desligado em 2026-12-04** (`PRO-1767`, filha da `PRO-1222`).
+  A legenda automática custava cerca de **R$ 270/mês** de Gemini (R$ 810,63 no
+  trimestre set–nov no projeto de dados; 1.212 chamadas em 30 dias, R$ 0,27 por
+  legenda) e ninguém usava. É mais que toda a infra da Opta (~R$ 230/mês).
+  Fonte: parcial de 02/12 na `PRO-1222`; o levantamento que achou o gasto foi
+  de msilva, a decisão de desligar foi da [[Gabrielle Ferreira]] (02/12).
+  - O valor é antes do crédito do Google Cloud, que zera a fatura até ~jan/2027.
+    O corte vira dinheiro de verdade quando o crédito acabar.
+  - O gasto do robô com a OpenAI não foi medido. O serviço no Cloud Run segue
+    de pé, parado, até a `PRO-1798`.
+  - (unverified: a fatura de dezembro sem o Gemini. Confirma quando o mês
+    fechar, no relatório de faturamento.)
+- **22 chaves de API sem uso revogadas em 2026-12-02** (`PRO-694`). É risco a
+  menos, não dinheiro.
+
+### Previsto, ainda não entregue
+
+- **`PRO-1112`** (Backlog): a API passa a pedir o token à Opta sozinha e
+  guardá-lo em memória. Tira a consulta ao BigQuery de cada chamada: R$ 8/mês
+  medidos em set–out, perto de R$ 16 com o [[Golzinho]] na API (estimativa por
+  proporção), e mais um corte no tempo de resposta do repasse. Desligar o
+  [[Atualizador do Token Opta]] em si não economiza: a máquina do n8n custa o
+  mesmo. O ganho principal é segurança e o fim do ponto único de falha.
+- Correção ao que esta página diz acima ("token de 4h"): o token é **renovado**
+  a cada 4h, mas **dura entre 5 e 9 horas** (teste de 2026-12-03, na
+  `PRO-1112`), e um token novo não derruba o anterior.
 
 ## Visão de produto
 

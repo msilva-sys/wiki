@@ -8229,3 +8229,11 @@ PR review, só aparece quando a página for lida.
 ## [2026-12-04] update | Memória dos agentes: o manifesto no desenho novo
 - A pedido de msilva, esbocei o manifesto do PM Agent no desenho novo: a declaração de memória vira lista de tipos do ledger (sem unidade, sem texto de busca, sem `fact`), a leitura de outro agente passa a ser declarada (o estágio do Portfólio) e o Mem0 fica fora do manifesto, no código do agente.
 - Updated: `syntheses/Memória dos agentes é conhecimento, não histórico.md`.
+
+## [2026-12-07] query | Opta: resultados entregues por msilva (custo e tempo de resposta)
+- msilva pediu para registrar que o trabalho dele cortou gasto e melhorou a performance. A frase não valia para a `PRO-1112` (Backlog; R$ 8 a R$ 16/mês previstos, hoje cobertos pelo crédito), então o registro separa feito de previsto, com o aceite dele.
+- Medido no dia, registros de requisição do Cloud Run do `opta-api`, só `200`, 4.000 requisições por janela: repasse da Opta 3,01 s → 1,35 s (metade) e 8,02 s → 2,00 s (95%); gols 405 ms → 40 ms e 1,45 s → 0,11 s. Janelas 24–26/11 e 02–04/12. Entre elas, só os PRs #2 a #9 dele no repo. Os demais clientes, sem o Golzinho, ficam em 1,23 s / 2,00 s, então a mistura não explica.
+- Corte feito: robô dos gols desligado em 04/12 (`PRO-1767`), ~R$ 270/mês de Gemini, antes do crédito. Não verificado: fatura de dezembro e qual PR causou quanto da queda.
+- Correção registrada na página: o token da Opta é renovado a cada 4h mas dura de 5 a 9h (`PRO-1112`, teste de 03/12).
+- A janela "antes" some dos registros do Cloud Run por volta de 24/12 (retenção de 30 dias).
+- Updated: `projects/Opta.md`, `index.md`.
