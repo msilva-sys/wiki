@@ -8249,3 +8249,8 @@ PR review, só aparece quando a página for lida.
 - Linear: PRO-1800 vira issue-mãe (prazo 18/12), com sub-issues PRO-1816 a 1818 (MVP, 09/12) e PRO-1819 a 1822 (18/12). A revisão roda o Claude Code num job do Cloud Run, no lugar da prova do Agent SDK. Opta de 08/12 passa para 11/12 (PRO-1535, 1802, 1798); painel do proxy para 18/12 (PRO-671, etapas 1750 a 1752 em 16, 17 e 18/12). O corte das chaves antigas dos clientes da API da Opta continua em 08/12.
 - Decisões de msilva: código pode ir para o provedor do modelo (fica aberto só o registro no Langfuse); prévia das branches do agente aceita no MVP. msilva é administrador da `livemode-org` e cria o aplicativo do agente.
 - Updated: `syntheses/Agente revisor de código.md`, `index.md`.
+
+## [2026-12-07] ingest | Prep da Weekly de 07/12, primeiro gravado como histórico
+- msilva decidiu (07/12) gravar cada prep da Weekly e do Recap na wiki, para ter histórico; revê a decisão de 2026-11-17 de não gravar. Skills `weekly-prep` e `weekly-recap` atualizadas no `dotfiles`.
+- New: `meetings/2026-12-07 Weekly - Projetos e Tarefas (prep).md`, com a seção "Mudou durante o prep" (agente revisor com MVP em 09/12, Opta para 11/12, proxy para 18/12).
+- Updated: `index.md`.
