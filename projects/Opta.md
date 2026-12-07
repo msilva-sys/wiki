@@ -227,14 +227,28 @@ desempenho). Separa o que já foi entregue do que está só previsto.
 
 Mesma fonte e mesmo método nas duas janelas: registros de requisição do Cloud
 Run do serviço `opta-api` (projeto `n8n-automation-hub-448718`), só respostas
-`200`, as 4.000 requisições mais recentes de cada janela.
+`200`, todas as requisições de cada janela (21.299 e 11.533 de repasse; 4.139
+e 14.085 de gols).
 
 | Tipo de chamada | Antes (2026-11-24 a 26) | Depois (2026-12-02 a 04) | Variação |
 | --- | --- | --- | --- |
-| Repasse da Opta (`/v1/soccerdata`), metade das chamadas | 3,01 s | 1,35 s | −55% |
-| Repasse da Opta, 95% das chamadas | 8,02 s | 2,00 s | −75% |
-| Gols (`/v1/ourGoals`), metade das chamadas | 405 ms | 40 ms | −90% |
-| Gols, 95% das chamadas | 1,45 s | 0,11 s | −92% |
+| Repasse da Opta (`/v1/soccerdata`), metade das chamadas | 3,20 s | 1,36 s | −58% |
+| Repasse da Opta, 95% das chamadas | 9,20 s | 1,98 s | −78% |
+| Gols (`/v1/ourGoals`), metade das chamadas | 412 ms | 38 ms | −91% |
+| Gols, 95% das chamadas | 1,44 s | 0,07 s | −95% |
+
+> [!note] Correção no mesmo dia — números do conjunto completo
+> A primeira versão desta tabela usava as 4.000 requisições mais recentes de
+> cada janela (3,01 s → 1,35 s; 8,02 s → 2,00 s; 405 ms → 40 ms; 1,45 s →
+> 0,11 s). Ao exportar a evidência, a conta foi refeita com todas as
+> requisições. A conclusão não muda; os números acima são os que valem.
+
+- **Evidência bruta guardada** em
+  `C:\Users\msilva\Documents\opta-tempo-de-resposta-2026-12-07\` (quatro CSVs,
+  `resumo.csv` e `LEIAME.md` com o método). Sem IP, navegador, parâmetros de
+  URL, chave ou token. Fora do git: a pasta existe só nessa máquina.
+- **A região não explica a queda**: o repasse foi atendido em `us-east4` e os
+  gols em `southamerica-east1`, antes e depois.
 
 - **O que mudou entre as janelas**: só os PRs de msilva. O repo `opta-api` não
   tinha commit desde 2026-06-08; entre 30/11 e 01/12 entraram os PRs #2 a #9,
@@ -252,7 +266,7 @@ Run do serviço `opta-api` (projeto `n8n-automation-hub-448718`), só respostas
   explica a queda também nos gols, que nem usam o token. Confirmaria publicar
   uma revisão sem o `#5` e medir; não vale o risco.)
 - Os registros de requisição do Cloud Run duram 30 dias: a janela "antes"
-  some por volta de 2026-12-24. Os números acima são o registro que fica.
+  some por volta de 2026-12-24. O que fica é a exportação acima.
 
 ### Corte de gasto — feito
 

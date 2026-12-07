@@ -8237,3 +8237,9 @@ PR review, só aparece quando a página for lida.
 - Correção registrada na página: o token da Opta é renovado a cada 4h mas dura de 5 a 9h (`PRO-1112`, teste de 03/12).
 - A janela "antes" some dos registros do Cloud Run por volta de 24/12 (retenção de 30 dias).
 - Updated: `projects/Opta.md`, `index.md`.
+
+## [2026-12-07] query | Opta: evidência bruta do tempo de resposta exportada
+- A pedido de msilva, exportados os registros de requisição do Cloud Run das duas janelas (24–26/11 e 02–04/12), todas as respostas `200` de `/v1/soccerdata` e `/v1/ourGoals`: 51.056 linhas em quatro CSVs, em `C:\Users\msilva\Documents\opta-tempo-de-resposta-2026-12-07\`, com `LEIAME.md`. Sem IP, navegador, parâmetros de URL, chave ou token. Fora do git.
+- Conta refeita com o conjunto completo: repasse 3,20 s → 1,36 s (metade) e 9,20 s → 1,98 s (95%); gols 412 ms → 38 ms e 1,44 s → 0,07 s. A tabela da página foi corrigida, com a versão anterior (amostra de 4.000) citada.
+- Conferido: a região que atende é a mesma antes e depois (repasse em `us-east4`, gols em `southamerica-east1`).
+- Updated: `projects/Opta.md`, `index.md`.
