@@ -8,7 +8,10 @@ tags: [agent-flow, liveagents, github, design-doc, code-review, security]
 
 # Agente revisor de código
 
-Design doc montado com msilva em 2026-12-04 (sessão de `/design-doc`), seção por seção. Conteúdo aprovado em chat; implementação ainda não começou e não há issue no Linear. Cópia para sign-off do time no Linear, sem nomes de pessoas: [Design doc: agente revisor de código](https://linear.app/projetos-livemode/document/design-doc-agente-revisor-de-codigo-63709340720c) (projeto Infra do Fluxo Agêntico). Sistema-alvo: [[Agent Flow]] (repo `livemode-fluxo-agentico`).
+> [!note] Desmembrado em 2026-12-07, com MVP para 2026-12-09
+> O CTO pediu rapidez; msilva fixou o MVP para quarta, 09/12, e o resto para 18/12. Issue-mãe PRO-1800 (prazo 18/12). MVP: PRO-1816 (aplicativo, aviso do GitHub, escrita só em branch própria, ADR), PRO-1817 (revisão e teste em job no Cloud Run rodando o Claude Code, no lugar da prova do Agent SDK; ligado nos 122 só para o que mudar daqui em diante) e PRO-1818 (aviso ao dono pelos passos 1 e 2, com fallback no #projetos). Para 18/12: PRO-1819 (cobrança e recusa), PRO-1820 (passos 3 a 6), PRO-1821 (custo em cinco e primeira leitura dos 122) e PRO-1822 (suíte de avaliação). Para caber, a Opta de 08/12 passou para 11/12 e o painel do [[Airtable Proxy]] (PRO-671) para 18/12. O aplicativo do GitHub é criado por msilva, administrador da organização, combinado antes com o CTO.
+
+Design doc montado com msilva em 2026-12-04 (sessão de `/design-doc`), seção por seção. Conteúdo aprovado em chat. Em 2026-12-04 virou a issue PRO-1800. Cópia para sign-off do time no Linear, sem nomes de pessoas: [Design doc: agente revisor de código](https://linear.app/projetos-livemode/document/design-doc-agente-revisor-de-codigo-63709340720c) (projeto Infra do Fluxo Agêntico). Sistema-alvo: [[Agent Flow]] (repo `livemode-fluxo-agentico`).
 
 Origem: pedido falado de [[Thiago Saldanha]] a msilva em 2026-12-02 ("MVP de um agente que consiga revisar o código nos repos da livemode-org", nas palavras de msilva na DM a [[Gabrielle Ferreira]] em 03/12, que confirmou o alinhamento). Em 03/12 msilva propôs a ele por DM unir a ideia ao [[Sentinela]] e monitorar também o n8n; sem resposta até 04/12.
 
@@ -116,7 +119,13 @@ Depois do terceiro degrau o agente para de cobrar. Os intervalos ficam em config
 
 ## Open Issues
 
+> [!note] Resolvida em parte em 2026-12-07
+> msilva: "código indo pra provedor do modelo não tem problema". Fica aberto só o registro no Langfuse (guardar o código ou só o resultado).
+
 **1. O código sai para o provedor do modelo e para o Langfuse.** O registro de cada chamada guarda o que o modelo recebeu, o que incluiria o código e os segredos encontrados. Opções: aceitar como está; guardar no registro só o resultado, sem o código; excluir repositórios marcados como sensíveis. Próximo passo: perguntar a Thiago Saldanha.
+
+> [!note] Resolvida em 2026-12-07: prévia aceita no MVP
+> msilva escolheu aceitar a prévia das branches do agente, em vez de desligá-la projeto a projeto. Motivo: explorar o risco exige plantar instrução num repositório da própria organização, e a prévia ajuda o dono a ver a correção rodando. Rever se algum repositório tiver chave de produção nas variáveis de prévia.
 
 **2. Cada branch do agente publica uma prévia.** A Vercel e a Cloudflare estão instaladas em todos os repositórios e publicam uma prévia de cada branch. Se o agente for enganado e propuser código ruim, esse código roda numa prévia antes de alguém ler o PR. Opções: aceitar o risco; desligar a prévia para as branches do agente, projeto a projeto. Próximo passo: medir quantos repositórios publicam prévia e levar a Thiago Saldanha.
 

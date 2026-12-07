@@ -8243,3 +8243,9 @@ PR review, só aparece quando a página for lida.
 - Conta refeita com o conjunto completo: repasse 3,20 s → 1,36 s (metade) e 9,20 s → 1,98 s (95%); gols 412 ms → 38 ms e 1,44 s → 0,07 s. A tabela da página foi corrigida, com a versão anterior (amostra de 4.000) citada.
 - Conferido: a região que atende é a mesma antes e depois (repasse em `us-east4`, gols em `southamerica-east1`).
 - Updated: `projects/Opta.md`, `index.md`.
+
+## [2026-12-07] decision | Agente revisor de código: MVP para quarta, prévia e provedor do modelo aceitos
+- Fonte: preparação da Weekly com msilva (2026-12-07). O CTO pediu rapidez; msilva fixou o MVP para 09/12 e o resto para 18/12.
+- Linear: PRO-1800 vira issue-mãe (prazo 18/12), com sub-issues PRO-1816 a 1818 (MVP, 09/12) e PRO-1819 a 1822 (18/12). A revisão roda o Claude Code num job do Cloud Run, no lugar da prova do Agent SDK. Opta de 08/12 passa para 11/12 (PRO-1535, 1802, 1798); painel do proxy para 18/12 (PRO-671, etapas 1750 a 1752 em 16, 17 e 18/12). O corte das chaves antigas dos clientes da API da Opta continua em 08/12.
+- Decisões de msilva: código pode ir para o provedor do modelo (fica aberto só o registro no Langfuse); prévia das branches do agente aceita no MVP. msilva é administrador da `livemode-org` e cria o aplicativo do agente.
+- Updated: `syntheses/Agente revisor de código.md`, `index.md`.
