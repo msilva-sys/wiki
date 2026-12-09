@@ -1,7 +1,7 @@
 ---
 type: decision
 status: stable
-updated: 2026-09-04
+updated: 2026-12-09
 date: 2026-09-04
 decided_by: Luís Fernandez
 source: "sources/Direcionamento PRO-84 PRO-87.md (raw/2026-09-04 Direcionamento PRO-84 PRO-87.html)"
@@ -71,6 +71,13 @@ Dois pontos de atenção aceitos:
 - Migrar para o plano Pro (US$ 19/mês + uso) se os limites do free tier
   (14 dias, 3 usuários, 10k séries, 50 GB logs) forem estourados — sem
   gatilho definido ainda.
+- **Premissa do plano gratuito em revisão desde 2026-12-08.** A
+  [[Gabrielle Ferreira]] pediu a msilva um comparativo de custo e função
+  entre Grafana, PostHog e BigQuery, para o [[Thiago Saldanha]] e a
+  [[Carolina Bezerra]] decidirem entre assinar o Grafana e centralizar o
+  monitoramento numa ferramenta só. Segundo ela, o Saldanha é contra manter
+  ferramenta em plano gratuito. Nada decidido — ver
+  [[2026-12-08 1-1 Matheus - Gabrielle]].
 - Execução: criar a stack Grafana Cloud (região US East), importar os 2
   dashboards via API, recriar o alerta 429 com contact point no Slack,
   trocar os exporters para `autoexport` (`PRO-87`).

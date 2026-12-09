@@ -1,7 +1,7 @@
 ---
 type: person
 status: active
-updated: 2026-12-03
+updated: 2026-12-09
 aliases: [Gabrielle, Gabi]
 tags: [people, management]
 ---
@@ -73,6 +73,15 @@ primary technical contact ([[2026-08-24 Agent Flow discovery with Carol]]).
   Perform) a pedido de msilva — limite, excedente e armazenamento. Disse que o
   time não mexe no contrato (negociado direto, por competição) e que a Carol
   está alinhada com ele. Ver [[Opta]] § Termos do contrato.
+- **2026-12-08**: na 1:1 ([[2026-12-08 1-1 Matheus - Gabrielle]]) cobrou de
+  msilva **mais de um caminho antes de desenvolver** — ele seguiu uma ideia
+  única no [[Agente revisor de código]], e ela quer segunda e terceira
+  opções prontas para a automação de normalização. Pediu o **comparativo de
+  custo e função entre Grafana, PostHog e BigQuery**, para o
+  [[Thiago Saldanha]] e a [[Carolina Bezerra]] decidirem a assinatura.
+  Sobre o [[Agent Flow]]: quer explorar alternativas para ter segurança do
+  caminho (manter a infraestrutura e simplificar a criação de agentes, no
+  estilo do CrewAI que ela mesma testou), sem jogar fora o que foi feito.
 
 ## Aliases
 

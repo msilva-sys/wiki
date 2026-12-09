@@ -1,7 +1,7 @@
 ---
 type: project
 status: draft
-updated: 2026-12-03
+updated: 2026-12-09
 aliases: [agente de segurança, agente de vulnerabilidades, code review agent, revisor de código]
 tags: [agents, seguranca, github, code-review]
 ---
@@ -19,6 +19,14 @@ um dos 4 a que msilva reduziu a visão em 2026-10-01; msilva confirma
 do plano do CTO.
 
 ## Estado
+
+> [!note] Desatualizado desde 2026-12-04
+> O desenho, as decisões e o andamento vivem em
+> [[Agente revisor de código]] (issue-mãe `PRO-1800`). Em 2026-12-08 msilva
+> relatou à Gabi que a parte que recebe o aviso do GitHub e roda o agente
+> numa máquina isolada já está desenvolvida, e que faltam os critérios do
+> Saldanha — ver [[2026-12-08 1-1 Matheus - Gabrielle]]. O texto abaixo é o
+> retrato de 2026-12-03.
 
 Só o pedido existe. Sem prazo, sem issue no Linear, sem desenho, sem código.
 Entra **por cima** dos combinados de dezembro, sem substituir nenhum

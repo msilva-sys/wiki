@@ -8254,3 +8254,12 @@ PR review, só aparece quando a página for lida.
 - msilva decidiu (07/12) gravar cada prep da Weekly e do Recap na wiki, para ter histórico; revê a decisão de 2026-11-17 de não gravar. Skills `weekly-prep` e `weekly-recap` atualizadas no `dotfiles`.
 - New: `meetings/2026-12-07 Weekly - Projetos e Tarefas (prep).md`, com a seção "Mudou durante o prep" (agente revisor com MVP em 09/12, Opta para 11/12, proxy para 18/12).
 - Updated: `index.md`.
+
+## [2026-12-09] ingest | 1:1 Matheus - Gabrielle de 08/12
+- Fonte: anotações e transcrição do Gemini no Google Meet (documento do Drive anexado ao evento; sem cópia em `raw/`, sem nota no Granola). O evento não tem descrição no calendário. msilva pediu o resumo em chat e depois "salvar na wiki".
+- A transcrição atribui todas as falas à Gabrielle; quem disse o quê foi inferido pelo conteúdo. msilva corrigiu "Soldan" para Saldanha. Dois erros do resumo do Gemini registrados na página: Grafana "início em 2019" (é o plano de US$ 19/mês) e o limite de 1 milhão de eventos atribuído ao BigQuery (é do PostHog). "Chaves neósas" são as chaves ociosas da `PRO-694`.
+- Decidido na reunião: fechar a `PRO-1222` e abrir outra para o comparativo de custo de dezembro. Compromissos de msilva com issue: `PRO-694`, `PRO-1222`, `PRO-1800`. Sem issue no Linear: as alternativas para a automação de normalização e o comparativo Grafana × PostHog × BigQuery. Nenhuma issue criada ou alterada nesta operação.
+- Conflito registrado, não resolvido: na reunião msilva falou em 10 repositórios por dia e intervalo de uma hora; a síntese do agente revisor registra sorteio de 20% e 24 horas (`PRO-1832`).
+- `syntheses/Agente revisor de código.md` não foi tocada: tinha alteração de outra sessão ainda sem commit.
+- New: `meetings/2026-12-08 1-1 Matheus - Gabrielle.md`.
+- Updated: `people/Gabrielle Ferreira.md`, `people/Thiago Saldanha.md` (aliases Saldanha, Soldan, Saldan), `projects/Agente de Revisão de Código.md`, `decisions/2026-09-04 Use Grafana Cloud for Airtable Proxy production telemetry.md`, `index.md`.
