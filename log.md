@@ -8263,3 +8263,10 @@ PR review, só aparece quando a página for lida.
 - `syntheses/Agente revisor de código.md` não foi tocada: tinha alteração de outra sessão ainda sem commit.
 - New: `meetings/2026-12-08 1-1 Matheus - Gabrielle.md`.
 - Updated: `people/Gabrielle Ferreira.md`, `people/Thiago Saldanha.md` (aliases Saldanha, Soldan, Saldan), `projects/Agente de Revisão de Código.md`, `decisions/2026-09-04 Use Grafana Cloud for Airtable Proxy production telemetry.md`, `index.md`.
+
+## [2026-12-09] decision | Agente revisor de código: Codex mantido e freios de custo no desenho
+- Alteração feita em outra sessão em 2026-12-09 e ainda sem commit; gravada aqui a pedido de msilva ("comite e push"), sem mudar o texto.
+- A primeira revisão concluída num repositório real (`livemode-geradores`, 08/12) custou cerca de US$ 5,63 por estimativa. Depois de uma pesquisa de cerca de 55 SDKs, agentes e produtos prontos, só em documentação, msilva decidiu manter o Codex pela linha de comando (Alternatives Considered 16 a 20).
+- Desenho revisto, a implementar: o juiz confere só as correções refeitas (`PRO-1858`); a saída de cada comando ganha limite e a busca na web fica só em modo de cache (`PRO-1859`); teto de US$ 3 por revisão e custo no resumo por etapa (`PRO-1860`); a mensagem do Slack e a descrição do PR passam a ser escritas por um agente do LiveAgents (`PRO-1861`). As chaves das issues vêm do Linear, conferidas em 2026-12-09; a página não as cita.
+- Open Issue 8 nova: o modo de cache da busca faz pedido ao endereço aberto? Leitura só da mudança em produção desde 09/12 (`PRO-1857`, release #709).
+- Updated: `syntheses/Agente revisor de código.md`.
