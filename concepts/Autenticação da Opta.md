@@ -82,6 +82,9 @@ repassa o caminho que o cliente pediu e acrescenta o cabeçalho `Authorization`.
 - **Token vencido responde `401`.**
 - **Não existe código de renovação.** Quando o token vence, pede-se outro com
   outlet e segredo (2026-12-03).
+- **Descartar uma API key não derruba os tokens já pedidos com ela.** Eles
+  valem até completar as 8 horas (Ignacio Danza, e-mail de 2026-12-10). Quem
+  ainda usa a key antiga só para de funcionar na renovação seguinte.
 - **Um token novo não derruba o anterior.** Testado com dois tokens válidos ao
   mesmo tempo (2026-12-03); com três ou mais, não.
 - (unverified: o campo `expires_in` da resposta do passo 1. Nenhum código nosso
@@ -109,12 +112,16 @@ passo 1 para dentro da [[Opta API]], com outlet e segredo no Secret Manager.
 Em andamento com o fornecedor desde 2026-12-09, na `PRO-1230`. Caminho proposto
 por eles: criar uma segunda API key mantendo as duas secret keys; depois que a
 LiveMode passar para a key nova, descartar a antiga e trocar as secret keys uma
-de cada vez. Nada foi criado nem revogado até 2026-12-10.
+de cada vez.
+
+Em 2026-12-10 msilva pediu a geração da segunda API key. O fornecedor pediu os
+três primeiros caracteres da API key atual, para confirmar a conta, e respondeu
+que as duas API keys podem ficar ativas lado a lado pelo tempo que for preciso
+(Ignacio Danza, e-mail de 2026-12-10). A key nova ainda não foi entregue e nada
+foi revogado.
 
 ## Em aberto
 
-- O token pedido com uma API key continua valendo depois que ela é descartada,
-  até completar as 8 horas, ou cai na hora?
 - Ler o artigo `KB0015510` e conferir o passo 1 contra ele.
 - (unverified: o terceiro segredo do item 23 de [[Opta]], que não foi achado em
   lugar nenhum, pode ser a segunda secret key do contrato. Confirmaria comparar

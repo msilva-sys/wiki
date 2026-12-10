@@ -8284,3 +8284,9 @@ PR review, só aparece quando a página for lida.
 - Fonte: msilva, em sessão, citando o suporte da Stats Perform (2026-12-10). Sem registro escrito na conversa de e-mail.
 - As secret keys continuam funcionando até serem trocadas. A pergunta "as duas secret keys funcionam com a API key nova?" saiu de "Em aberto".
 - Updated: `concepts/Autenticação da Opta.md`.
+
+## [2026-12-10] ingest | Autenticação da Opta: respostas do fornecedor sobre o descarte da key antiga
+- Fonte: e-mail de Ignacio Danza de 2026-12-10 14:11 UTC, na conversa "CazeTV Technical support - API Keys" (Gmail de msilva; sem cópia em `raw/`), em resposta ao e-mail de msilva das 14:07 UTC que pediu a geração da segunda API key.
+- Respondido: tokens pedidos com a key antiga valem até completar as 8 horas depois do descarte; as duas API keys convivem pelo tempo necessário. As duas perguntas saíram de "Em aberto".
+- Pendente do lado de msilva: informar os três primeiros caracteres da API key atual, pedidos para confirmar a conta. O artigo `KB0015510` segue sem leitura; o fornecedor não comentou o link.
+- Updated: `concepts/Autenticação da Opta.md`.
