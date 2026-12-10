@@ -39,6 +39,15 @@ As secret keys continuam valendo até serem trocadas, o que inclui o período em
 que a API key nova já existe (msilva em 2026-12-10, citando o suporte da Stats
 Perform; sem registro escrito na conversa de e-mail).
 
+> [!warning] Correção 2026-12-10 — a conta já tem duas API keys
+> Ignacio Danza informou, por e-mail de 2026-12-10 (14:35 UTC), que a conta já
+> tem uma **segunda API key**, diferente da que usamos, e perguntou se cria uma
+> terceira. Ninguém do lado da LiveMode sabia dela. Quem a tem e se está em uso
+> é desconhecido. Ela não aparece nos repositórios `opta-api`, `opta-mcp` e
+> `livemode-opta-docs` (busca de 2026-12-10); os fluxos do n8n não foram
+> conferidos. O fornecedor identifica cada key pelos três primeiros caracteres;
+> os das duas estão na conversa de e-mail.
+
 Nenhum valor de outlet, segredo ou token está neste wiki. Onde ficam: ver
 "Como a LiveMode usa hoje", abaixo.
 
@@ -73,6 +82,14 @@ GET https://api.performfeeds.com/soccerdata/{feed}/{outlet}?_rt=b&_fmt=json
 
 Visto no código: o [[Opta MCP]] monta essa URL com o outlet fixo; a [[Opta API]]
 repassa o caminho que o cliente pediu e acrescenta o cabeçalho `Authorization`.
+
+**O outlet é a API key, e vai na URL de quem consome.** Cada cliente da
+[[Opta API]] escreve o outlet no caminho do pedido, e o site de docs o publica
+nos exemplos: em 2026-12-10 o valor atual aparecia 33 vezes em 21 arquivos dos
+três repositórios. Trocar a API key muda a URL de todo consumidor, a menos que a
+API passe a reescrever esse trecho do caminho. (unverified: se um token pedido
+com a key nova aceita a key antiga na URL. Confirmaria perguntar ao fornecedor
+ou testar com as duas keys ativas.)
 
 ## Validade e renovação
 
@@ -123,6 +140,8 @@ foi revogado.
 
 ## Em aberto
 
+- Quem tem a segunda API key da conta, quando foi criada e se está em uso.
+- Um token pedido com a API key nova funciona com a key antiga na URL do feed?
 - Ler o artigo `KB0015510` e conferir o passo 1 contra ele.
 - (unverified: o terceiro segredo do item 23 de [[Opta]], que não foi achado em
   lugar nenhum, pode ser a segunda secret key do contrato. Confirmaria comparar
