@@ -8306,3 +8306,9 @@ PR review, só aparece quando a página for lida.
 - Fonte: e-mail de msilva de 2026-12-10 15:24 UTC, na conversa "CazeTV Technical support - API Keys". Pede a terceira API key, avisa que todas as credenciais antigas serão trocadas e pergunta por dados de uso das duas keys existentes.
 - Linear: o comentário de 10/12 na `PRO-1230` foi atualizado com a segunda key desconhecida, o pedido da terceira e o achado de que a API key vai na URL de cada cliente. A hipótese sobre o terceiro segredo do item 23 saiu do comentário; continua nesta página.
 - Updated: `concepts/Autenticação da Opta.md`.
+
+## [2026-12-10] refactor | Callouts `[!msilva]` e a operação `notes` saem do schema
+- Decisão de msilva, depois de um levantamento de uso da wiki. Foram 9 callouts desde agosto: 8 em agosto e 1 em outubro, nenhum aberto. A regra de rodar `notes` no início de cada sessão também não era cumprida na prática.
+- Alternativas descartadas: manter como está, ou manter o `notes` só quando msilva pedisse. Escolhida a remoção: ideias de msilva entram pelo chat, como os pedidos de "registra na wiki" já fazem.
+- `CLAUDE.md`: saem o item `[!msilva]` das convenções de página, a seção `notes` e a verificação de callouts do `lint`; o prefixo `callout` sai da lista, e as entradas antigas que o usam ficam como estão.
+- As citações de callouts antigos nas páginas (ex.: `concepts/Agent Harness Template.md`) ficam como histórico.

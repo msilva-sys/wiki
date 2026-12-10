@@ -155,19 +155,6 @@ the schema into it.**
   underlying raw file — e.g. a link to the page `Airtable API docs` followed by
   `(raw/airtable-api.md)`. (Written out rather than shown as a live wikilink, so
   this example doesn't register as a broken link in Obsidian.)
-- **`[!msilva]` callouts**: msilva's own ideas, hypotheses, or opinions,
-  written directly onto a page in Obsidian — `> [!msilva] ...` — with no need
-  to go through a Claude Code session first. Kept verbatim; never rewritten or
-  "cleaned up" silently, same rule as any other quoted source. If it only
-  concerns the page it's on, it stays there permanently as an attributed
-  aside. If it bears on other pages too, fan it out the next time that area is
-  touched — cited as *"msilva, `[!msilva]` callout on [[Page]] (date), ..."*,
-  same evidentiary tier as a spoken meeting quote, promoted to `decisions/`
-  only once msilva confirms it's settled. Answered by the `notes` operation
-  (below) — discussed in chat, not inline on the page. Once talked through,
-  either deleted (outcome folded into the page or fanned out elsewhere) or
-  left in place if it's a standing opinion with nothing to action; either way
-  the actual reasoning lands in `log.md`, not just a marker that it happened.
 
 ## Idioma
 
@@ -251,29 +238,6 @@ and a smell for a `status: active` page — [[log]] and `lint` both rely on it.
 
 ## Operations
 
-### `notes`
-Search for and answer msilva's `[!msilva]` callouts. Can be triggered
-explicitly (msilva types `notes`) or on its own at the **start of every
-session**, automatically, before whatever the session is actually about —
-either way it's the same procedure:
-1. Search the vault for `[!msilva]` callouts not yet referenced in `log.md`
-   — that absence is what marks a callout unhandled. (Don't re-surface one
-   `log.md` already covers.)
-2. For each: read it in the context of the page it's on and discuss it with
-   msilva in chat — actually think about it, don't just acknowledge it.
-3. Once it's been talked through, resolve the callout **on the page**:
-   - if it needed action, fold the outcome into the page's real prose (or
-     fan it out per the rule below) and **delete the callout** — it was a
-     to-do marker, not a permanent fixture;
-   - if it's genuinely a standing personal opinion with nothing to action,
-     leave it in place as-is.
-4. Either way, append a `log.md` entry (prefix `callout`) with the actual
-   gist of what was
-   discussed and concluded — a few lines, same substance as any other log
-   entry, not a bare "seen" marker. This is the durable record of the
-   thinking (the chat itself isn't reliably re-readable by a later session),
-   and its presence is also what stops the callout being re-surfaced.
-
 ### `ingest <file or topic>`
 1. Read the raw source in full.
 2. Discuss the takeaways with msilva **before** writing.
@@ -348,8 +312,6 @@ Health check, report before changing anything:
   incompatible things. Read the bodies of pages edited more than twice.
 - broken wikilinks worth creating vs. worth deleting
 - decisions marked open in one page and settled in another
-- `[!msilva]` callouts not yet referenced in `log.md` — i.e. `notes` hasn't
-  caught them yet (should be rare, since `notes` also runs at session start)
 
 ### `log`
 Append-only. Never rewrite history. One entry per operation:
@@ -359,7 +321,8 @@ Append-only. Never rewrite history. One entry per operation:
 - New: concepts/Airtable Rate Limits.md
 - Updated: projects/Airtable Proxy.md, systems/Airtable Proxy.md
 ```
-Prefixes: `ingest` | `callout` | `query` | `synthesis` | `lint` | `refactor` | `decision`.
+Prefixes: `ingest` | `query` | `synthesis` | `lint` | `refactor` | `decision`.
+Older entries may carry `callout`, retired 2026-12-10 with the `notes` operation.
 
 ## Domain notes
 
