@@ -8325,3 +8325,9 @@ PR review, só aparece quando a página for lida.
   - `2026-11-30 Fechamento de combinados - novembro (prep)`: o "combinado 7" é a numeração da DM de 11:02, conferida no Slack; na tabela da prévia de dezembro o degrau é o 6. O subagente tinha lido isso como erro de contagem de novembro; não era.
 - Ficou para decisão de msilva: o link quebrado `[[Maluquinho]]` (criar a página), os itens prováveis da Opta (token de 8h, credencial do serviço, segunda e terceira API key, tabela de riscos, cache do BigQuery), o Cloud Run citado em `Construtor de agentes pelo MCP` e `Memória dos agentes` (falta conferir no repo), as 55 páginas `active` paradas e os arquivos fora do padrão de nome.
 - `syntheses/Agente revisor de código.md` fica fora deste commit: ela já tinha uma edição pendente de antes desta sessão, e a correção foi feita sobre ela.
+
+## [2026-12-10] synthesis | Agente revisor de código: o que entrou em produção em 09/12
+- Edição pendente de antes da sessão do lint, commitada a pedido de msilva junto com a correção do topo feita nesse lint.
+- Em produção desde 09/12: o juiz confere só as correções refeitas (PRO-1858, release #715), os três freios da máquina e o resumo por etapa mais rico (PRO-1860). Em PR, ainda não em produção: o limite de dez rodadas (PRO-1866) e a desistência da correção refeita que não mudou nada (PRO-1867).
+- Normalização pelo assistente (Interface 10): o nome do repositório é conferido pelo token comum de leitura da API (ADR 0046), que enxerga 178 repositórios; repositório sem o aplicativo aparece na situação como falha, com o motivo. Open Issues 4, 7 e 8 atualizadas (custo, limite da OpenAI na leitura inteira, modo de cache da busca).
+- Updated: `syntheses/Agente revisor de código.md`.
