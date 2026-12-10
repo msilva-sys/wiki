@@ -8279,3 +8279,8 @@ PR review, só aparece quando a página for lida.
 - Linear: comentário de andamento publicado na `PRO-1230` em 2026-12-10. Nenhum valor de credencial foi escrito no wiki.
 - New: `concepts/Autenticação da Opta.md`.
 - Updated: `systems/Atualizador do Token Opta.md`, `projects/Opta.md`, `index.md`.
+
+## [2026-12-10] ingest | Autenticação da Opta: secret keys valem até a troca
+- Fonte: msilva, em sessão, citando o suporte da Stats Perform (2026-12-10). Sem registro escrito na conversa de e-mail.
+- As secret keys continuam funcionando até serem trocadas. A pergunta "as duas secret keys funcionam com a API key nova?" saiu de "Em aberto".
+- Updated: `concepts/Autenticação da Opta.md`.

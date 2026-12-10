@@ -35,8 +35,9 @@ temporário**, e é o token que vai em cada consulta.
 
 O contrato da LiveMode tem **uma API key e duas secret keys**, segundo João Pedro
 Dobes, gerente de contas da Stats Perform no Brasil (e-mail de 2026-12-09).
-(unverified: se as duas secret keys valem ao mesmo tempo para a mesma API key.
-Confirmaria a resposta do fornecedor; ainda não foi perguntado.)
+As secret keys continuam valendo até serem trocadas, o que inclui o período em
+que a API key nova já existe (msilva em 2026-12-10, citando o suporte da Stats
+Perform; sem registro escrito na conversa de e-mail).
 
 Nenhum valor de outlet, segredo ou token está neste wiki. Onde ficam: ver
 "Como a LiveMode usa hoje", abaixo.
@@ -114,7 +115,6 @@ de cada vez. Nada foi criado nem revogado até 2026-12-10.
 
 - O token pedido com uma API key continua valendo depois que ela é descartada,
   até completar as 8 horas, ou cai na hora?
-- As duas secret keys funcionam ao mesmo tempo com a API key nova?
 - Ler o artigo `KB0015510` e conferir o passo 1 contra ele.
 - (unverified: o terceiro segredo do item 23 de [[Opta]], que não foi achado em
   lugar nenhum, pode ser a segunda secret key do contrato. Confirmaria comparar
