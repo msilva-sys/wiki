@@ -1,7 +1,7 @@
 ---
 type: system
 status: active
-updated: 2026-10-26
+updated: 2026-12-10
 aliases: [atualizador do token, renovador do token da opta, "[OPTA] Atualizador do Token Opta", opta_chaves_api]
 tags: [opta, n8n, bigquery, credencial]
 ---
@@ -40,11 +40,19 @@ Os consumidores leem sempre a linha mais recente
 | [[Golzinho]] | credencial n8n "Tech - Conta de Servico" |
 
 Consequência: **se este fluxo parar, a Opta inteira para algumas horas depois**,
-para todos os consumidores ao mesmo tempo. A validade exata do token não foi
-medida. Na falha de 2026-10-22, o último token gravado (2026-10-22 23:00 UTC) já
-dava `401` na Opta às 11:36 UTC do dia seguinte. Isso dá entre ~12 e ~20 horas de
-folga (unverified: a validade nominal está na resposta do OAuth, campo
-`expires_in`, que não foi lida).
+para todos os consumidores ao mesmo tempo. Na falha de 2026-10-22, o último token
+gravado (2026-10-22 23:00 UTC) já dava `401` na Opta às 11:36 UTC do dia
+seguinte.
+
+> [!warning] Correção 2026-12-10
+> Esta página estimava "entre ~12 e ~20 horas de folga". Errado: o token vale
+> **8 horas** (fornecedor, 2026-12-10; teste de 2026-12-03). Com renovação a
+> cada 4 horas, a folga depois de uma renovação perdida é de cerca de 4 horas.
+> O protocolo inteiro está em [[Autenticação da Opta]].
+>
+> A tabela de consumidores acima também envelheceu: o [[Golzinho]] passa pela
+> [[Opta API]] desde 2026-12-01 e não lê mais a tabela, e a API e o MCP rodam
+> com conta própria desde 2026-11-30 (`PRO-1535`).
 
 ## Credencial
 

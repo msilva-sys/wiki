@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-12-07
+updated: 2026-12-10
 aliases: [opta]
 tags: [opta, transição, n8n]
 ---
@@ -295,7 +295,14 @@ e 14.085 de gols).
   mesmo. O ganho principal é segurança e o fim do ponto único de falha.
 - Correção ao que esta página diz acima ("token de 4h"): o token é **renovado**
   a cada 4h, mas **dura entre 5 e 9 horas** (teste de 2026-12-03, na
-  `PRO-1112`), e um token novo não derruba o anterior.
+  `PRO-1112`), e um token novo não derruba o anterior. Em 2026-12-10 o
+  fornecedor confirmou **8 horas**; o protocolo está em
+  [[Autenticação da Opta]].
+- **`PRO-1230`** (Backlog): troca da credencial do contrato junto à Stats
+  Perform. Contato por e-mail aberto em 2026-12-09; o fornecedor propôs criar
+  uma segunda API key, manter as duas secret keys e descartar a antiga depois
+  da migração. Nada criado nem revogado até 2026-12-10. Perguntas em aberto em
+  [[Autenticação da Opta]].
 
 ## Visão de produto
 

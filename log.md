@@ -8270,3 +8270,12 @@ PR review, só aparece quando a página for lida.
 - Desenho revisto, a implementar: o juiz confere só as correções refeitas (`PRO-1858`); a saída de cada comando ganha limite e a busca na web fica só em modo de cache (`PRO-1859`); teto de US$ 3 por revisão e custo no resumo por etapa (`PRO-1860`); a mensagem do Slack e a descrição do PR passam a ser escritas por um agente do LiveAgents (`PRO-1861`). As chaves das issues vêm do Linear, conferidas em 2026-12-09; a página não as cita.
 - Open Issue 8 nova: o modo de cache da busca faz pedido ao endereço aberto? Leitura só da mudança em produção desde 09/12 (`PRO-1857`, release #709).
 - Updated: `syntheses/Agente revisor de código.md`.
+
+## [2026-12-10] ingest | Autenticação da Opta: resposta da Stats Perform de 10/12
+- Fonte: e-mails de 2026-12-09 e 2026-12-10 na conversa "CazeTV Technical support - API Keys" (Gmail de msilva; sem cópia em `raw/`), mais o que já estava na `PRO-1112` (código do Atualizador e testes de 2026-12-03) e o código de `opta-api` e `opta-mcp`. msilva pediu "registrar na wiki como essa auth funciona".
+- O fornecedor confirmou o desenho: API key + segredo + horário num hash, `POST` devolve o token, que vale 8 horas e vai como `Bearer`. O artigo `KB0015510` do portal deles exige login e não foi lido.
+- Correção: `systems/Atualizador do Token Opta.md` estimava a validade em 12 a 20 horas; são 8. A tabela de consumidores da mesma página foi marcada como envelhecida (Golzinho pela API desde 01/12, conta própria desde 30/11).
+- Novo: o contrato tem uma API key e duas secret keys (gerente de contas, 09/12). Hipótese não conferida: o terceiro segredo do item 23 de `projects/Opta.md` é a segunda secret key.
+- Linear: comentário de andamento publicado na `PRO-1230` em 2026-12-10. Nenhum valor de credencial foi escrito no wiki.
+- New: `concepts/Autenticação da Opta.md`.
+- Updated: `systems/Atualizador do Token Opta.md`, `projects/Opta.md`, `index.md`.
