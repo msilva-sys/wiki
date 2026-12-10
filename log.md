@@ -8312,3 +8312,16 @@ PR review, só aparece quando a página for lida.
 - Alternativas descartadas: manter como está, ou manter o `notes` só quando msilva pedisse. Escolhida a remoção: ideias de msilva entram pelo chat, como os pedidos de "registra na wiki" já fazem.
 - `CLAUDE.md`: saem o item `[!msilva]` das convenções de página, a seção `notes` e a verificação de callouts do `lint`; o prefixo `callout` sai da lista, e as entradas antigas que o usam ficam como estão.
 - As citações de callouts antigos nas páginas (ex.: `concepts/Agent Harness Template.md`) ficam como histórico.
+
+## [2026-12-10] lint | contradições confirmadas corrigidas
+- Lint completo reportado em chat. Checagens mecânicas por script; contradições nas páginas mexidas desde o lint de 2026-10-22 conferidas por 4 subagentes só de leitura, com os achados principais reconferidos.
+- Corrigidas inline, com marca "corrigido no lint de 2026-12-10" e sem apagar o texto antigo:
+  - `Plano de migração da API do Fluxo Agêntico para a Cloudflare` e a linha dela no `index.md`: o Cloud Run não é a decisão final; foi adiado em 2026-11-23 e a API segue na Vercel.
+  - `Opta` (risco 3) e `Opta API` (aviso do log): o [[Golzinho]] passa pela API desde 2026-12-01.
+  - `Agente revisor de código`: o parágrafo do topo dizia que só o teto de gasto e o resumo estavam em produção; PRO-1858 e os freios também estão desde 09/12.
+  - `Agente de Revisão de Código`: as seis perguntas abertas apontam para as respostas na síntese; o alias duplicado "revisor de código" saiu; "Agent Flow parado" corrigido.
+  - `Agent Flow`: o aviso de "parado" ganhou a nota de que o repo segue ativo (revisor, banco novo em 07/12, PRO-1803).
+  - `Gabrielle Ferreira` e a linha dela no `index.md`: ela não é dona do Agent Flow; dono é msilva, o rumo é do [[Thiago Saldanha]].
+  - `2026-11-30 Fechamento de combinados - novembro (prep)`: o "combinado 7" é a numeração da DM de 11:02, conferida no Slack; na tabela da prévia de dezembro o degrau é o 6. O subagente tinha lido isso como erro de contagem de novembro; não era.
+- Ficou para decisão de msilva: o link quebrado `[[Maluquinho]]` (criar a página), os itens prováveis da Opta (token de 8h, credencial do serviço, segunda e terceira API key, tabela de riscos, cache do BigQuery), o Cloud Run citado em `Construtor de agentes pelo MCP` e `Memória dos agentes` (falta conferir no repo), as 55 páginas `active` paradas e os arquivos fora do padrão de nome.
+- `syntheses/Agente revisor de código.md` fica fora deste commit: ela já tinha uma edição pendente de antes desta sessão, e a correção foi feita sobre ela.

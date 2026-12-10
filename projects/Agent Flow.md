@@ -2,7 +2,7 @@
 type: project
 status: active
 phase: build
-updated: 2026-12-04
+updated: 2026-12-10
 aliases: [LiveAgents, fluxo, fluxo de agentes, agent architecture, the agent project, A10 & A14]
 tags: [agents, llm, automation, onboarding, research]
 ---
@@ -27,6 +27,15 @@ tags: [agents, llm, automation, onboarding, research]
 > "Fluxo Agentico", o que ele pediu foi um agente novo e separado
 > ([[Agente de Revisão de Código]]), não um plano para este projeto
 > (msilva, 2026-12-03). Ver [[2026-12-02 1-1 Matheus - Thiago]].
+>
+> **Corrigido no lint de 2026-12-10 — "parado" não vale mais para o
+> repositório.** Continua fora dos combinados, mas o repo segue ativo: o
+> [[Agente revisor de código]] é um agente do LiveAgents e roda aqui (msilva
+> "seguiu com o que já existia no fluxo agêntico",
+> [[2026-12-08 1-1 Matheus - Gabrielle]]); o LiveAgents saiu do Supabase para o
+> banco do Google Cloud em 2026-12-07, e a PRO-1803 (registro único do que os
+> agentes fizeram) entrou na semana — ver
+> [[2026-12-07 Weekly - Projetos e Tarefas (prep)]].
 
 
 > [!note] Memória dos agentes repensada, em conversa — msilva, 2026-12-04

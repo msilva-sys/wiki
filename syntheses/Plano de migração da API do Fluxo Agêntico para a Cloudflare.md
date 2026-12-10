@@ -1,7 +1,7 @@
 ---
 type: synthesis
 status: superseded
-updated: 2026-11-23
+updated: 2026-12-10
 aliases: [migração da API pra Cloudflare, API na Cloudflare, sair da Vercel, apps/edge]
 tags: [agent-flow, cloudflare, vercel, infra, deploy]
 ---
@@ -12,6 +12,9 @@ tags: [agent-flow, cloudflare, vercel, infra, deploy]
 > A decisão final está em [[2026-11-23 A API e o painel do LiveAgents vão para o Cloud Run]]
 > (ADR 0048, PRO-1617): a API sai da Vercel para o Cloud Run, não para a Cloudflare.
 > Antes dela, no mesmo dia, valeu [[2026-11-23 A API e o painel do LiveAgents vão para a Cloudflare]], também superada.
+> **Corrigido no lint de 2026-12-10:** a decisão do Cloud Run também foi adiada
+> no mesmo dia (`status: deferred`). A API continua na Vercel por enquanto, e não
+> há decisão final de destino.
 > Esta página fica como registro do raciocínio de 2026-11-12.
 > Correções feitas em 2026-11-23, quando o destino ainda era a Cloudflare:
 > - **Estrutura**: a ADR 0048 recusa os dois Workers permanentes. No fim fica um

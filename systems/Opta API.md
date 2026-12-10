@@ -1,7 +1,7 @@
 ---
 type: system
 status: active
-updated: 2026-10-26
+updated: 2026-12-10
 aliases: [opta-api, opta api, proxy da opta, api interna da opta]
 tags: [opta, cloud-run, fastapi, supabase, bigquery]
 ---
@@ -104,6 +104,11 @@ logs do Cloud Run, 30 dias de retenção) e o status/latência das chamadas do p
 > aqui — e são ~86 mil chamadas/mês, contra os 1556 em 31 dias que o relatório de
 > 2026-08-25 mediu. Qualquer painel de uso construído só sobre este log mostra a
 > parte menor do consumo.
+>
+> **Superado em 2026-12-01:** o [[Golzinho]] passou a chamar a Opta por este
+> serviço, então o consumo dele entra no log a partir dessa data (ver [[Opta]]
+> § tempo de resposta, lint de 2026-12-10). O aviso vale para os relatórios
+> anteriores a 01/12.
 
 ## Riscos
 

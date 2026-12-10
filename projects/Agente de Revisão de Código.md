@@ -1,8 +1,8 @@
 ---
 type: project
 status: draft
-updated: 2026-12-09
-aliases: [agente de segurança, agente de vulnerabilidades, code review agent, revisor de código]
+updated: 2026-12-10
+aliases: [agente de segurança, agente de vulnerabilidades, code review agent]
 tags: [agents, seguranca, github, code-review]
 ---
 
@@ -15,8 +15,11 @@ repositórios da organização `livemode-org` no GitHub. Pedido de
 
 **Não faz parte do [[Agent Flow]].** Não é um dos 14 agentes do catálogo nem
 um dos 4 a que msilva reduziu a visão em 2026-10-01; msilva confirma
-(2026-12-03) que é agente novo e separado. O Agent Flow segue parado à espera
-do plano do CTO.
+(2026-12-03) que é agente novo e separado. ~~O Agent Flow segue parado à espera
+do plano do CTO.~~ **Corrigido no lint de 2026-12-10:** separado do catálogo, mas
+desde 2026-12-04 o revisor é um agente do LiveAgents e roda no repositório do
+Agent Flow (`livemode-fluxo-agentico`), que está ativo; ver
+[[Agente revisor de código]].
 
 ## Estado
 
@@ -34,6 +37,13 @@ Entra **por cima** dos combinados de dezembro, sem substituir nenhum
 2026-12-03.
 
 ## Perguntas em aberto
+
+> [!note] Respondidas em [[Agente revisor de código]] (lint de 2026-12-10)
+> As seis perguntas abaixo foram respondidas no design doc entre 2026-12-04 e
+> 2026-12-09: prazo e MVP, escopo (amostra na POC), modo de execução, o que
+> conta como problema (funcionamento e exposição de dado, não só
+> vulnerabilidade), construir ou montar, e destino dos achados. Ficam aqui
+> como retrato de 2026-12-03.
 
 - **Prazo e o que conta como MVP** — nada foi relatado.
 - **Escopo**: todos os repos da `livemode-org` ou um recorte; quais

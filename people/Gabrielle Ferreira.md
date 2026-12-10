@@ -1,7 +1,7 @@
 ---
 type: person
 status: active
-updated: 2026-12-09
+updated: 2026-12-10
 aliases: [Gabrielle, Gabi]
 tags: [people, management]
 ---
@@ -19,8 +19,11 @@ primary technical contact ([[2026-08-24 Agent Flow discovery with Carol]]).
 
 ## Owns / decides
 
-- Owns [[Agent Flow]] — *"é teu filho e teu projeto"* to msilva, with Luís as
-  consultant rather than validator.
+- ~~Owns [[Agent Flow]]~~ — **corrigido no lint de 2026-12-10:** a frase dela,
+  *"é teu filho e teu projeto"*, entrega o [[Agent Flow]] a msilva, com Luís
+  como consultor e não validador. Ela é a gestora de msilva; msilva é dono do
+  projeto (desde 2026-10-07) e [[Thiago Saldanha]] decide o rumo dele (desde
+  2026-11-30).
 - Product reviewer: tests work in homologation and returns it via Linear
   comments ([[2026-08-18 Product feedback in Linear, code review in Git]]).
 - Controls the in-house AI status readout — *"nosso repórter"*

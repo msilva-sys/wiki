@@ -2,7 +2,7 @@
 type: meeting-prep
 status: stable
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-10
 attendees: [Matheus Oliveira da Silva, Gabrielle Ferreira]
 aliases: [fechamento de novembro]
 tags: [combinados, fechamento, pdi, agent-flow, liveauth, opta]
@@ -46,7 +46,7 @@ Preparado com a skill `combinados-do-mes`, modo `preparar`, a pedido de [[Gabrie
 - **Ajuda:** escopo escrito, entrega no prazo ou antes.
 - **Atrapalha:** (1) trabalho próprio entra na frente sem renegociar (repete outubro); (2) risco percebido sem aviso ou com aviso tardio; (3) conversa e decisão escorregam, código sai.
 - **[[PDI Matheus 2026]]:** F1.2 igual a outubro; F1.1: "comuniquei depois de fazer a comparação"; F2.3 no LiveAuth. Fora do PDI: dimensionar combinados e data de recuo.
-- **Degrau de dezembro:** renegociar no dia, incluindo o trabalho próprio; risco vira mensagem antes do prazo. O combinado 7 foi reescrito no fechamento. A mensagem da prévia (11:02) mantém o texto antigo; a do fechamento (14:54) avisa que "o combinado 7 da prévia passa a valer assim".
+- **Degrau de dezembro:** renegociar no dia, incluindo o trabalho próprio; risco vira mensagem antes do prazo. O combinado 7 foi reescrito no fechamento (7 é a numeração da DM de 11:02; na tabela de [[2026-11-30 Combinados de dezembro (prep)]] o degrau é o 6 — esclarecido no lint de 2026-12-10, conferido na DM). A mensagem da prévia (11:02) mantém o texto antigo; a do fechamento (14:54) avisa que "o combinado 7 da prévia passa a valer assim".
 
 ## Fora do Linear
 
