@@ -8301,3 +8301,8 @@ PR review, só aparece quando a página for lida.
 - Conflito registrado: o gerente de contas falava em uma API key e duas secret keys (2026-12-09). A segunda key não aparece nos três repositórios do workspace `livemode-opta`; n8n não conferido. Dono e uso desconhecidos.
 - Achado ao conferir: o outlet é a própria API key e vai no caminho da URL de cada cliente da Opta API; o valor atual aparece 33 vezes em 21 arquivos, a maioria no site de docs. Trocar a key muda a URL de todo consumidor, a menos que a API reescreva o caminho. Nenhum valor foi escrito no wiki.
 - Updated: `concepts/Autenticação da Opta.md`.
+
+## [2026-12-10] ingest | Autenticação da Opta: pedida a terceira API key
+- Fonte: e-mail de msilva de 2026-12-10 15:24 UTC, na conversa "CazeTV Technical support - API Keys". Pede a terceira API key, avisa que todas as credenciais antigas serão trocadas e pergunta por dados de uso das duas keys existentes.
+- Linear: o comentário de 10/12 na `PRO-1230` foi atualizado com a segunda key desconhecida, o pedido da terceira e o achado de que a API key vai na URL de cada cliente. A hipótese sobre o terceiro segredo do item 23 saiu do comentário; continua nesta página.
+- Updated: `concepts/Autenticação da Opta.md`.
