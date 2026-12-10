@@ -8290,3 +8290,8 @@ PR review, só aparece quando a página for lida.
 - Respondido: tokens pedidos com a key antiga valem até completar as 8 horas depois do descarte; as duas API keys convivem pelo tempo necessário. As duas perguntas saíram de "Em aberto".
 - Pendente do lado de msilva: informar os três primeiros caracteres da API key atual, pedidos para confirmar a conta. O artigo `KB0015510` segue sem leitura; o fornecedor não comentou o link.
 - Updated: `concepts/Autenticação da Opta.md`.
+
+## [2026-12-10] ingest | Autenticação da Opta: confirmação da conta enviada ao fornecedor
+- Fonte: e-mail de msilva de 2026-12-10 14:19 UTC, na conversa "CazeTV Technical support - API Keys". Os três primeiros caracteres da API key atual foram enviados; o valor não está no wiki.
+- Linear: o comentário de 10/12 na `PRO-1230` foi atualizado com as respostas do fornecedor e o estado atual (falta receber a key nova; acesso ao portal de suporte ainda não pedido).
+- Updated: `concepts/Autenticação da Opta.md`.

@@ -115,7 +115,8 @@ LiveMode passar para a key nova, descartar a antiga e trocar as secret keys uma
 de cada vez.
 
 Em 2026-12-10 msilva pediu a geração da segunda API key. O fornecedor pediu os
-três primeiros caracteres da API key atual, para confirmar a conta, e respondeu
+três primeiros caracteres da API key atual, para confirmar a conta (enviados
+por msilva no mesmo dia, 14:19 UTC), e respondeu
 que as duas API keys podem ficar ativas lado a lado pelo tempo que for preciso
 (Ignacio Danza, e-mail de 2026-12-10). A key nova ainda não foi entregue e nada
 foi revogado.
