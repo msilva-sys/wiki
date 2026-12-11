@@ -75,3 +75,7 @@ leva o If/Then. Ela não dá um modelo para esse caso.
   Se… então, o <sistema> deve…") sem perder a clareza da ordem fixa?
   Para confirmar, teste com requisitos reais de um PRD ou design doc do
   time.
+
+## Ver também
+
+- [[How to Write an Effective Software Design Document]], outra referência sobre escrever documento técnico antes de construir.

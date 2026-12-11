@@ -8337,3 +8337,13 @@ PR review, só aparece quando a página for lida.
 - Referência geral, a pedido de msilva, sem projeto específico: nenhuma página de entidade foi atualizada.
 - New: `sources/EARS - Easy Approach to Requirements Syntax.md`.
 - Updated: `index.md`.
+
+## [2026-12-11] lint | contradições do revisor de código e EARS sem saída
+- Checagens mecânicas por script nas 247 páginas; leitura de contradições só no que mudou desde o lint de 2026-12-10 (`Agente revisor de código` e a página do EARS).
+- Mecânico: sem frontmatter faltando, sem status fora da convenção, sem órfãs. Links para `.html`/`.png` e as 7 transcrições do Gemini eram falsos positivos do script. 54 páginas `active` paradas há mais de 30 dias (eram 55).
+- Corrigidas inline em `syntheses/Agente revisor de código.md`, com marca "corrigido no lint de 2026-12-11" e sem apagar o texto antigo:
+  - Open Issue 4 e Resolved Issue "Varrer tudo ou revisar o que entra": a leitura inteira no primeiro contato saiu em 09/12 (PRO-1857); ela fica só na normalização.
+  - Open Issue 5: 20 de 168 repositórios sem autor com e-mail da LiveMode (revisão de 07/12), não 12 de 118.
+  - Nota de 09/12 no topo: a referência certa é a Interface 3, não "3 e 4".
+- `sources/EARS - Easy Approach to Requirements Syntax.md` ganhou "Ver também" para [[How to Write an Effective Software Design Document]].
+- Seguem para decisão de msilva as pendências do lint de 2026-12-10 (`[[Maluquinho]]`, itens da Opta, Cloud Run em `Construtor de agentes pelo MCP` e `Memória dos agentes`, páginas `active` paradas, nomes fora do padrão), mais as 4 imagens soltas em `raw/` que nenhuma página cita.
