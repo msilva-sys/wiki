@@ -8331,3 +8331,9 @@ PR review, só aparece quando a página for lida.
 - Em produção desde 09/12: o juiz confere só as correções refeitas (PRO-1858, release #715), os três freios da máquina e o resumo por etapa mais rico (PRO-1860). Em PR, ainda não em produção: o limite de dez rodadas (PRO-1866) e a desistência da correção refeita que não mudou nada (PRO-1867).
 - Normalização pelo assistente (Interface 10): o nome do repositório é conferido pelo token comum de leitura da API (ADR 0046), que enxerga 178 repositórios; repositório sem o aplicativo aparece na situação como falha, com o motivo. Open Issues 4, 7 e 8 atualizadas (custo, limite da OpenAI na leitura inteira, modo de cache da busca).
 - Updated: `syntheses/Agente revisor de código.md`.
+
+## [2026-12-11] ingest | EARS — Easy Approach to Requirements Syntax
+- Lida `https://alistairmavin.com/ears/` (WebFetch ao vivo, sem cópia em `raw/`, mesma regra do guia DORA).
+- Referência geral, a pedido de msilva, sem projeto específico: nenhuma página de entidade foi atualizada.
+- New: `sources/EARS - Easy Approach to Requirements Syntax.md`.
+- Updated: `index.md`.
