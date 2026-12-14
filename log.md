@@ -8347,3 +8347,10 @@ PR review, só aparece quando a página for lida.
   - Nota de 09/12 no topo: a referência certa é a Interface 3, não "3 e 4".
 - `sources/EARS - Easy Approach to Requirements Syntax.md` ganhou "Ver também" para [[How to Write an Effective Software Design Document]].
 - Seguem para decisão de msilva as pendências do lint de 2026-12-10 (`[[Maluquinho]]`, itens da Opta, Cloud Run em `Construtor de agentes pelo MCP` e `Memória dos agentes`, páginas `active` paradas, nomes fora do padrão), mais as 4 imagens soltas em `raw/` que nenhuma página cita.
+
+## [2026-12-14] ingest | prep da Weekly de 2026-12-14
+- Prep montado pela skill `/weekly-prep` a partir da agenda, do Linear e do [[2026-12-08 1-1 Matheus - Gabrielle]]; sem fonte em `raw/`.
+- Decidido no prep: prazo 2027-01-08 para a `PRO-1112`; datas do painel do proxy (`PRO-671`) a alinhar com a liderança; dois itens do 1:1 de 08/12 entram na semana sem issue.
+- Confirmado por msilva: o banco antigo do LiveAgents no Supabase já foi desligado (`PRO-1792`, 11/12), antes dos 22/12 do prep de 07/12.
+- New: `meetings/2026-12-14 Weekly - Projetos e Tarefas (prep).md`.
+- Updated: `index.md`.
