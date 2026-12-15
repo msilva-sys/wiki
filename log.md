@@ -8362,3 +8362,8 @@ PR review, só aparece quando a página for lida.
 - Não verificado: anotações das reuniões no Meetings do claude.ai (o login do Claude Code não lê).
 - New: `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`.
 - Updated: `index.md`.
+
+## [2026-12-14] synthesis | Agente revisor de código: aviso ao dono implementado
+- Item 6 (Aviso) atualizado: `PRO-1818` entrou em 14/12 (PRs #784 e #785, release #787, ADR 0075), com o desenho proposto confirmado por msilva. Dono achado pelos commits, aviso escrito por agente sem ferramenta, texto fixo como reserva, prova em três repositórios de teste. Ficam de fora `PRO-1820`, `PRO-1861` e a resposta do agente ao dono.
+- Escrito em 14/12 e commitado em 15/12 (estava pendente no início da sessão; registro feito agora).
+- Updated: `syntheses/Agente revisor de código.md`.
