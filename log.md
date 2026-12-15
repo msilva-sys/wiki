@@ -8354,3 +8354,11 @@ PR review, só aparece quando a página for lida.
 - Confirmado por msilva: o banco antigo do LiveAgents no Supabase já foi desligado (`PRO-1792`, 11/12), antes dos 22/12 do prep de 07/12.
 - New: `meetings/2026-12-14 Weekly - Projetos e Tarefas (prep).md`.
 - Updated: `index.md`.
+
+## [2026-12-15] ingest | prep do checkpoint do PDI com a Gabi
+- Skill `pdi-da-area`, modo `checkpoint`, para o "PDI | Matheus <> Gabi" de 15/12. Fontes: wiki, Linear (`PRO-1788`, `PRO-1789`, `PRO-1802`), DM com a Gabi, #projetos, Granola ("Agente de Skills", 19/11) e o painel no claude.ai (lido depois da troca de conta).
+- Painel em 15/12: registro vazio, status todos em "a iniciar", checkpoints quinzenais sem registro.
+- Evidências pedidas por msilva (avisos de escopo à Gabi e comparação de bancos na Opta e no LiveAgents) gravadas com data e fonte. Entrada de Checkpoint no painel, status e v3 ficam para depois da reunião, com o ok de msilva.
+- Não verificado: anotações das reuniões no Meetings do claude.ai (o login do Claude Code não lê).
+- New: `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`.
+- Updated: `index.md`.
