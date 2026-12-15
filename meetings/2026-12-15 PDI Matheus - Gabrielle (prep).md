@@ -14,6 +14,8 @@ Evento "PDI | Matheus <> Gabi", 16:00–16:45, sala RJ-5 Vôlei. Preparado com a
 
 **Estado do painel em 15/12:** registro vazio (nem a criação de 07/10 nem a validação de 13/10), todos os status em "a iniciar", stepper parado na validação. Os checkpoints quinzenais de 27/10, 10/11 e 24/11 não têm registro em lugar nenhum.
 
+**Atualizado em 15/12, depois do prep:** com o ok de msilva, o painel ganhou cinco entradas de registro retroativas (v1 de 07/10, v2 de 13/10, fechamentos de 27/10 e 30/11, 1:1 de 08/12) e os status propostos abaixo. A reunião foi remarcada para 2026-12-16, 14:00.
+
 Resultado da conversa e a v3: pendentes, entram depois da reunião.
 
 ## Status proposto

@@ -8367,3 +8367,8 @@ PR review, só aparece quando a página for lida.
 - Item 6 (Aviso) atualizado: `PRO-1818` entrou em 14/12 (PRs #784 e #785, release #787, ADR 0075), com o desenho proposto confirmado por msilva. Dono achado pelos commits, aviso escrito por agente sem ferramenta, texto fixo como reserva, prova em três repositórios de teste. Ficam de fora `PRO-1820`, `PRO-1861` e a resposta do agente ao dono.
 - Escrito em 14/12 e commitado em 15/12 (estava pendente no início da sessão; registro feito agora).
 - Updated: `syntheses/Agente revisor de código.md`.
+
+## [2026-12-15] refactor | registro retroativo e status no painel do PDI
+- Com o ok de msilva, gravadas no banco do painel (claude.ai) cinco entradas de registro: v1 (07/10), v2 (13/10), fechamentos de combinados de 27/10 e 30/11, 1:1 de 08/12. Status: F1.1, F1.2, F2.1 e F2.2 em andamento; F2.3 feito; F3.1 a iniciar.
+- Entrada de Checkpoint e v3 ficam para depois do "PDI | Matheus <> Gabi", remarcado para 2026-12-16, 14:00.
+- Updated: `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`.
