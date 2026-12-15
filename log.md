@@ -8372,3 +8372,8 @@ PR review, só aparece quando a página for lida.
 - Com o ok de msilva, gravadas no banco do painel (claude.ai) cinco entradas de registro: v1 (07/10), v2 (13/10), fechamentos de combinados de 27/10 e 30/11, 1:1 de 08/12. Status: F1.1, F1.2, F2.1 e F2.2 em andamento; F2.3 feito; F3.1 a iniciar.
 - Entrada de Checkpoint e v3 ficam para depois do "PDI | Matheus <> Gabi", remarcado para 2026-12-16, 14:00.
 - Updated: `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`.
+
+## [2026-12-15] refactor | evidências de F1 e F2 no painel do PDI
+- Com o ok de msilva, 14 entradas do tipo "Evidência" gravadas no banco do painel, de 15/10 a 08/12 (fontes: DM com a Gabi, #projetos, Linear, Granola e as páginas da wiki). Tipo novo, fora da lista do template `pdi-da-area`.
+- F2.2 marcada como feita (Recap de 15/10 e reunião de skills de 19/11).
+- Updated: `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`.

@@ -16,6 +16,8 @@ Evento "PDI | Matheus <> Gabi", 16:00–16:45, sala RJ-5 Vôlei. Preparado com a
 
 **Atualizado em 15/12, depois do prep:** com o ok de msilva, o painel ganhou cinco entradas de registro retroativas (v1 de 07/10, v2 de 13/10, fechamentos de 27/10 e 30/11, 1:1 de 08/12) e os status propostos abaixo. A reunião foi remarcada para 2026-12-16, 14:00.
 
+Na mesma tarde, também com o ok de msilva, entraram no painel 14 entradas do tipo "Evidência" (fora da lista de tipos do template): as desta página, mais o Recap de 15/10 (proposta de repositório único de skills, F2.2), a conversa de 20/10 com o Luís (chat ou rotas, F1.1), a comparação CrewAI ou LangGraph deixada em aberto (22/10, F1.1 parcial) e o pedido do CTO avisado à Gabi e ligado ao [[Sentinela]] (03/12, F2.1 e F1.2). Com o Recap de 15/10, a F2.2 chega a 2 de 2 e foi marcada como feita.
+
 Resultado da conversa e a v3: pendentes, entram depois da reunião.
 
 ## Status proposto
@@ -25,7 +27,7 @@ Resultado da conversa e a v3: pendentes, entram depois da reunião.
 | F1.1 Opções antes de decidir | Zero decisões sem checagem prévia | Em andamento: forte em infraestrutura, falha quando o pedido vem com pressa |
 | F1.2 Comunicar de forma assíncrona | Nada chega como novidade | Em andamento |
 | F2.1 Porquê de produto | 2 projetos + 1 conversa ativa | Em andamento, 1 de 2 |
-| F2.2 Conversas de produto | 2 reuniões com contribuição | Em andamento, 1 de 2 |
+| F2.2 Conversas de produto | 2 reuniões com contribuição | Feito, 2 de 2 (15/10 e 19/11) |
 | F2.3 Vender um projeto | 1 apresentação | Feito |
 | F3.1 Feedback direto | 1 feedback dado | A iniciar |
 
