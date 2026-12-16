@@ -1,7 +1,7 @@
 ---
 type: project
 status: draft
-updated: 2026-12-10
+updated: 2026-12-16
 aliases: [agente de segurança, agente de vulnerabilidades, code review agent]
 tags: [agents, seguranca, github, code-review]
 ---
@@ -28,7 +28,9 @@ Agent Flow (`livemode-fluxo-agentico`), que está ativo; ver
 > [[Agente revisor de código]] (issue-mãe `PRO-1800`). Em 2026-12-08 msilva
 > relatou à Gabi que a parte que recebe o aviso do GitHub e roda o agente
 > numa máquina isolada já está desenvolvida, e que faltam os critérios do
-> Saldanha — ver [[2026-12-08 1-1 Matheus - Gabrielle]]. O texto abaixo é o
+> Saldanha — ver [[2026-12-08 1-1 Matheus - Gabrielle]]. Em 2026-12-16 a Gabi
+> disse que o Saldanha quer os agentes de segurança como prioridade do início
+> de 2027 ([[2026-12-16 PDI Matheus - Gabrielle]]). O texto abaixo é o
 > retrato de 2026-12-03.
 
 Só o pedido existe. Sem prazo, sem issue no Linear, sem desenho, sem código.

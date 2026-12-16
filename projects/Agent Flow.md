@@ -2,7 +2,7 @@
 type: project
 status: active
 phase: build
-updated: 2026-12-10
+updated: 2026-12-16
 aliases: [LiveAgents, fluxo, fluxo de agentes, agent architecture, the agent project, A10 & A14]
 tags: [agents, llm, automation, onboarding, research]
 ---
@@ -36,6 +36,13 @@ tags: [agents, llm, automation, onboarding, research]
 > banco do Google Cloud em 2026-12-07, e a PRO-1803 (registro único do que os
 > agentes fizeram) entrou na semana — ver
 > [[2026-12-07 Weekly - Projetos e Tarefas (prep)]].
+>
+> **2026-12-16 — leitura da Gabi e de msilva no checkpoint do PDI.**
+> [[Gabrielle Ferreira]]: o projeto "ficou muito abstrato e era fácil se
+> perder nele". msilva: se o projeto seguir, é como plataforma de agentes,
+> como o Saldanha já disse (unverified: palavra exata na transcrição). A
+> prioridade do início de 2027 são os agentes de segurança, não este
+> catálogo. Ver [[2026-12-16 PDI Matheus - Gabrielle]].
 
 
 > [!note] Memória dos agentes repensada, em conversa — msilva, 2026-12-04

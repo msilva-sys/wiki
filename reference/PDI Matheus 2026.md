@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-10-13
+updated: 2026-12-16
 aliases: [PDI, meu PDI]
 tags: [pdi, carreira]
 ---
@@ -52,7 +52,30 @@ Princípio: *"Falar o difícil direto à pessoa, sem esperar ser perguntado."*
 
 ## Checkpoints
 Validação 13/10 · 30 dias 12/11 · CP1 13/10 · CP2 27/10 · CP3 10/11 ·
-CP4–5 24/11.
+CP4–5 24/11. Os quinzenais de 27/10, 10/11 e 24/11 não têm registro; o
+checkpoint de 60 dias aconteceu em 16/12 (ver abaixo).
+
+## Checkpoint de 60 dias — 2026-12-16
+
+Conversa em [[2026-12-16 PDI Matheus - Gabrielle]]; evidências por ação em
+[[2026-12-15 PDI Matheus - Gabrielle (prep)]]. A v3 ainda não foi escrita no
+painel.
+
+| Ação | Status em 16/12 |
+|---|---|
+| F1.1 Opções antes de decidir | Em andamento: falta nas decisões grandes de projeto, estrutura e fluxo |
+| F1.2 Comunicar de forma assíncrona | Em andamento, a mais avançada |
+| F2.1 Porquê de produto | Em andamento |
+| F2.2 Conversas de produto | Em andamento: a Gabi reverteu o "feito" |
+| F2.3 Vender um projeto | Feita |
+| F3.1 Feedback direto | A iniciar |
+
+Focos do próximo ciclo, na ordem da Gabi: (1) priorização, andamento e
+prazos, com menos desvio para outras frentes, medidos no projeto dos agentes
+de segurança priorizado para o início de 2027; (2) comparar caminhos em
+decisões grandes, inclusive de comportamento dos agentes; (3) feedback,
+começando por dizer quando discorda de um direcionamento dela ou da Carol.
+Visão de produto continua, sem ser a principal.
 
 ## Feedbacks de origem
 

@@ -1,7 +1,7 @@
 ---
 type: person
 status: active
-updated: 2026-10-22
+updated: 2026-12-16
 aliases: [Camila, Camila Xavier]
 tags: [people, projetos]
 ---
@@ -32,6 +32,12 @@ dia.
   todos os LiveScripts e projetos em execução; tema do PDI é adoção e uso
   real do que é entregue
   ([[2026-10-15 Papo de Projetos (rodada de PDIs)]]).
+- **Recebeu de msilva a frente de validação de skills do LiveStry**
+  (unverified: data, depois da reunião de 19/11): ele apresentou o projeto
+  em linguagem de produto, passou a arquitetura e os próximos passos que
+  imaginava e deixou a análise e as decisões com ela. Relatado por msilva e
+  confirmado por [[Gabrielle Ferreira]] em
+  [[2026-12-16 PDI Matheus - Gabrielle]].
 
 ## Open questions
 

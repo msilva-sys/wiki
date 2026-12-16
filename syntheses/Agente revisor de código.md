@@ -1,7 +1,7 @@
 ---
 type: synthesis
 status: draft
-updated: 2026-12-14
+updated: 2026-12-16
 aliases: [agente revisor de código, code reviewer, revisor de código, agente que revisa os repos]
 tags: [agent-flow, liveagents, github, design-doc, code-review, security]
 ---
@@ -16,6 +16,9 @@ tags: [agent-flow, liveagents, github, design-doc, code-review, security]
 
 > [!note] Base mantida e desenho revisto em 2026-12-09
 > A primeira revisão concluída num repositório real (`livemode-geradores`, 08/12, repositório inteiro) custou cerca de US$ 5,63 por estimativa, e msilva pediu para rever se o Codex era o melhor caminho. Depois de uma pesquisa de cerca de 55 SDKs, agentes e produtos prontos, só em documentação, msilva decidiu manter o Codex pela linha de comando e ajustar o desenho: o juiz confere só o que foi refeito, a saída de cada comando ganha limite, a busca na web fica só em modo de cache, a revisão ganha teto de US$ 3 e o resumo por etapa fica mais rico (Interface 3). O texto que chega ao dono, no Slack e no PR, passa a ser escrito por um agente do LiveAgents (Interface 6). ~~O teto de gasto e o resumo por etapa estão em produção desde 09/12 (PRO-1860); o resto ainda não está implementado.~~ **Corrigido no lint de 2026-12-10:** o juiz que confere só o refeito (PRO-1858), os freios da máquina e o resumo por etapa (PRO-1860) estão em produção desde 09/12, ~~como dizem as Interfaces 3 e 4~~ como diz a Interface 3 (corrigido no lint de 2026-12-11; a 4 é a escrita no GitHub). Seguem a implementar o texto escrito por um agente (Interface 6) e, ainda em PR, PRO-1866 e PRO-1867. As alternativas de base estão em Alternatives Considered, 16 a 20.
+
+> [!note] Prioridade para o início de 2027 e pedido de caminhos, 2026-12-16
+> No checkpoint do PDI ([[2026-12-16 PDI Matheus - Gabrielle]]), [[Gabrielle Ferreira]] disse que [[Thiago Saldanha]] quer priorizar os agentes de segurança para o início do ano, com roadmap, prazos e acompanhamento mais de perto. Ela ainda vai ler o documento da esteira de desenvolvimento, do qual este revisor é a peça em POC, e espera ver nele os caminhos possíveis, e não só o que foi feito. msilva disse que não pesou começar do zero contra reaproveitar a infraestrutura do [[Agent Flow]]; essa comparação não está em Alternatives Considered.
 
 Design doc montado com msilva em 2026-12-04 (sessão de `/design-doc`), seção por seção. Conteúdo aprovado em chat. Em 2026-12-04 virou a issue PRO-1800. Cópia para sign-off do time no Linear, sem nomes de pessoas: [Design doc: agente revisor de código](https://linear.app/projetos-livemode/document/design-doc-agente-revisor-de-codigo-63709340720c) (projeto Infra do Fluxo Agêntico). Sistema-alvo: [[Agent Flow]] (repo `livemode-fluxo-agentico`).
 

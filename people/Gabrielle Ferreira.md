@@ -1,7 +1,7 @@
 ---
 type: person
 status: active
-updated: 2026-12-10
+updated: 2026-12-16
 aliases: [Gabrielle, Gabi]
 tags: [people, management]
 ---
@@ -85,6 +85,13 @@ primary technical contact ([[2026-08-24 Agent Flow discovery with Carol]]).
   Sobre o [[Agent Flow]]: quer explorar alternativas para ter segurança do
   caminho (manter a infraestrutura e simplificar a criação de agentes, no
   estilo do CrewAI que ela mesma testou), sem jogar fora o que foi feito.
+- **2026-12-16**: conduziu o checkpoint de 60 dias do PDI de msilva
+  ([[2026-12-16 PDI Matheus - Gabrielle]]). Pôs priorização e prazos como
+  primeiro foco do próximo ciclo, depois comparação de caminhos em decisões
+  grandes e feedback. Disse que ela e a [[Carolina Bezerra]] querem ouvir
+  quando msilva discorda de um direcionamento. Ficou de ler o documento da
+  esteira de desenvolvimento. Relatou que o [[Thiago Saldanha]] quer os
+  agentes de segurança como prioridade do início de 2027.
 
 ## Aliases
 

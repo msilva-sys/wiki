@@ -1,7 +1,7 @@
 ---
 type: person
 status: active
-updated: 2026-12-09
+updated: 2026-12-16
 aliases: [Thiago, tsaldanha, Saldanha, Soldan, Saldan]
 tags: [people, leadership]
 ---
@@ -41,5 +41,11 @@ mesmo dia).
   [[Gabrielle Ferreira]] (2026-12-08), quer assinar tudo o que faz sentido,
   por segurança, e é contra manter ferramenta em plano gratuito. Espera o
   comparativo que msilva ficou de fazer.
+- **Quer os agentes de segurança como prioridade do início de 2027**,
+  segundo a [[Gabrielle Ferreira]], com quem falou em 15/12
+  ([[2026-12-16 PDI Matheus - Gabrielle]]). A Gabi pediu a msilva que marque
+  a conversa sobre o projeto também com ele. Segundo msilva, na mesma
+  reunião, ele já falou em usar o [[Agent Flow]] como plataforma de agentes
+  (unverified: palavra exata na transcrição).
 - Linha de reporte de msilva e escopo formal ainda não registrados
   (unverified: confirma-se quando dito por ele ou pela Gabi).

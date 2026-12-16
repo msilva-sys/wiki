@@ -8377,3 +8377,12 @@ PR review, só aparece quando a página for lida.
 - Com o ok de msilva, 14 entradas do tipo "Evidência" gravadas no banco do painel, de 15/10 a 08/12 (fontes: DM com a Gabi, #projetos, Linear, Granola e as páginas da wiki). Tipo novo, fora da lista do template `pdi-da-area`.
 - F2.2 marcada como feita (Recap de 15/10 e reunião de skills de 19/11).
 - Updated: `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`.
+
+## [2026-12-16] ingest | checkpoint do PDI com a Gabi (16/12)
+- Lida a transcrição do Gemini no Google Docs ("PDI | Matheus <> Gabi - 2026/12/16 14:03"); sem cópia em `raw/` nem nota no Granola. Todas as falas vêm no nome da Gabrielle; atribuição inferida pelo conteúdo.
+- Decidido na reunião: agentes de segurança como foco do início de 2027 (pedido do Saldanha, relatado pela Gabi); F2.2 volta para em andamento; focos do próximo ciclo na ordem priorização e prazos, comparação de caminhos, feedback.
+- Três leituras de nome ficam `(unverified)`: "Carol Dav"/"Carol Saldanha", "as minas" (Yasmin) e as frentes que tiraram o foco (LiveStry e LiveAuth).
+- Feedbacks pessoais ficam só na página da reunião e na do PDI. Sem issue nova no Linear. O documento da esteira de desenvolvimento não está na wiki.
+- Pendente: entrada de Checkpoint e v3 no painel do PDI, e o aviso à Gabi.
+- New: `meetings/2026-12-16 PDI Matheus - Gabrielle.md`.
+- Updated: `reference/PDI Matheus 2026.md`, `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`, `syntheses/Agente revisor de código.md`, `projects/Agente de Revisão de Código.md`, `projects/Agent Flow.md`, `projects/Opta.md`, `people/Gabrielle Ferreira.md`, `people/Thiago Saldanha.md`, `people/Camila Schueler.md`, `index.md`.
