@@ -1,7 +1,7 @@
 ---
 type: person
 status: active
-updated: 2026-10-16
+updated: 2026-12-16
 aliases: [Yasmin]
 tags: [people]
 ---
@@ -51,3 +51,7 @@ tags: [people]
   confirmada em chat por msilva, 2026-10-13). Luís sugeriu que ela e
   Matheus apresentassem a [[Opta]] pro time como dupla, sem ser pedido
   fechado.
+- **2026-12-16**: [[Gabrielle Ferreira]] vê msilva como dono de fato da
+  [[Opta]] e Yasmin em outras frentes; pede que ela não perca de vista o que
+  mudou no projeto. msilva mandou a ela um aviso das mudanças na semana de
+  07/12. Ver [[2026-12-16 PDI Matheus - Gabrielle]].

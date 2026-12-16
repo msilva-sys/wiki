@@ -8386,3 +8386,8 @@ PR review, só aparece quando a página for lida.
 - Pendente: entrada de Checkpoint e v3 no painel do PDI, e o aviso à Gabi.
 - New: `meetings/2026-12-16 PDI Matheus - Gabrielle.md`.
 - Updated: `reference/PDI Matheus 2026.md`, `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`, `syntheses/Agente revisor de código.md`, `projects/Agente de Revisão de Código.md`, `projects/Agent Flow.md`, `projects/Opta.md`, `people/Gabrielle Ferreira.md`, `people/Thiago Saldanha.md`, `people/Camila Schueler.md`, `index.md`.
+
+## [2026-12-16] ingest | nomes do checkpoint do PDI confirmados
+- msilva confirmou as três leituras da transcrição de 16/12: "Carol Dav"/"Carol Saldanha" são a Carolina Bezerra e o Thiago Saldanha; "as minas" é a Yasmin; as frentes que tiraram o foco são o LiveStry e o LiveAuth.
+- Marcas `(unverified)` correspondentes retiradas.
+- Updated: `meetings/2026-12-16 PDI Matheus - Gabrielle.md`, `projects/Opta.md`, `people/Yasmin Macedo.md`.

@@ -57,9 +57,8 @@ medição de uso do Nível 1. Se é a mesma entrega ampliada ou duas que se
 sobrepõem, está em aberto. Ver [[2026-12-02 1-1 Matheus - Thiago]].
 
 **2026-12-16**: [[Gabrielle Ferreira]] vê msilva como dono de fato do
-projeto, depois que ele pegou as dívidas técnicas, com a outra pessoa em
-outras frentes (unverified: [[Yasmin Macedo]]; a transcrição diz "as
-minas"). Pede que ela não perca de vista o que mudou. msilva mandou a ela um
+projeto, depois que ele pegou as dívidas técnicas, com a [[Yasmin Macedo]]
+em outras frentes. Pede que ela não perca de vista o que mudou. msilva mandou a ela um
 aviso das mudanças na semana de 07/12. Ver
 [[2026-12-16 PDI Matheus - Gabrielle]].
 

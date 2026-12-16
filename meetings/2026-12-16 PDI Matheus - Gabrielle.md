@@ -25,16 +25,15 @@ foi inferido pelo conteúdo. Nomes errados pela transcrição: "Cloud Fry"/"Clou
 FLIR" é a Cloudflare; "L agents" é o LiveAgents; "Soldan", "Sen", "Saudânia" e
 "Salha" são o [[Thiago Saldanha]]; "Marí"/"Mafia" é a
 [[Maria Fernanda Lemos]]; "lives", "Lest" e "livestream MCP" são o LiveStry;
-"Líia" é o Linear; "ópta"/"óbita" é a [[Opta]]. Três leituras seguem sem
-confirmação de msilva:
+"Líia" é o Linear; "ópta"/"óbita" é a [[Opta]]. Três leituras confirmadas por
+msilva em 2026-12-16:
 
-- "Carol Dav" e "Carol Saldanha" (unverified: lidos como [[Carolina Bezerra]]
-  e Thiago Saldanha, duas pessoas; o resumo do Gemini trata "Carol Saldanha"
-  como uma só).
-- "as minas"/"minim", na parte da Opta (unverified: lido como
-  [[Yasmin Macedo]], que divide o projeto com msilva).
-- "live pro live e pros livre", as frentes que tiraram o foco (unverified:
-  lido como LiveStry e [[LiveAuth]]).
+- "Carol Dav" e "Carol Saldanha" são [[Carolina Bezerra]] e Thiago Saldanha,
+  duas pessoas. **O resumo do Gemini trata "Carol Saldanha" como uma só, o
+  que está errado.**
+- "as minas"/"minim", na parte da Opta, é a [[Yasmin Macedo]].
+- "live pro live e pros livre", as frentes que tiraram o foco, são o LiveStry
+  e o [[LiveAuth]].
 
 ## Decisões
 
@@ -136,8 +135,8 @@ confirmação de msilva:
 - msilva: ainda não conseguiu vender o [[LiveAuth]] como melhor do que cada
   projeto pôr a própria trava de domínio.
 - Gabi: a Opta ficou com msilva como dono de fato, depois que ele pegou as
-  dívidas técnicas; a outra pessoa do projeto está em outras frentes e não
-  pode perder de vista o que mudou. A área não trabalha com dono único de
+  dívidas técnicas; a [[Yasmin Macedo]] está em outras frentes e não pode
+  perder de vista o que mudou. A área não trabalha com dono único de
   projeto. msilva: mandou a ela, na semana anterior, um aviso do que mudou.
 
 ### F3.1 — feedback
@@ -159,8 +158,8 @@ confirmação de msilva:
 
 - Gabi: msilva tem dificuldade de ficar num projeto só. O combinado da
   primeira quinzena era olhar só para o agente (a transcrição diz "para
-  dezembro, para novembro"), e ele foi para outras frentes. Ela acha que as
-  dívidas técnicas de projetos anteriores o puxam.
+  dezembro, para novembro"), e ele foi para o LiveStry e o [[LiveAuth]]. Ela
+  acha que as dívidas técnicas de projetos anteriores o puxam.
 - Gabi: o Fluxo Agêntico ficou abstrato demais como projeto, fácil de se
   perder nele.
 - msilva: concorda com o desvio e o atribui a senso de dono: vê algo a fazer
