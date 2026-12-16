@@ -79,11 +79,13 @@ msilva em 2026-12-16:
   Gabi ainda não tinha lido. Ela espera ver ali se o que foi feito faz
   sentido e quais são os outros caminhos, "sem se preocupar se já perdeu
   tempo". O documento não está na wiki.
-- **Como o foco de priorização vira combinado na v3.** A conversa definiu o
-  tema, não o texto nem a meta. A proposta do prep (F1.3, renegociar no dia o
-  que entra fora dos combinados) é próxima, mas não foi discutida.
-- **Cadência e data do próximo checkpoint.** Não foi tratado. O prep propunha
-  voltar ao bimestral da área, por volta de 15/02/2027.
+- ~~**Como o foco de priorização vira combinado na v3.**~~ Resolvido por
+  msilva no mesmo dia, na v3 do [[PDI Matheus 2026]]: Foco 1 "Priorizar e
+  cumprir o combinado" (F1.1 roadmap dos agentes de segurança, F1.2
+  renegociar no dia, F1.3 deixar as outras frentes com quem cuida delas).
+  A Gabi ainda vai conferir.
+- **Cadência e data do próximo checkpoint.** Não foi tratado. A v3 volta ao
+  bimestral, com CP2 por volta de 15/02/2027, a confirmar com a Gabi.
 - **Os desvios de foco vêm da abstração do Fluxo Agêntico ou de msilva?** A
   Gabi quer que o projeto novo, com roadmap e prazos claros, responda.
 - **A conversa com o Saldanha sobre o projeto.** A Gabi contou que em 15/12

@@ -18,7 +18,7 @@ Evento "PDI | Matheus <> Gabi", 16:00–16:45, sala RJ-5 Vôlei. Preparado com a
 
 Na mesma tarde, também com o ok de msilva, entraram no painel 14 entradas do tipo "Evidência" (fora da lista de tipos do template): as desta página, mais o Recap de 15/10 (proposta de repositório único de skills, F2.2), a conversa de 20/10 com o Luís (chat ou rotas, F1.1), a comparação CrewAI ou LangGraph deixada em aberto (22/10, F1.1 parcial) e o pedido do CTO avisado à Gabi e ligado ao [[Sentinela]] (03/12, F2.1 e F1.2). Com o Recap de 15/10, a F2.2 chega a 2 de 2 e foi marcada como feita.
 
-**Resultado da conversa:** [[2026-12-16 PDI Matheus - Gabrielle]]. A Gabi devolveu a F2.2 para "em andamento" e pôs priorização e prazos como primeiro foco do próximo ciclo. A v3 no painel segue pendente.
+**Resultado da conversa:** [[2026-12-16 PDI Matheus - Gabrielle]]. A Gabi devolveu a F2.2 para "em andamento" e pôs priorização e prazos como primeiro foco do próximo ciclo. A v3 entrou no painel em 16/12 (ver [[PDI Matheus 2026]]).
 
 ## Status proposto
 

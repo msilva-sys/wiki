@@ -11,71 +11,81 @@ tags: [pdi, carreira]
 Espelho em markdown do painel (`pdi-da-area`, skill). Painel vivo:
 https://claude.ai/code/artifact/e46d94a6-53e9-4b5b-9977-7f297dc61033
 
-Liderança: Gabrielle Ferreira · Revisão a cada 15 dias (desvio do padrão
-bimestral da área) · **v2 — validada com Gabrielle (13/10/2026)**.
+Liderança: Gabrielle Ferreira · Revisão a cada 2 meses · **v3 — checkpoint
+de 16/12/2026, para Gabrielle conferir** (ver
+[[2026-12-16 PDI Matheus - Gabrielle]]).
 
-## Foco 1 — Comunicar decisões antes de agir
-Princípio: *"Antes de decidir, trago as opções."*
+## Foco 1 — Priorizar e cumprir o combinado
+Princípio: *"O que foi priorizado vem antes do que eu vejo para fazer."*
+
+| Ação | 30d | Evidência | Meta 60d (até 14/02/2027) |
+|---|---|---|---|
+| F1.1 Montar o roadmap dos agentes de segurança, com entregas e datas | ✓ | projeto no Linear com milestones datados, validado com Gabrielle e Saldanha | roadmap validado até 09/01; toda entrega no prazo ou com data nova antes de vencer |
+| F1.2 Renegociar no mesmo dia o que entra fora do combinado, inclusive dívida técnica que eu mesmo puxo; em segurança, avisar mais | ✓ | mensagem a Gabrielle no mesmo dia, com o que entra e o que atrasa | nenhum trabalho fora do combinado aparece pela primeira vez no fechamento do mês |
+| F1.3 Deixar as outras frentes com quem cuida delas (Opta: Yasmin; LiveStry: Camila) | | aviso a quem cuida, junto da mudança | nenhuma mudança minha nessas frentes sem aviso |
+
+## Foco 2 — Entender e comparar antes de construir
+Princípio: *"Antes de construir, entendo o problema e comparo caminhos."*
 
 | Ação | 30d | Evidência | Meta 60d |
 |---|---|---|---|
-| F1.1 Trazer opções comparadas antes de decisão técnica relevante | ✓ | mensagem assíncrona ou tópico no 1:1 com as opções comparadas, registrado antes do código | zero decisões técnicas relevantes implementadas sem essa checagem prévia |
-| F1.2 Comunicar decisões em geral de forma assíncrona e frequente | ✓ | atualização assíncrona (Slack/Linear) na mesma semana da decisão | nenhuma decisão relevante chega ao 1:1 ou ao Recap como novidade |
+| F2.1 Comparar 2 ou 3 caminhos nas decisões grandes (projeto, estrutura, fluxo, comportamento dos agentes), inclusive começar do zero contra reaproveitar | ✓ | documento ou mensagem com os caminhos, antes do código | todas as decisões grandes dos agentes de segurança com comparação registrada |
+| F2.2 Explicar onde a solução se encaixa no todo antes da proposta técnica (esteira, Sentinela, outras áreas) | | seção de produto no documento e uma conversa ativa registrada | a esteira e mais um projeto com essa seção, e 1 conversa com outra área |
+| F2.3 Participar ativamente de conversas de produto | | contribuição registrada na ata | 2 reuniões com contribuição registrada |
 
-## Foco 2 — Desenvolver visão de produto
-Princípio: *"Antes de desenhar a solução, entendo o problema de negócio."*
-
-| Ação | 30d | Evidência | Meta 60d |
-|---|---|---|---|
-| F2.1 Explicitar o "porquê de produto" antes da proposta técnica — como ela se conecta/escala com a arquitetura da empresa, buscando ativamente pessoas/áreas que ajudem a entender o que ainda não conheço *(ampliada v2)* | | seção/nota no discovery, anterior à proposta técnica, cobrindo porquê de produto, arquitetura e, quando aplicável, conversa ativa | 2 projetos + 1 conversa ativa registrada com outra área/pessoa |
-| F2.2 Participar ativamente de conversas de produto | | contribuição de produto registrada na ata/notas da reunião | 2 reuniões com contribuição registrada |
-| F2.3 "Vender" um projeto próprio em termos de valor de negócio | | apresentação ou documento curto, focado em valor | 1 apresentação ou documento feito |
-
-## Foco 3 — Dar feedback direto *(novo v2, separado de F1.3)*
+## Foco 3 — Dar feedback direto
 Princípio: *"Falar o difícil direto à pessoa, sem esperar ser perguntado."*
 
 | Ação | 30d | Evidência | Meta 60d |
 |---|---|---|---|
-| F3.1 Dar ao menos um feedback direto a um colega | ✓ | registro de quando e a quem, na aba Registro | 1 feedback direto dado |
+| F3.1 Dar um feedback direto a um colega | | registro de quando e a quem | 1 feedback dado |
+| F3.2 Dizer a Gabrielle ou a Carol quando discordar de um direcionamento | ✓ | fala ou mensagem registrada | pelo menos 1 discordância dita e registrada |
+| F3.3 Voltar ao assunto depois de digerir | | mensagem até 2 dias úteis depois da conversa | toda dúvida ou discordância que surgir depois volta nesse prazo |
 
-## Rituais *(revisado v2 — Luís sai da empresa, ritual fundido no Recap)*
-- **Toda semana, no Recap da Semana** — trazer uma decisão recente (caso
-  tenha) e mostrar onde foi comunicada antes de agir; trazer um exemplo de
-  discovery da semana (caso tenha) mostrando as perguntas feitas. Tags:
-  F1.1 · F1.2 · F2.1 · F2.2
+## Status em 16/12/2026
+
+Em andamento: F2.1, F2.2, F2.3 (as antigas F1.1, F2.1 e F2.2). A iniciar:
+F1.1, F1.2, F1.3, F3.1, F3.2, F3.3.
+
+## Rituais
+- **Weekly de segunda** — conferir o roadmap e dizer o que entrou fora do
+  combinado. F1.1 · F1.2 · F1.3
+- **Recap de quinta** — trazer uma decisão comparada, uma conversa de
+  produto ou um discovery da semana, se houver. F2.1 · F2.2 · F2.3
+- **1:1 com Gabrielle** — trazer um feedback dado ou uma discordância.
+  F3.1 · F3.2 · F3.3
+- **Fechamento de combinados** — listar o que entrou fora do combinado no
+  mês e se foi renegociado no dia. F1.2
 
 ## Papel de Gabrielle neste PDI
-- Validou a v1 e ajustou a v2 na conversa de 13/10/2026.
-- Participa dos checkpoints quinzenais do PDI.
-- É o contato de produto e comunicação no Recap da Semana, onde os Focos 1 e
-  2 são acompanhados.
+- Valida o roadmap dos agentes de segurança com o Saldanha.
+- Recebe as renegociações no mesmo dia.
+- Lê o documento da esteira e diz se faltam caminhos.
+- Ouve as discordâncias e ajusta a firmeza da cobrança, se Matheus pedir.
+- Conduz os checkpoints bimestrais e confirma as datas de CP2 em diante.
 
 ## Checkpoints
-Validação 13/10 · 30 dias 12/11 · CP1 13/10 · CP2 27/10 · CP3 10/11 ·
-CP4–5 24/11. Os quinzenais de 27/10, 10/11 e 24/11 não têm registro; o
-checkpoint de 60 dias aconteceu em 16/12 (ver abaixo).
+Validação 13/10 · CP1 16/12 · 30 dias 15/01 · CP2 ~15/02/2027 · CP3
+~15/04/2027 · CP4–5 a confirmar. Os quinzenais da v2 (27/10, 10/11, 24/11)
+não têm registro.
 
 ## Checkpoint de 60 dias — 2026-12-16
 
 Conversa em [[2026-12-16 PDI Matheus - Gabrielle]]; evidências por ação em
-[[2026-12-15 PDI Matheus - Gabrielle (prep)]]. A v3 ainda não foi escrita no
-painel.
+[[2026-12-15 PDI Matheus - Gabrielle (prep)]]. Status das ações da v2 ao fim
+da conversa:
 
-| Ação | Status em 16/12 |
-|---|---|
-| F1.1 Opções antes de decidir | Em andamento: falta nas decisões grandes de projeto, estrutura e fluxo |
-| F1.2 Comunicar de forma assíncrona | Em andamento, a mais avançada |
-| F2.1 Porquê de produto | Em andamento |
-| F2.2 Conversas de produto | Em andamento: a Gabi reverteu o "feito" |
-| F2.3 Vender um projeto | Feita |
-| F3.1 Feedback direto | A iniciar |
+| Ação da v2 | Status em 16/12 | Na v3 |
+|---|---|---|
+| F1.1 Opções antes de decidir | Em andamento: falta nas decisões grandes | F2.1 |
+| F1.2 Comunicar de forma assíncrona | Em andamento, a mais avançada | já é hábito; aviso em segurança vai para a F1.2 nova |
+| F2.1 Porquê de produto | Em andamento | F2.2 |
+| F2.2 Conversas de produto | Em andamento: a Gabi reverteu o "feito" | F2.3 |
+| F2.3 Vender um projeto | Feita | sai |
+| F3.1 Feedback direto | A iniciar | F3.1 |
 
-Focos do próximo ciclo, na ordem da Gabi: (1) priorização, andamento e
-prazos, com menos desvio para outras frentes, medidos no projeto dos agentes
-de segurança priorizado para o início de 2027; (2) comparar caminhos em
-decisões grandes, inclusive de comportamento dos agentes; (3) feedback,
-começando por dizer quando discorda de um direcionamento dela ou da Carol.
-Visão de produto continua, sem ser a principal.
+Registro gravado no painel: entrada *Checkpoint* "Checkpoint de 60 dias
+(dez/2026)" e entrada *Feedback* "Discordância guardada" (Gabrielle).
 
 ## Feedbacks de origem
 
@@ -105,6 +115,17 @@ F3; valida F2.3 como já suficiente; contexto da saída do Luís e do perfil
 buscado pra vaga de tech lead (arquitetura + produto + IA estratégica) — ver
 [[2026-10-13 Matheus - Gabrielle (PDI)]].
 
+**Gabrielle Ferreira** (liderança · checkpoint de 16/12/2026) — *"Se você
+não fala, a gente não sabe."* Começar: ficar no projeto priorizado, com
+roadmap, prazos e entregas visíveis; dizer quando discorda dela ou da Carol.
+Parar: se dispersar em outras frentes (LiveStry, LiveAuth, dívidas técnicas
+de projetos anteriores); guardar a discordância. Continuar: comunicar decisões
+e escopo com frequência; trazer comparações com custo. Na conversa: opções
+comparadas faltam nas decisões grandes (revisor de código sem pesar começar
+do zero); participação em produto volta para andamento; ordem dos focos
+priorização, comparação, feedback. O que não virou ação: nervosismo com a
+liderança (Matheus: não atrapalha); cobrança mais firme (não pedida).
+
 ### De onde veio cada combinado, e o que ficou de fora
 
 | Fonte | Virou | Onde / motivo |
@@ -124,8 +145,21 @@ buscado pra vaga de tech lead (arquitetura + produto + IA estratégica) — ver
 | Validação 13/10 — ação de "vender projeto" (F2.3) | já atendida | confirmada sem mudança |
 | Validação 13/10 — ouvir mais / direcionar menos numa descoberta | ritual (Recap) | não dá pra quantificar de fora — vira pergunta fixa |
 | Validação 13/10 — 1:1 semanal com o Luís | fora | ele sai da empresa; conteúdo fundido no Recap da Semana |
+| Checkpoint 16/12 — dispersão entre frentes; foco no projeto priorizado | F1.1 · F1.2 · F1.3 | Foco 1 novo, medido nos agentes de segurança |
+| Checkpoint 16/12 — Opta sem dono único | F1.3 | ação nova |
+| Checkpoint 16/12 — opções comparadas faltam nas decisões grandes | F2.1 | antiga F1.1, restrita às decisões grandes |
+| Checkpoint 16/12 — porquê de produto e conversas de produto | F2.2 · F2.3 | antigas F2.1 e F2.2; participação volta para andamento |
+| Checkpoint 16/12 — comunicar de forma assíncrona (antiga F1.2) | já é hábito | fora na revisão de 16/12 |
+| Checkpoint 16/12 — vender um projeto (antiga F2.3) | fora (feita) | meta atingida |
+| Checkpoint 16/12 — discordância guardada | F3.2 · F3.3 | Foco 3 ampliado |
+| Checkpoint 16/12 — nervosismo com a liderança | fora | Matheus: não atrapalha a comunicação |
+| Checkpoint 16/12 — cadência | calendário | volta ao bimestral; CP2 ~15/02/2027, a confirmar |
 
 ## Histórico de versões
 - **v1** — autoavaliação guiada, 07/10/2026, pra validar com Gabrielle.
 - **v2** — validada com Gabrielle, 13/10/2026: Foco 3 criado (separado de
   F1.3); F2.1 ampliada; ritual do 1:1 com Luís fundido no Recap da Semana.
+- **v3** — checkpoint de 60 dias com Gabrielle, 16/12/2026: Foco 1 vira
+  priorização e prazos; opções e produto juntos no Foco 2; Foco 3 ampliado com
+  a discordância; antiga F1.2 vira hábito, antiga F2.3 sai como feita; volta
+  ao bimestral. Para Gabrielle conferir.

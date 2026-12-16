@@ -8391,3 +8391,10 @@ PR review, só aparece quando a página for lida.
 - msilva confirmou as três leituras da transcrição de 16/12: "Carol Dav"/"Carol Saldanha" são a Carolina Bezerra e o Thiago Saldanha; "as minas" é a Yasmin; as frentes que tiraram o foco são o LiveStry e o LiveAuth.
 - Marcas `(unverified)` correspondentes retiradas.
 - Updated: `meetings/2026-12-16 PDI Matheus - Gabrielle.md`, `projects/Opta.md`, `people/Yasmin Macedo.md`.
+
+## [2026-12-16] refactor | v3 do PDI no painel e no espelho
+- Skill `pdi-da-area`, modo `checkpoint`, com o ok de msilva em cada parada (focos, ações, fechamento).
+- Painel no claude.ai editado para a v3: três focos (priorizar e cumprir o combinado; entender e comparar antes de construir; feedback direto), 9 ações, selos de 30 dias em F1.1, F1.2, F2.1 e F3.2, rituais por reunião, cadência bimestral, fonte "Gabrielle — checkpoint" e linhas de 16/12 na tabela de origem.
+- Banco do painel: status regravado para os novos códigos (F2.1 a F2.3 em andamento, o resto a iniciar) e duas entradas no registro: Checkpoint "Checkpoint de 60 dias (dez/2026)" e Feedback "Discordância guardada".
+- Pendente: aviso à Gabi.
+- Updated: `reference/PDI Matheus 2026.md`, `meetings/2026-12-16 PDI Matheus - Gabrielle.md`, `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`, `index.md`.
