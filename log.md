@@ -8354,3 +8354,10 @@ PR review, só aparece quando a página for lida.
 - Confirmado por msilva: o banco antigo do LiveAgents no Supabase já foi desligado (`PRO-1792`, 11/12), antes dos 22/12 do prep de 07/12.
 - New: `meetings/2026-12-14 Weekly - Projetos e Tarefas (prep).md`.
 - Updated: `index.md`.
+
+## [2026-12-17] refactor | PDI Matheus 2026 passa a espelhar a v3
+- Fonte: DM de msilva com Gabrielle no Slack (16/12 e 17/12/2026); sem fonte em `raw/`. O painel da v3 não abriu para o agente (acesso negado), então o espelho é parcial.
+- Nova seção "v3 — o que mudou" e aviso de espelho parcial; tabelas dos focos marcadas como v2.
+- Nova seção "Registro" com o comparativo de login da Opta de 17/12 (Foco 2), validado pela Gabrielle no mesmo dia.
+- Link do painel trocado pelo novo endereço, sem a chave de compartilhamento.
+- Updated: `reference/PDI Matheus 2026.md`, `index.md`.
