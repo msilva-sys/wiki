@@ -8367,3 +8367,8 @@ PR review, só aparece quando a página for lida.
 - Substitui o espelho parcial da entrada anterior: focos, status, rituais, papel de Gabrielle, checkpoints, feedback do checkpoint de 16/12 e mapa de origem agora vêm do painel.
 - Registro resumido no espelho; a entrada de 17/12 (comparativo de login da Opta, F2.1) existe só aqui, ainda não lançada no painel.
 - Updated: `reference/PDI Matheus 2026.md`, `index.md`.
+
+## [2026-12-17] refactor | entrada da Opta lançada no Registro do painel do PDI
+- Gravada no painel a entrada de 17/12 (Evidência, F2.1): comparativo de login da Opta validado pela Gabrielle.
+- O espelho deixa de marcá-la como "só neste espelho".
+- Updated: `reference/PDI Matheus 2026.md`.
