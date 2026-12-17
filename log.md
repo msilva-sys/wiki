@@ -8377,3 +8377,8 @@ PR review, só aparece quando a página for lida.
 - Conferido no Slack: o estudo de login da Opta foi enviado também à Yasmin em 17/12, às 11h50.
 - Entrada do Registro no painel atualizada (versão 2) com o envio à Yasmin e a ação F1.3.
 - Updated: `reference/PDI Matheus 2026.md`.
+
+## [2026-12-17] ingest | prep do Recap da Semana de 2026-12-17
+- Prep retrospectivo (janela 2026-12-10 a 2026-12-17) montado de Linear, PRs mergeados e Slack, aprovado por msilva sem ajustes.
+- Ficaram de fora a PRO-1535 (anterior à janela), os PRs do second brain de 10/12 (unverified) e a PRO-1904 (PR ainda aberto).
+- Created: `meetings/2026-12-17 Recap da Semana (prep).md`. Updated: `index.md`.
