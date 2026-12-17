@@ -8372,3 +8372,8 @@ PR review, só aparece quando a página for lida.
 - Gravada no painel a entrada de 17/12 (Evidência, F2.1): comparativo de login da Opta validado pela Gabrielle.
 - O espelho deixa de marcá-la como "só neste espelho".
 - Updated: `reference/PDI Matheus 2026.md`.
+
+## [2026-12-17] refactor | entrada da Opta no PDI passa a contar para a F1.3
+- Conferido no Slack: o estudo de login da Opta foi enviado também à Yasmin em 17/12, às 11h50.
+- Entrada do Registro no painel atualizada (versão 2) com o envio à Yasmin e a ação F1.3.
+- Updated: `reference/PDI Matheus 2026.md`.

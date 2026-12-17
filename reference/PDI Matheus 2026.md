@@ -73,7 +73,7 @@ CP4–5 a confirmar.
 Do mais recente para o mais antigo, como no painel. Resumido; o texto
 inteiro fica no painel.
 
-- **2026-12-17 · Evidência · F2.1 — Login da Opta comparado antes de juntar os serviços.** Comparativo de sete opções de
+- **2026-12-17 · Evidência · F2.1 e F1.3 — Login da Opta comparado antes de juntar os serviços.** Comparativo de sete opções de
   login para a [[Opta]] ([[LiveAuth]], chave por pessoa, Google IAP,
   Cloudflare Access, login do Google direto, trava de domínio, serviços de
   mercado), enviado à Gabrielle por DM antes de implementar. Recomendação:
@@ -83,6 +83,9 @@ inteiro fica no painel.
   seguem abertas a decisão formal do CTO e dono para o LiveAuth, o endereço
   definitivo e as duas falhas do backlog.
   https://livemode.slack.com/archives/D0BP1PFCQKV/p1797517430395809
+  No mesmo dia, enviado também à Yasmin, que cuida da Opta (F1.3), como
+  informação, sem pedir decisão:
+  https://livemode.slack.com/archives/D0C1MUMGK2T/p1797519022665749
 - **2026-12-16 · Checkpoint · Geral — Checkpoint de 60 dias.** Comunicação foi
   a que mais andou e encerra como hábito. Opções antes de decidir em
   andamento: falta nas decisões grandes. Conversas de produto voltam para
