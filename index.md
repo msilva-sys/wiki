@@ -483,7 +483,7 @@ _(transcripts are filed under Meetings instead — see `CLAUDE.md`)_
 - [[Por que as automações da Opta pararam em 2026-10-22]] — investigação de 2026-10-26, só leitura, via `tech@livemode.com`. A credencial `tech@` do n8n parou em 22/10 ~23:53 UTC: o token ficou ~23h sem renovar, o MCP levou 9 `401` na sexta e o [[Golzinho]] ficou ~3,7 dias parado. A [[Opta API]] não foi afetada. Migração para a SA `n8n-bigquery` em 23/10. Em aberto: por que a `tech@` parou e o estado dos outros fluxos `[OPTA]`.
 
 ## Reference
-- [[PDI Matheus 2026]] — espelho em markdown do painel vivo (skill `pdi-da-area`). v3 de 16/12/2026 (Foco 1: priorizar e cumprir o combinado; Foco 2: entender e comparar antes de construir; Foco 3: feedback direto e discordância), espelhada só pelo resumo da DM — tabelas ainda da v2. Registro de 17/12: comparativo de login da Opta validado pela Gabrielle.
+- [[PDI Matheus 2026]] — espelho em markdown do painel vivo (skill `pdi-da-area`). v3 do checkpoint de 16/12/2026 com Gabrielle: Foco 1 priorizar e cumprir o combinado (agentes de segurança), Foco 2 entender e comparar antes de construir, Foco 3 feedback direto e discordância; revisão volta a bimestral. Inclui o Registro do painel e o comparativo de login da Opta de 17/12.
 - [[AIRTABLEGC-34]] — ticket notes (legacy Jira).
 - [[Zed Cheatsheet]] — editor keybindings.
 - [[Claude Code Working Habits]] — pinning behavior into project instructions, artifact opt-in, IDE integration, cross-model review. From Luís, 2026-08-18.

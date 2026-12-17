@@ -8361,3 +8361,9 @@ PR review, só aparece quando a página for lida.
 - Nova seção "Registro" com o comparativo de login da Opta de 17/12 (Foco 2), validado pela Gabrielle no mesmo dia.
 - Link do painel trocado pelo novo endereço, sem a chave de compartilhamento.
 - Updated: `reference/PDI Matheus 2026.md`, `index.md`.
+
+## [2026-12-17] refactor | PDI Matheus 2026 espelha a v3 inteira
+- Fonte: o próprio painel (claude.ai, slug `e46d94a6-…`), lido depois do login, com as coleções `registro` (21 entradas) e `status` (9 ações).
+- Substitui o espelho parcial da entrada anterior: focos, status, rituais, papel de Gabrielle, checkpoints, feedback do checkpoint de 16/12 e mapa de origem agora vêm do painel.
+- Registro resumido no espelho; a entrada de 17/12 (comparativo de login da Opta, F2.1) existe só aqui, ainda não lançada no painel.
+- Updated: `reference/PDI Matheus 2026.md`, `index.md`.
