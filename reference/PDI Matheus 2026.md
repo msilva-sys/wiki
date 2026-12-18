@@ -1,7 +1,7 @@
 ---
 type: reference
 status: active
-updated: 2026-12-17
+updated: 2026-12-18
 aliases: [PDI, meu PDI]
 tags: [pdi, carreira]
 ---
@@ -23,7 +23,7 @@ entradas do Registro naquele dia.
 ## Foco 1 — Priorizar e cumprir o combinado
 Princípio: *"O que foi priorizado vem antes do que eu vejo para fazer."*
 
-| Ação | 30d | Status | Evidência | Meta 60d |
+| Ação | 30d | Status | Evidência | Meta 60d (até 14/02/2027) |
 |---|---|---|---|---|
 | F1.1 Montar o roadmap dos agentes de segurança, com entregas e datas — projeto priorizado pelo Saldanha para o início de 2027, estimado pela vazão real | ✓ | a iniciar | projeto no Linear com milestones datados, validado com Gabrielle e Saldanha | roadmap validado até 09/01; toda entrega sai no prazo ou ganha data nova antes de vencer |
 | F1.2 Renegociar no mesmo dia o que entra fora do combinado — inclui dívida técnica que eu mesmo puxo; em segurança, avisar mais | ✓ | a iniciar | mensagem a Gabrielle no mesmo dia, com o que entra e o que atrasa | nenhum trabalho fora do combinado aparece pela primeira vez no fechamento do mês |
@@ -66,7 +66,8 @@ Princípio: *"Falar o difícil direto à pessoa, sem esperar ser perguntado."*
 
 ## Checkpoints
 Validação 13/10 · CP1 16/12 · 30 dias 15/01 · CP2 ~15/02 · CP3 ~15/04 ·
-CP4–5 a confirmar.
+CP4–5 a confirmar. Os quinzenais da v2 (27/10, 10/11 e 24/11) não têm
+registro.
 
 ## Registro
 
@@ -91,6 +92,7 @@ inteiro fica no painel.
   andamento: falta nas decisões grandes. Conversas de produto voltam para
   andamento. Vender projeto feita. Feedback não começou. Agentes de segurança
   viram o projeto em que se mede priorização e prazo. v3 com três focos.
+  Evidências por ação em [[2026-12-15 PDI Matheus - Gabrielle (prep)]].
 - **2026-12-16 · Feedback (Gabrielle) · F3 — Discordância guardada.** Em
   08/12 disse ter entendido o pedido de testar outros caminhos para o agente
   e, na conversa seguinte, perguntou de novo o porquê. "Se você não fala, a

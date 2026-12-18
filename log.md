@@ -8445,3 +8445,7 @@ PR review, só aparece quando a página for lida.
 - Com o ok de msilva, `reference/PDI Matheus 2026.md` e a linha dele no `index.md` ficaram com a versão de 17/12. `log.md` guardou as entradas dos dois lados, em ordem de data.
 - Ficaram de fora da página do PDI, e foram mostrados a msilva antes do envio: a data da meta de 60 dias (14/02/2027), a nota de que os quinzenais da v2 não têm registro e o link para o prep do checkpoint.
 - Updated: `log.md`, `index.md`, `reference/PDI Matheus 2026.md`.
+
+## [2026-12-18] refactor | três itens da versão local de volta ao PDI
+- Com o ok de msilva, voltaram à página do PDI: a data da meta de 60 dias no Foco 1 (até 14/02/2027), a nota de que os quinzenais da v2 não têm registro e o link para o prep do checkpoint na entrada de 16/12 do Registro.
+- Updated: `reference/PDI Matheus 2026.md`.
