@@ -8406,3 +8406,8 @@ PR review, só aparece quando a página for lida.
 - Nada foi decidido. As aplicações ao revisor são material para o roadmap de segurança de 2027.
 - New: `sources/Build your own vulnerability harness.md`.
 - Updated: `syntheses/Agente revisor de código.md`, `concepts/Agent Harness Template.md`, `concepts/Packaging as skills.md`, `projects/Agent Flow.md`, `index.md`.
+
+## [2026-12-18] ingest | recorte do post da Cloudflare em raw/
+- msilva salvou `raw/Clippings/Build your own vulnerability harness.md` (recorte de 2026-12-18). O conteúdo confere com a leitura do site usada no ingest anterior. O gráfico continua sem valores legíveis.
+- A página da fonte passa a citar o recorte no lugar de "lido do site".
+- Updated: `sources/Build your own vulnerability harness.md`, `index.md`.
