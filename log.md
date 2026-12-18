@@ -8355,6 +8355,11 @@ PR review, só aparece quando a página for lida.
 - New: `meetings/2026-12-14 Weekly - Projetos e Tarefas (prep).md`.
 - Updated: `index.md`.
 
+## [2026-12-14] synthesis | Agente revisor de código: aviso ao dono implementado
+- Item 6 (Aviso) atualizado: `PRO-1818` entrou em 14/12 (PRs #784 e #785, release #787, ADR 0075), com o desenho proposto confirmado por msilva. Dono achado pelos commits, aviso escrito por agente sem ferramenta, texto fixo como reserva, prova em três repositórios de teste. Ficam de fora `PRO-1820`, `PRO-1861` e a resposta do agente ao dono.
+- Escrito em 14/12 e commitado em 15/12 (estava pendente no início da sessão; registro feito agora).
+- Updated: `syntheses/Agente revisor de código.md`.
+
 ## [2026-12-15] ingest | prep do checkpoint do PDI com a Gabi
 - Skill `pdi-da-area`, modo `checkpoint`, para o "PDI | Matheus <> Gabi" de 15/12. Fontes: wiki, Linear (`PRO-1788`, `PRO-1789`, `PRO-1802`), DM com a Gabi, #projetos, Granola ("Agente de Skills", 19/11) e o painel no claude.ai (lido depois da troca de conta).
 - Painel em 15/12: registro vazio, status todos em "a iniciar", checkpoints quinzenais sem registro.
@@ -8362,11 +8367,6 @@ PR review, só aparece quando a página for lida.
 - Não verificado: anotações das reuniões no Meetings do claude.ai (o login do Claude Code não lê).
 - New: `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`.
 - Updated: `index.md`.
-
-## [2026-12-14] synthesis | Agente revisor de código: aviso ao dono implementado
-- Item 6 (Aviso) atualizado: `PRO-1818` entrou em 14/12 (PRs #784 e #785, release #787, ADR 0075), com o desenho proposto confirmado por msilva. Dono achado pelos commits, aviso escrito por agente sem ferramenta, texto fixo como reserva, prova em três repositórios de teste. Ficam de fora `PRO-1820`, `PRO-1861` e a resposta do agente ao dono.
-- Escrito em 14/12 e commitado em 15/12 (estava pendente no início da sessão; registro feito agora).
-- Updated: `syntheses/Agente revisor de código.md`.
 
 ## [2026-12-15] refactor | registro retroativo e status no painel do PDI
 - Com o ok de msilva, gravadas no banco do painel (claude.ai) cinco entradas de registro: v1 (07/10), v2 (13/10), fechamentos de combinados de 27/10 e 30/11, 1:1 de 08/12. Status: F1.1, F1.2, F2.1 e F2.2 em andamento; F2.3 feito; F3.1 a iniciar.
@@ -8399,6 +8399,34 @@ PR review, só aparece quando a página for lida.
 - Pendente: aviso à Gabi.
 - Updated: `reference/PDI Matheus 2026.md`, `meetings/2026-12-16 PDI Matheus - Gabrielle.md`, `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`, `index.md`.
 
+## [2026-12-17] refactor | PDI Matheus 2026 passa a espelhar a v3
+- Fonte: DM de msilva com Gabrielle no Slack (16/12 e 17/12/2026); sem fonte em `raw/`. O painel da v3 não abriu para o agente (acesso negado), então o espelho é parcial.
+- Nova seção "v3 — o que mudou" e aviso de espelho parcial; tabelas dos focos marcadas como v2.
+- Nova seção "Registro" com o comparativo de login da Opta de 17/12 (Foco 2), validado pela Gabrielle no mesmo dia.
+- Link do painel trocado pelo novo endereço, sem a chave de compartilhamento.
+- Updated: `reference/PDI Matheus 2026.md`, `index.md`.
+
+## [2026-12-17] refactor | PDI Matheus 2026 espelha a v3 inteira
+- Fonte: o próprio painel (claude.ai, slug `e46d94a6-…`), lido depois do login, com as coleções `registro` (21 entradas) e `status` (9 ações).
+- Substitui o espelho parcial da entrada anterior: focos, status, rituais, papel de Gabrielle, checkpoints, feedback do checkpoint de 16/12 e mapa de origem agora vêm do painel.
+- Registro resumido no espelho; a entrada de 17/12 (comparativo de login da Opta, F2.1) existe só aqui, ainda não lançada no painel.
+- Updated: `reference/PDI Matheus 2026.md`, `index.md`.
+
+## [2026-12-17] refactor | entrada da Opta lançada no Registro do painel do PDI
+- Gravada no painel a entrada de 17/12 (Evidência, F2.1): comparativo de login da Opta validado pela Gabrielle.
+- O espelho deixa de marcá-la como "só neste espelho".
+- Updated: `reference/PDI Matheus 2026.md`.
+
+## [2026-12-17] refactor | entrada da Opta no PDI passa a contar para a F1.3
+- Conferido no Slack: o estudo de login da Opta foi enviado também à Yasmin em 17/12, às 11h50.
+- Entrada do Registro no painel atualizada (versão 2) com o envio à Yasmin e a ação F1.3.
+- Updated: `reference/PDI Matheus 2026.md`.
+
+## [2026-12-17] ingest | prep do Recap da Semana de 2026-12-17
+- Prep retrospectivo (janela 2026-12-10 a 2026-12-17) montado de Linear, PRs mergeados e Slack, aprovado por msilva sem ajustes.
+- Ficaram de fora a PRO-1535 (anterior à janela), os PRs do second brain de 10/12 (unverified) e a PRO-1904 (PR ainda aberto).
+- Created: `meetings/2026-12-17 Recap da Semana (prep).md`. Updated: `index.md`.
+
 ## [2026-12-18] ingest | Cloudflare: Build your own vulnerability harness
 - Post lido do site (https://blog.cloudflare.com/build-your-own-vulnerability-harness/) em 2026-12-18. Não existe recorte em `raw/`. O gráfico com o detalhamento dos números não pôde ser lido.
 - Os pontos principais foram discutidos com msilva antes de gravar. Ele pediu um resumo com cenários de aplicação, e esses cenários entraram na página da fonte como leitura nossa, não como afirmação do post.
@@ -8411,3 +8439,9 @@ PR review, só aparece quando a página for lida.
 - msilva salvou `raw/Clippings/Build your own vulnerability harness.md` (recorte de 2026-12-18). O conteúdo confere com a leitura do site usada no ingest anterior. O gráfico continua sem valores legíveis.
 - A página da fonte passa a citar o recorte no lugar de "lido do site".
 - Updated: `sources/Build your own vulnerability harness.md`, `index.md`.
+
+## [2026-12-18] refactor | junção do histórico local com o de 17/12
+- O envio foi recusado: o remoto tinha 5 commits de 17/12 (cópia da v3 do PDI, entrada da Opta, prep do Recap) e esta pasta tinha 9 commits de 14/12 a 18/12 que nunca foram enviados.
+- Com o ok de msilva, `reference/PDI Matheus 2026.md` e a linha dele no `index.md` ficaram com a versão de 17/12. `log.md` guardou as entradas dos dois lados, em ordem de data.
+- Ficaram de fora da página do PDI, e foram mostrados a msilva antes do envio: a data da meta de 60 dias (14/02/2027), a nota de que os quinzenais da v2 não têm registro e o link para o prep do checkpoint.
+- Updated: `log.md`, `index.md`, `reference/PDI Matheus 2026.md`.
