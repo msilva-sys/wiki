@@ -1,7 +1,7 @@
 ---
 type: concept
 status: active
-updated: 2026-11-13
+updated: 2026-12-18
 date: 2026-08-17
 aliases: [skills, packaging, skill packaging, distribution]
 tags: [agents, skills, tokens, sharing, claude]
@@ -41,6 +41,7 @@ rather than a bullet.
 | [[Sharing the accounting automation with the team]] | Distribution options worked through for the accounting case; skills among them |
 | [[Sharing via Projects - the accounting project]] | Projects as the container packaged work lives in |
 | [[Rasmic - The 4-Step Agentic Engineering Workflow]] | Um workflow de engenharia inteiro empacotado como `AGENTS.md` + 4 skills nomeadas, `"model and harness agnostic"` — e o autor vive de entregar software pra terceiros com isso |
+| [[Build your own vulnerability harness]] | A Cloudflare começou com uma skill de auditoria de ~450 linhas num repositório só e só criou arquitetura depois de a skill achar bugs reais. Em ~6 semanas a skill virou um sistema de 128 repositórios, com cada fase virando um agente, *"almost one-to-one"*. A skill é o protótipo do sistema, não só um jeito de distribuir |
 
 The Gabriel case is the strongest because it is a controlled comparison: two
 components, one packaged and one not, and the packaged one is the one that works.

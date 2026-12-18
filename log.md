@@ -8398,3 +8398,11 @@ PR review, só aparece quando a página for lida.
 - Banco do painel: status regravado para os novos códigos (F2.1 a F2.3 em andamento, o resto a iniciar) e duas entradas no registro: Checkpoint "Checkpoint de 60 dias (dez/2026)" e Feedback "Discordância guardada".
 - Pendente: aviso à Gabi.
 - Updated: `reference/PDI Matheus 2026.md`, `meetings/2026-12-16 PDI Matheus - Gabrielle.md`, `meetings/2026-12-15 PDI Matheus - Gabrielle (prep).md`, `index.md`.
+
+## [2026-12-18] ingest | Cloudflare: Build your own vulnerability harness
+- Post lido do site (https://blog.cloudflare.com/build-your-own-vulnerability-harness/) em 2026-12-18. Não existe recorte em `raw/`. O gráfico com o detalhamento dos números não pôde ser lido.
+- Os pontos principais foram discutidos com msilva antes de gravar. Ele pediu um resumo com cenários de aplicação, e esses cenários entraram na página da fonte como leitura nossa, não como afirmação do post.
+- Um cenário fica `(unverified)`: o mesmo erro repetido em muitos repositórios.
+- Nada foi decidido. As aplicações ao revisor são material para o roadmap de segurança de 2027.
+- New: `sources/Build your own vulnerability harness.md`.
+- Updated: `syntheses/Agente revisor de código.md`, `concepts/Agent Harness Template.md`, `concepts/Packaging as skills.md`, `projects/Agent Flow.md`, `index.md`.

@@ -1,7 +1,7 @@
 ---
 type: synthesis
 status: draft
-updated: 2026-12-16
+updated: 2026-12-18
 aliases: [agente revisor de código, code reviewer, revisor de código, agente que revisa os repos]
 tags: [agent-flow, liveagents, github, design-doc, code-review, security]
 ---
@@ -211,6 +211,29 @@ As ferramentas que os agentes expunham no MCP foram tiradas na PRO-1702; a do re
 **19. Claude Agent SDK.** Traz pronto o que falta no Codex: teto em dólar por execução, custo informado e limite de passos. Só roda com modelo Claude, e não há chave da Anthropic; o preço por token do modelo intermediário é igual ao do que usamos.
 
 **20. Produto pronto de revisão.** Nenhum reage à publicação direta na versão principal, abre PR com correção e teste e cobre a organização sem configurar cada repositório. O GitHub Agentic Workflows roda o Codex com chave de API dentro da automação do GitHub, mas pede um arquivo em cada repositório, como a Alternativa 7.
+
+## Leitura externa: o harness de segurança da Cloudflare (2026-12-18)
+
+[[Build your own vulnerability harness]] descreve um sistema parecido, em escala
+maior. Ele já começa onde este agente está: papéis separados, máquina isolada,
+teste obrigatório e nenhum merge sem uma pessoa. A página da fonte lista oito
+aplicações possíveis. As que mexem em itens daqui:
+
+- **Juiz com outro modelo** do que o investigador. Hoje os três papéis rodam no
+  Codex.
+- **O teste prova o problema** no código original antes de provar a correção.
+  Sem essa virada, o achado é descartado.
+- **Leitura dividida por classe**, depois de um resumo da arquitetura. É uma
+  resposta candidata à Open Issue 7 e ao corte de 5 minutos e 40 segundos no
+  `livemode-geradores`.
+- **"Sem achado" rápido demais roda de novo**, em vez de contar como
+  repositório limpo.
+- **Registrar o que faltou** quando a correção sai "não testada", para saber o
+  que acrescentar à máquina.
+- **O inventário do [[Sentinela]] no julgamento**, para pôr primeiro o que está
+  no ar. É uma opção a mais para a Open Issue 2.
+
+Nada disso foi decidido. É material para o roadmap de 2027.
 
 ## Open Issues
 

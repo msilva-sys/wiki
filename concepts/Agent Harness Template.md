@@ -1,7 +1,7 @@
 ---
 type: concept
 status: draft
-updated: 2026-11-13
+updated: 2026-12-18
 aliases: [harness template, trigger input harness output, agent template (Luís)]
 tags: [agent-flow, architecture, harness, claude-agent-sdk]
 ---
@@ -201,6 +201,24 @@ justamente a ausência disso.
 capacidades de um agente em tools (o que ele faz, uma ação com input/output
 definidos) e skills (como faz, instruções que combinam tools com
 raciocínio). São as camadas Tools e Skills deste template, com o mesmo corte.
+
+## Um harness de produção com o estado fora do agente — 2026-12-18
+
+[[Build your own vulnerability harness]] (Cloudflare) mostra um harness de
+segurança em produção, em 128 repositórios. Ele responde de forma concreta duas
+coisas que este template deixa abertas:
+
+- **Onde fica o estado.** Nos agentes não fica nada. Cada agente faz uma tarefa
+  estreita, com menos de 25% da memória de contexto. Tudo vai para um banco,
+  com uma chave por execução, repositório e etapa, e uma queda perde só a
+  tarefa em andamento.
+- **Quem julga.** O papel que acha o problema não pode registrá-lo. Um
+  validador isolado, com outro modelo, tenta derrubar cada achado. A regra
+  vale para qualquer agente que produz e avalia o próprio resultado, não só em
+  segurança.
+
+O post não diz em que substrato o sistema roda. Por isso, a pergunta Claude
+Agent SDK vs. LangChain continua aberta.
 
 ## Questões em aberto
 

@@ -2,7 +2,7 @@
 type: project
 status: active
 phase: build
-updated: 2026-12-16
+updated: 2026-12-18
 aliases: [LiveAgents, fluxo, fluxo de agentes, agent architecture, the agent project, A10 & A14]
 tags: [agents, llm, automation, onboarding, research]
 ---
@@ -688,6 +688,15 @@ blocks**), A14 PM Agent (request through to delivery).
 > transversally, closer to an automated gate than to something that reasons.
 > Portfolio and Product don't fit that shape, which is why they read as
 > separate concerns rather than transversal intelligence.
+
+> [!note] Uma receita de deduplicação em produção — 2026-12-18
+> [[Build your own vulnerability harness]] (Cloudflare) junta duplicatas em
+> duas etapas. Um índice montado por código, sem modelo, gera uma lista curta
+> de candidatos. Um agente decide só sobre essa lista. Comparar todos os pares
+> com o modelo cresce com o quadrado do número de itens e não escala. Para o
+> A13, isso preserva a condição do Luís de que o bloqueio seja
+> determinístico: o modelo entra só na comparação final, com poucos
+> candidatos. É uma leitura de msilva, não discutida com o Luís.
 
 > [!note] A6, A9–A14 walked through in detail — 2026-08-19
 > [[2026-08-19 1-1 Matheus - Gabrielle]] (Part 2), reading the diagram live.
