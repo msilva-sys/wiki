@@ -8463,3 +8463,9 @@ PR review, só aparece quando a página for lida.
 - Três opções de descoberta comparadas com fatos lidos nos repositórios (`liveauth`, `liveagents`, `livemode-livestry`); recomendado o cadastro pela skill. msilva apontou que o LiveAuth como central de descoberta aumenta o escopo dele; a recomendação o deixa fora, sem decisão formal.
 - New: `syntheses/Registro de servidores MCP da Livemode.md`.
 - Updated: `sources/Uber - Designing an MCP Gateway.md`, `syntheses/Desenho de um Skills Registry corporativo.md`, `systems/Opta MCP.md`, `projects/LiveAuth.md`, `index.md`.
+
+## [2026-12-22] synthesis | Estudo para a POC de APIs via MCP
+- Pedido de msilva em chat: uma doc para estudar como fazer uma POC, com o objetivo de adicionar e expor APIs via MCP sem ajuste nas APIs existentes. Entregue como página HTML fora do vault (`poc-apis-via-mcp.html`, pasta de documentos do Mac), depois de msilva corrigir o formato: ele queria HTML, não design doc.
+- Corrige a página no mesmo dia: gerar ferramenta a partir de API interna deixou de estar fora do desenho. Para API com chave de sistema, a travessia de identidade sai do caminho da POC.
+- Fatos lidos no código (`opta-api`, `opta-mcp`, `liveauth`, `liveagents`, `proxy`) e fora (especificação do MCP, ajuda do Claude, issue 1182 de `anthropics/claude-ai-mcp`) registrados na seção nova, com data. Critérios de sucesso e palpite de esforço marcados como proposta minha.
+- Updated: `syntheses/Registro de servidores MCP da Livemode.md`, `index.md`.

@@ -3,7 +3,7 @@ type: synthesis
 status: active
 updated: 2026-12-22
 date: 2026-12-22
-aliases: [registro de mcps, mcp registry, gateway de mcp da livemode, porta única de mcp]
+aliases: [registro de mcps, mcp registry, gateway de mcp da livemode, porta única de mcp, poc de apis via mcp, expor apis via mcp]
 tags: [mcp, registry, gateway, livestry, liveauth, opta, governance]
 ---
 
@@ -19,6 +19,8 @@ do ingest do artigo. Motivo: já há MCPs em implementação ([[Opta MCP]], o
 do [[Airtable Proxy]]) e previsão de outros.
 
 Estado: **direção em discussão, nada decidido nem rastreado no Linear.**
+No mesmo dia msilva pediu um estudo de POC com um objetivo que muda parte
+do desenho abaixo: ver § Estudo para a POC.
 
 ## Desenho em quatro peças
 
@@ -40,6 +42,12 @@ Estado: **direção em discussão, nada decidido nem rastreado no Linear.**
 **Fora do desenho:** gerar ferramenta automaticamente a partir de API
 interna (o AutoCrawler da Uber). Eles têm milhares de serviços com contrato
 formal; a Livemode tem meia dúzia de servidores escritos à mão.
+
+> **Correção 2026-12-22.** Isto deixou de valer horas depois. O objetivo
+> que msilva deu para a POC é justamente expor API existente sem escrever
+> servidor. O que continua fora é a varredura automática de serviços; a
+> ferramenta passa a nascer de uma descrição escrita e aprovada pelo dono.
+> Ver § Estudo para a POC.
 
 ## Onde construir
 
@@ -109,14 +117,97 @@ servidor no ar fora do registro.
   descoberta. A saída do LiveStry (catálogo nas `instructions` e na
   descrição da tool) serve aqui.
 
+## Estudo para a POC (2026-12-22)
+
+Pedido de msilva em chat, depois de registrar esta página: um estudo de
+como fazer uma POC, avaliando as peças atuais sem se prender a elas. O
+objetivo, nas palavras dele: "conseguirmos adicionar e expor apis via MCP
+sem precisar de trabalho de ajuste em apis existentes".
+
+Entregue como página HTML fora do vault (`poc-apis-via-mcp.html`, na pasta
+de documentos do Mac, `~/www/work/livemode/documents/`). É proposta em
+estudo: nada decidido, nada no Linear.
+
+**O que o estudo propõe.**
+
+- Das seis partes do trabalho de expor uma API, três são iguais para todas
+  e ficam na porta única (credencial, quem pede, registro de uso). As
+  outras três mudam a cada API (o que o modelo lê, a tradução em chamada, o
+  corte da resposta) e iriam num arquivo de descrição em OpenAPI, só com as
+  consultas escolhidas, mais poucas anotações (dono, quem pode usar, chave,
+  campos devolvidos).
+- Porta única num serviço novo e pequeno, copiando o esqueleto do LiveStry,
+  e não dentro dele nem do LiveAuth. Difere de § Onde construir só no
+  alcance: vale para a POC, para ela ser descartável. Onde o registro mora
+  depois segue em aberto.
+- Primeiro alvo: a [[Opta API]], comparando a versão por descrição com o
+  [[Opta MCP]] escrito à mão nas 30 perguntas de exemplo da documentação
+  (17 marcadas como testadas ao vivo em 2026-10-02).
+- Testar duas formas de mostrar as ferramentas com a mesma descrição: uma
+  ferramenta por consulta, e o conjunto fixo de buscar e chamar (o Omni MCP
+  da Uber).
+- Condição para uma API entrar sem ajuste: já aceitar chave de sistema.
+- Critérios de sucesso e esforço (palpite de uma semana) são proposta
+  minha, sem histórico, à espera da leitura de msilva.
+
+**O que muda em § Onde está o trabalho de verdade.** Para API com chave de
+sistema, a travessia de identidade sai do caminho da POC: a porta chama a
+API com uma chave própria, como o Opta MCP já faz, e o nome da pessoa fica
+no registro da porta. O login nominal no Opta MCP deixa de ser
+pré-requisito para os dados da Opta saírem pela porta. A troca de
+credencial continua sendo o problema para pôr outro servidor MCP atrás
+dela, que ficou fora da POC.
+
+**Verificado no código em 2026-12-22** (branches `main` locais):
+
+- `opta/opta-api/main.py`: FastAPI com a publicação do OpenAPI desligada
+  (`docs_url`, `redoc_url` e `openapi_url` em `None`). `X-API-Key` em todas
+  as rotas `/v1/`. Registro de uso por requisição, com o final da chave
+  (`lib/logger.py`). O MCP de chaves (PRO-1922) já está montado em `/mcp`
+  (`lib/mcp_keys.py`): só mostra ferramenta a quem está em
+  `MCP_ADMIN_EMAILS` e espera o login do LiveAuth (PRO-1934).
+- `opta/opta-mcp/lib/opta.ts`: o conector chama a API com chave própria
+  (`OPTA_API_KEY`). `server.ts` ainda aceita a senha única
+  (`MCP_AUTH_KEY`) por Bearer ou `?key=`.
+- `liveauth/src/oauth/mcpAuthProvider.ts`: o token leva e-mail (`sub`),
+  `aud` igual ao `resource` e `diretoria`. O grupo (`requiredGroup`) é por
+  app, conferido na emissão e na renovação. Não há `client_credentials`
+  nem troca de token em `src/`. Consequência: permissão por API atrás de
+  uma porta única não sai do LiveAuth; teria de ficar na descrição.
+- `liveagents`, `packages/core/src/core/infra/auth_gate.py`: a API só
+  reconhece o cookie de sessão de uma pessoa. Sem chave de sistema, não
+  serve de alvo sem ajuste.
+- `proxy/README.md`: chave por app em `Authorization: Bearer`.
+
+**Verificado fora em 2026-12-22** (WebFetch):
+
+- Especificação de autorização do MCP, versão 2026-07-28: o servidor "MUST
+  NOT pass through the token it received from the MCP client".
+- Central de ajuda do Claude: em plano Team só Owner e Primary Owner
+  adicionam conector customizado; cada membro conecta depois.
+- Issue 1182 de `anthropics/claude-ai-mcp`, aberta em 2026-10-24: Claude
+  Desktop e claude.ai guardam a lista de ferramentas da primeira conexão e
+  só reconectar atualiza. Sem resposta visível da Anthropic. O Claude Code
+  atualiza, segundo o relato.
+- Lido na documentação, não testado por nós: agentgateway (OpenAPI vira
+  ferramenta, uma por `operationId`), Stripe MCP (quatro ferramentas
+  genéricas de API), Cloudflare Code Mode (duas).
+
 ## Em aberto
 
 - O registro mora no LiveStry ou em serviço próprio?
 - Como a porta única obtém credencial para o servidor de destino.
 - O servidor MCP do proxy: não achei no repositório `proxy` em 2026-12-22
-  `(unverified: pode estar em outra branch ou só no plano)`.
+  `(unverified: pode estar em outra branch ou só no plano)`. Busca no
+  Linear no mesmo dia também não achou item.
 - Primeiro passo mais barato proposto, não aceito ainda: só o catálogo
   (servidores cadastrados e suas ferramentas), sem a porta única.
+- Ordem entre a POC e a reescrita do conector da Opta em Python prevista
+  no design doc da PRO-1892 (rascunho de 2026-12-17): se a POC vier antes,
+  pode poupar a reescrita.
+- Segunda API da POC. Candidata levantada no estudo, não conferida: a
+  consulta à Matriz de Eventos pelo [[Airtable Proxy]], no lugar do fluxo
+  do n8n ([[Mapeamento dos fluxos do n8n]]).
 
 ## Relacionado
 
