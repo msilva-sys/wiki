@@ -83,7 +83,9 @@ Sem decisão.
 **Referência externa (2026-12-22):** o gateway de MCP da Uber
 ([[Uber - Designing an MCP Gateway]]) repassa o token de quem chamou e aplica política por tipo de ator
 (pessoa, serviço, agente), por ferramenta. É o desenho que a proposta
-acima aproxima; reforça o argumento, não muda o estado dela.
+acima aproxima; reforça o argumento, não muda o estado dela. Em
+[[Registro de servidores MCP da Livemode]] o login nominal aparece como pré-requisito para o Opta entrar num
+registro central.
 
 ## Limites de propósito
 

@@ -1,7 +1,7 @@
 ---
 type: project
 status: active
-updated: 2026-10-23
+updated: 2026-12-22
 aliases: [liveauth, liveauth poc]
 tags: [auth, security, liveauth, proxy]
 ---
@@ -221,3 +221,9 @@ ainda.
 
 Referências novas pro discovery: Kauan e [[Letícia]] (financeiro/FP&A),
 ainda sem contato direto.
+
+**2026-12-22**: em [[Registro de servidores MCP da Livemode]], msilva apontou que usar o LiveAuth como central de
+descoberta de servidores MCP adiciona escopo à ideia original dele
+(identidade e autorização). A recomendação passou a deixá-lo fora da
+descoberta, sem decisão formal: o registro dependeria do LiveAuth só como
+qualquer outro app.

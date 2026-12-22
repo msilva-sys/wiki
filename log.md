@@ -8457,3 +8457,9 @@ PR review, só aparece quando a página for lida.
 - New: `sources/Uber - Designing an MCP Gateway.md`.
 - Updated: `syntheses/Desenho de um Skills Registry corporativo.md`, `decisions/2026-11-23 Separar no LiveStry o registro das interfaces.md`, `decisions/2026-08-28 Remover list_issues do toolset de chat do A10.md`, `systems/Opta MCP.md`, `syntheses/Mapeamento dos fluxos do n8n.md`, `index.md`.
 - Não tocados de propósito: `concepts/Vocabulário do Fluxo Agêntico.md` e `concepts/Agent Harness Template.md` (o artigo não traz termo que o time use).
+
+## [2026-12-22] synthesis | Registro de servidores MCP da Livemode
+- Conversa em chat com msilva depois do ingest do artigo da Uber: como aplicar o desenho em escala menor, e como o registro descobre um servidor novo.
+- Três opções de descoberta comparadas com fatos lidos nos repositórios (`liveauth`, `liveagents`, `livemode-livestry`); recomendado o cadastro pela skill. msilva apontou que o LiveAuth como central de descoberta aumenta o escopo dele; a recomendação o deixa fora, sem decisão formal.
+- New: `syntheses/Registro de servidores MCP da Livemode.md`.
+- Updated: `sources/Uber - Designing an MCP Gateway.md`, `syntheses/Desenho de um Skills Registry corporativo.md`, `systems/Opta MCP.md`, `projects/LiveAuth.md`, `index.md`.

@@ -125,6 +125,9 @@ aqui é o desenho, não a infraestrutura.
   [[Mapeamento dos fluxos do n8n]]: fluxos expostos como ferramenta MCP
   sem registro central nem dono declarado.
 
+A aplicação desse desenho à Livemode está sendo pensada em
+[[Registro de servidores MCP da Livemode]].
+
 ## Perguntas abertas
 
 - O post não traz número de custo, latência ou taxa de erro do gateway.

@@ -393,6 +393,8 @@ ferramentas, segundo o post). Quatro pontos tocam esta página:
 - [[A6 Curador deve padronizar e sinalizar defasagem de skills]]
 - [[Agent Flow]]
 - [[Uber - Designing an MCP Gateway]] — gateway de MCP da Uber; ver leitura externa acima.
+- [[Registro de servidores MCP da Livemode]] — proposta de o LiveStry ganhar um segundo catálogo, o de
+  servidores MCP (2026-12-22, em discussão).
 - [[Vitrine de IA]] — plataforma em produção com "Skill" já no modelo de
   dado, exibição desligada; ver achado acima.
 
