@@ -1,7 +1,7 @@
 ---
 type: synthesis
 status: active
-updated: 2026-10-26
+updated: 2026-12-22
 date: 2026-10-22
 aliases: [mapeamento n8n, inventário n8n, fluxos do n8n]
 tags: [n8n, automação, auth, governança, liveauth, credenciais]
@@ -779,6 +779,10 @@ fora. Não testado ao vivo, de propósito. Cada chamada grava uma linha em
 
 ## Relacionado
 
+- [[Uber - Designing an MCP Gateway]] — o ponto de partida da Uber (integrações MCP feitas time a
+  time, sem catálogo nem dono declarado) é o retrato dos fluxos expostos
+  ao MCP aqui. A saída deles foi um registro central em que toda
+  ferramenta nasce desabilitada até o dono aprovar (lido em 2026-12-22).
 - [[LiveAuth]]
 - [[Trava de domínio e autenticação — inventário para o LiveAuth]]
 - [[Inventário de Processos e Ferramentas]]

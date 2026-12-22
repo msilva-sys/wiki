@@ -8449,3 +8449,11 @@ PR review, só aparece quando a página for lida.
 ## [2026-12-18] refactor | três itens da versão local de volta ao PDI
 - Com o ok de msilva, voltaram à página do PDI: a data da meta de 60 dias no Foco 1 (até 14/02/2027), a nota de que os quinzenais da v2 não têm registro e o link para o prep do checkpoint na entrada de 16/12 do Registro.
 - Updated: `reference/PDI Matheus 2026.md`.
+
+## [2026-12-22] ingest | Uber — MCP Gateway (blog de engenharia)
+- Read `https://www.uber.com/au/en/blog/designing-mcp-gateway/` (live WebFetch, sem raw local, mesma convenção de `sources/DORA Metrics Guide.md`). Data de publicação e citações vieram do resumo do WebFetch, marcadas como unverified na página.
+- Takeaways discutidos com msilva antes de escrever; fan-out aprovado sem ajustes.
+- Achado: Registry (controle) separado do Proxy (dados), ferramenta nasce desabilitada e o dono aprova, e três extensões de escala (Omni MCP, response projection, Code Mode). Confirma de fora a separação registro × interfaces do LiveStry; o Code Mode entra como hipótese nova para o problema de trigger.
+- New: `sources/Uber - Designing an MCP Gateway.md`.
+- Updated: `syntheses/Desenho de um Skills Registry corporativo.md`, `decisions/2026-11-23 Separar no LiveStry o registro das interfaces.md`, `decisions/2026-08-28 Remover list_issues do toolset de chat do A10.md`, `systems/Opta MCP.md`, `syntheses/Mapeamento dos fluxos do n8n.md`, `index.md`.
+- Não tocados de propósito: `concepts/Vocabulário do Fluxo Agêntico.md` e `concepts/Agent Harness Template.md` (o artigo não traz termo que o time use).

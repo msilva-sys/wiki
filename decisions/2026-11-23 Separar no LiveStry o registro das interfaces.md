@@ -2,7 +2,7 @@
 type: decision
 status: stable
 date: 2026-11-23
-updated: 2026-11-23
+updated: 2026-12-22
 aliases: [registry × interfaces, separação do livestry, PRO-1620]
 tags: [livestry, skills, arquitetura]
 ---
@@ -102,3 +102,6 @@ regras para o registro e trocar a origem; (4) PRO-1614 em cima do contrato.
   que se apoia nesta separação.
 - [[Design Doc — Curadoria de skills pelo LiveAgents]]
 - [[Desenho de um Skills Registry corporativo]]
+- [[Uber - Designing an MCP Gateway]]: referência externa lida depois da decisão (2026-12-22). A Uber
+  separa do mesmo jeito o catálogo (plano de controle) de quem executa a
+  chamada (plano de dados). Não muda a decisão.

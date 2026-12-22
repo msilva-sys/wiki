@@ -1,7 +1,7 @@
 ---
 type: synthesis
 status: active
-updated: 2026-11-23
+updated: 2026-12-22
 date: 2026-10-02
 aliases: [skills registry, registro de skills, LiveStry]
 tags: [skills, agent-skills, mcp, agent-flow, governance]
@@ -347,6 +347,31 @@ marketplace `livemode-skills` e o sync `livemode-skills-sync` leem o repositóri
 direto, então o recorte por diretoria provavelmente não vale para eles
 (unverified: falta ler como o marketplace monta o catálogo).
 
+## Leitura externa — o MCP Gateway da Uber (2026-12-22)
+
+[[Uber - Designing an MCP Gateway]] descreve um gateway central de MCP (mais de 800 servidores e 5.000
+ferramentas, segundo o post). Quatro pontos tocam esta página:
+
+- **Confirma a separação de 2026-11-23.** Lá o catálogo (Registry, plano
+  de controle) é separado de quem executa a chamada (Proxy, plano de
+  dados). Mesma fronteira registro × interfaces, em outra escala.
+- **Gate por aprovação do dono.** Toda ferramenta nasce desabilitada; o
+  time dono revisa a descrição gerada, aprova o diff e pode fazer
+  rollback. É uma terceira resposta ao gate de qualidade, ao lado do eval
+  automático e do `skill_curator`: não mede se funciona, só garante que
+  alguém responsável olhou.
+- **Descoberta gradual.** O servidor único deles tem quatro degraus
+  (`discover_server`, `discover_tools`, `get_tool_schema`, `invoke_tool`),
+  mesmo desenho do par `search_skills`/`load_skill`. O post **não diz**
+  como o modelo é levado a chamar o primeiro degrau, então não resolve o
+  problema de trigger daqui.
+- **Code Mode, alternativa não considerada.** Uma CLI que chama o gateway
+  sem instalar servidor MCP virou o padrão da Uber para agentes de código.
+  Para o requisito harness-agnostic, uma CLI depende só de o harness rodar
+  shell, menos que hook (por harness) ou `instructions` (três das cinco
+  ferramentas não garantem). Não vale para o app do Claude, que não roda
+  shell. Hipótese a testar, não decisão.
+
 ## O que continua em aberto
 
 - Custo do D1 pro registro de uso; se e quando implementar os métodos da
@@ -367,6 +392,7 @@ direto, então o recorte por diretoria provavelmente não vale para eles
 - [[Packaging as skills]]
 - [[A6 Curador deve padronizar e sinalizar defasagem de skills]]
 - [[Agent Flow]]
+- [[Uber - Designing an MCP Gateway]] — gateway de MCP da Uber; ver leitura externa acima.
 - [[Vitrine de IA]] — plataforma em produção com "Skill" já no modelo de
   dado, exibição desligada; ver achado acima.
 

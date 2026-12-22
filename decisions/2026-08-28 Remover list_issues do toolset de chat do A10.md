@@ -1,7 +1,7 @@
 ---
 type: decision
 status: stable
-updated: 2026-08-28
+updated: 2026-12-22
 date: 2026-08-28
 aliases: [custo do chat_a10, list_issues cost bug, trace caro do A10]
 tags: [agents, agent-flow, a10, langgraph, cost, tokens, langfuse]
@@ -81,3 +81,8 @@ genérico do incidente de $7/dia da CazéTV (mesma página, seção
 $ por trace, e corrigido no mesmo dia via traces do Langfuse (que já
 estava instrumentado desde o desenho da PoC, ver
 [[Desenho do agente LangGraph para A10+A14]]).
+
+**2026-12-22**: [[Uber - Designing an MCP Gateway]] dá nome ao padrão geral, *response projection*: o
+agente declara os campos que quer e o gateway corta a resposta antes de
+ela chegar ao modelo. É a mesma regra daqui (o que pesa é o tamanho do
+que volta pro LLM), aplicada a toda ferramenta em vez de caso a caso.

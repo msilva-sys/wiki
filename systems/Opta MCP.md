@@ -1,7 +1,7 @@
 ---
 type: system
 status: active
-updated: 2026-11-30
+updated: 2026-12-22
 aliases: [opta-mcp, mcp da opta, conector da opta]
 tags: [opta, mcp, cloud-run, typescript]
 ---
@@ -79,6 +79,11 @@ qualquer pessoa se uma configuração sumir", que msilva estava fazendo quando
 achou o problema. Resposta da Gabi (16:26): "não consigo opinar agora, mas se
 nao for algo pra implementar agr essa revalidação a gente fala com calma dps".
 Sem decisão.
+
+**Referência externa (2026-12-22):** o gateway de MCP da Uber
+([[Uber - Designing an MCP Gateway]]) repassa o token de quem chamou e aplica política por tipo de ator
+(pessoa, serviço, agente), por ferramenta. É o desenho que a proposta
+acima aproxima; reforça o argumento, não muda o estado dela.
 
 ## Limites de propósito
 
