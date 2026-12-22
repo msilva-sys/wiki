@@ -8469,3 +8469,10 @@ PR review, só aparece quando a página for lida.
 - Corrige a página no mesmo dia: gerar ferramenta a partir de API interna deixou de estar fora do desenho. Para API com chave de sistema, a travessia de identidade sai do caminho da POC.
 - Fatos lidos no código (`opta-api`, `opta-mcp`, `liveauth`, `liveagents`, `proxy`) e fora (especificação do MCP, ajuda do Claude, issue 1182 de `anthropics/claude-ai-mcp`) registrados na seção nova, com data. Critérios de sucesso e palpite de esforço marcados como proposta minha.
 - Updated: `syntheses/Registro de servidores MCP da Livemode.md`, `index.md`.
+
+## [2026-12-22] synthesis | LiveScript como segundo alvo da POC
+- msilva, em chat, depois de ler o estudo: a POC deve comparar também uma API que não tem MCP, como o LiveScript. Página HTML do estudo atualizada no mesmo arquivo (fora do vault).
+- Lido no `origin/main` do `livemode-roteiros-nextjs` (`90f9e53`): só 2 das 36 rotas aceitam chave de sistema, as de `/api/integrations/*` (PRD-032), com uma chave única para todos os consumidores; 33 pedem login de pessoa. Sem MCP e sem OpenAPI.
+- Consequência registrada: chave única, identificador da Matriz como entrada e leitura por `POST` são três pontos que a Opta não testa. A candidata anterior a segunda API (Matriz de Eventos) vira possível terceira.
+- Não tocado de propósito: `systems/LiveScript.md`. Os fatos ficaram na synthesis, que agora linka a página; editar a página pediria traduzi-la inteira na mesma passada.
+- Updated: `syntheses/Registro de servidores MCP da Livemode.md`, `index.md`.

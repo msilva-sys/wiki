@@ -4,7 +4,7 @@ status: active
 updated: 2026-12-22
 date: 2026-12-22
 aliases: [registro de mcps, mcp registry, gateway de mcp da livemode, porta única de mcp, poc de apis via mcp, expor apis via mcp]
-tags: [mcp, registry, gateway, livestry, liveauth, opta, governance]
+tags: [mcp, registry, gateway, livestry, liveauth, opta, livescript, governance]
 ---
 
 # Registro de servidores MCP da Livemode
@@ -143,6 +143,12 @@ estudo: nada decidido, nada no Linear.
 - Primeiro alvo: a [[Opta API]], comparando a versão por descrição com o
   [[Opta MCP]] escrito à mão nas 30 perguntas de exemplo da documentação
   (17 marcadas como testadas ao vivo em 2026-10-02).
+- Segundo alvo, acrescentado por msilva no mesmo dia, depois de ler o
+  estudo: "nessa POC deveríamos comparar uma api que não tem MCP também -
+  como o livescript". O [[LiveScript]] entra como o caso sem conector:
+  mede o custo de sair do zero, com perguntas combinadas antes com o dono,
+  já que não há conector para comparar. Substitui a candidata anterior a
+  segunda API (Matriz de Eventos pelo proxy).
 - Testar duas formas de mostrar as ferramentas com a mesma descrição: uma
   ferramenta por consulta, e o conjunto fixo de buscar e chamar (o Omni MCP
   da Uber).
@@ -178,6 +184,35 @@ dela, que ficou fora da POC.
   reconhece o cookie de sessão de uma pessoa. Sem chave de sistema, não
   serve de alvo sem ajuste.
 - `proxy/README.md`: chave por app em `Authorization: Bearer`.
+- `livescript` (`livemode-roteiros-nextjs`, `origin/main` em `90f9e53`, de
+  2026-12-15): 36 rotas em `app/api`. Só 2 aceitam chave de sistema, as de
+  `/api/integrations/*` (PRD-032, LIVESCRIPT-9, no `main` desde
+  2026-06-02): `GET config/types` e
+  `POST matriz/{idMatriz}/script/lines`, esta com filtro `types` e
+  projeção `fields`, só leitura por desenho. A chave é uma só
+  (`INTEGRATION_API_KEY`, header `x-api-key`,
+  `lib/utils/with-integration-api.ts`). 33 rotas pedem token do Firebase e
+  e-mail `@livemode.com` (`with-api.ts`, direto ou por
+  `with-history-logging.ts`); 1 é de cron, com `CRON_SECRET`. Não há
+  servidor MCP nem OpenAPI no repositório. O PRD-032 (status Draft, dono
+  Luis Fernandez) diz que o primeiro consumidor é o app de comprovação de
+  entregas comerciais, prevê chave por consumidor "if more consumers
+  appear" e deixa fora rate limit e medição de uso. Trocar a chave é mudar
+  a variável na Vercel e republicar. A doc do repositório cita produção em
+  `roteiros.livemode.space`. O repositório responde também como
+  `livemode-org/livemode-roteiros-nextjs`; o remoto local ainda aponta
+  para `tech-livemode/`.
+
+**O que o LiveScript põe à prova** (leitura minha do código acima):
+
+- Chave única. Sem ajuste, a porta usaria a mesma chave do app de
+  comprovação, o que pede o aceite do dono. Chave própria é o caminho que
+  o PRD prevê e já é ajuste na API. É o primeiro ponto em que "sem ajuste"
+  encontra um teto.
+- A consulta de roteiro só aceita o identificador do evento na Matriz. As
+  rotas que buscam evento por nome ou data pedem login de pessoa.
+- A consulta de leitura é um `POST`. A porta não pode separar leitura de
+  escrita pelo método; a descrição precisa dizer.
 
 **Verificado fora em 2026-12-22** (WebFetch):
 
@@ -205,9 +240,12 @@ dela, que ficou fora da POC.
 - Ordem entre a POC e a reescrita do conector da Opta em Python prevista
   no design doc da PRO-1892 (rascunho de 2026-12-17): se a POC vier antes,
   pode poupar a reescrita.
-- Segunda API da POC. Candidata levantada no estudo, não conferida: a
+- Qual chave a porta usa no LiveScript: a única que existe, com o aceite
+  do dono, ou uma própria, que já é ajuste na API.
+- Como achar o evento no LiveScript sem o identificador da Matriz. A
   consulta à Matriz de Eventos pelo [[Airtable Proxy]], no lugar do fluxo
-  do n8n ([[Mapeamento dos fluxos do n8n]]).
+  do n8n ([[Mapeamento dos fluxos do n8n]]), resolveria e seria a terceira
+  API. Não conferido se a base da Matriz já é atendida pelo proxy.
 
 ## Relacionado
 
@@ -215,5 +253,7 @@ dela, que ficou fora da POC.
 - [[Desenho de um Skills Registry corporativo]]
 - [[LiveAuth]]
 - [[Opta MCP]]
+- [[Opta API]]
+- [[LiveScript]]
 - [[Airtable Proxy]]
 - [[Mapeamento dos fluxos do n8n]]
